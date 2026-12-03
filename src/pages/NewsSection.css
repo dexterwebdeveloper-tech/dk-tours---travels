@@ -1,0 +1,833 @@
+
+/* =========================================
+   DK TOURS & TRAVELS - DESTINATION SECTION
+========================================= */
+
+.dk-news-area {
+  --dk-navy: #102b50;
+  --dk-blue: #204a78;
+  --dk-yellow: #ffbf00;
+  --dk-orange: #f59e0b;
+
+  position: relative;
+  padding: 15px 0 !important;
+
+  background: linear-gradient(
+    135deg,
+    #edf2f8 0%,
+    #ffffff 50%,
+    #fff4d5 100%
+  );
+
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.dk-news-area .dk-news-heading {
+  position: relative;
+  max-width: 850px;
+  margin: 0 auto 40px !important;
+  padding: 0 10px;
+  text-align: center;
+}
+
+/* TOP HIGHLIGHT */
+
+.dk-news-area .dk-news-heading .highlights {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  margin-bottom: 15px;
+  padding: 8px 18px;
+
+  background: #fff0bf;
+  border: 1px solid #e5c16d;
+  border-radius: 30px;
+
+  color: #102b50 !important;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.dk-news-area .highlights i {
+  color: #b77900;
+  font-size: 14px;
+}
+
+/* MAIN TITLE */
+
+.dk-news-area .dk-news-heading .title {
+  margin: 0 0 16px !important;
+  padding: 0;
+
+  color: #102b50 !important;
+  font-size: clamp(26px, 3vw, 40px);
+  font-weight: 800;
+  line-height: 1.35;
+  text-transform: none;
+}
+
+.dk-news-area .dk-news-heading .title span {
+  color: #b77900;
+}
+
+/* SECTION DESCRIPTION */
+
+.dk-news-area .dk-news-subtitle {
+  max-width: 740px;
+  margin: 0 auto;
+
+  color: #52647a;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.9;
+  text-align: center;
+}
+
+/* HEADING UNDERLINE */
+
+.dk-news-area .dk-heading-line {
+  display: block;
+
+  width: 70px;
+  height: 4px;
+  margin: 20px auto 0;
+
+  background: linear-gradient(
+    90deg,
+    #102b50 0%,
+    #102b50 40%,
+    #ffbf00 40%,
+    #f59e0b 100%
+  );
+
+  border-radius: 10px;
+}
+
+/* =========================================
+   DESTINATION GRID
+========================================= */
+
+.dk-news-area .dk-news-grid {
+  display: flex;
+  align-items: stretch;
+}
+
+.dk-news-area .dk-news-grid > div {
+  display: flex;
+  align-items: stretch;
+}
+
+/* =========================================
+   MAIN DESTINATION CARD
+========================================= */
+
+.dk-news-area .news-card-two {
+  position: relative;
+
+  display: flex !important;
+  flex-direction: column;
+
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: linear-gradient(
+    145deg,
+    #102b50,
+    #204a78
+  ) !important;
+
+  border: 1px solid #31577e !important;
+  border-radius: 12px !important;
+
+  overflow: hidden;
+  box-sizing: border-box;
+
+  box-shadow: 0 5px 18px rgba(16, 43, 80, 0.09);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* =========================================
+   DESTINATION IMAGE
+========================================= */
+
+.dk-news-area .news-banner-two {
+  position: relative;
+
+  display: block;
+  width: 100%;
+  height: 205px;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: #dce5ef;
+  border: none;
+  border-radius: 0 !important;
+
+  overflow: hidden;
+}
+
+.dk-news-area .news-banner-two > a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.dk-news-area .news-banner-two img {
+  display: block;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 0 !important;
+
+  transition: transform 0.6s ease;
+}
+
+/* IMAGE GRADIENT OVERLAY */
+
+.dk-news-area .news-banner-two::after {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    180deg,
+    transparent 35%,
+    rgba(8, 29, 56, 0.65) 100%
+  );
+
+  content: "";
+  pointer-events: none;
+}
+
+/* =========================================
+   CATEGORY BADGE
+========================================= */
+
+.dk-news-area .dk-news-category {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  z-index: 2;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  max-width: calc(100% - 24px);
+  padding: 7px 11px;
+
+  background: linear-gradient(
+    135deg,
+    #ffda65,
+    #ffb300
+  );
+
+  border: 1px solid #ffd15a;
+  border-radius: 5px;
+
+  color: #102b50;
+  font-size: 11px;
+  font-weight: 750;
+  line-height: 1.5;
+
+  pointer-events: none;
+}
+
+.dk-news-area .dk-news-category i {
+  font-size: 12px;
+}
+
+/* =========================================
+   DESTINATION NUMBER
+========================================= */
+
+.dk-news-area .dk-news-number {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 38px;
+  height: 38px;
+
+  background: rgba(16, 43, 80, 0.9);
+  border: 1px solid rgba(255, 191, 0, 0.7);
+  border-radius: 7px;
+
+  color: #ffbf00;
+  font-size: 16px;
+  font-weight: 800;
+
+  pointer-events: none;
+}
+
+/* =========================================
+   DESTINATION CONTENT
+========================================= */
+
+.dk-news-area .news-content {
+  position: relative;
+
+  display: flex !important;
+  flex-direction: column;
+  flex: 1;
+
+  width: 100%;
+  min-width: 0;
+
+  margin: 0 !important;
+  padding: 19px 17px !important;
+
+  background: transparent !important;
+
+  box-sizing: border-box;
+}
+
+/* BRAND LABEL */
+
+.dk-news-area .news-content .heading {
+  margin: 0 0 10px !important;
+  padding: 0;
+}
+
+.dk-news-area .news-content .heading-pera {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  margin: 0;
+
+  color: #ffda65 !important;
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+.dk-news-area .heading-pera i {
+  font-size: 12px;
+}
+
+/* =========================================
+   DESTINATION TITLE
+========================================= */
+
+.dk-news-area .news-content .title {
+  display: block !important;
+
+  min-height: 52px;
+  margin: 0 0 10px !important;
+  padding: 0;
+
+  color: #ffffff !important;
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.45;
+
+  white-space: normal;
+  overflow: visible;
+  overflow-wrap: anywhere;
+
+  -webkit-line-clamp: unset;
+}
+
+.dk-news-area .news-content .title a {
+  color: inherit !important;
+  text-decoration: none !important;
+  transition: color 0.3s ease;
+}
+
+.dk-news-area .news-content .title a:hover {
+  color: #ffbf00 !important;
+}
+
+/* TITLE UNDERLINE */
+
+.dk-news-area .dk-news-line {
+  display: block;
+
+  width: 38px;
+  height: 3px;
+  margin: 0 0 13px;
+
+  background: linear-gradient(
+    90deg,
+    #ffbf00,
+    #f59e0b
+  );
+
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+/* =========================================
+   DESTINATION DESCRIPTION
+========================================= */
+
+.dk-news-area .dk-news-description {
+  flex: 1;
+
+  margin: 0 0 18px !important;
+  padding: 0;
+
+  color: #e1eaf5 !important;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.85;
+
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   CARD FOOTER
+========================================= */
+
+.dk-news-area .news-info {
+  display: block !important;
+
+  width: 100%;
+  margin: auto 0 0 !important;
+  padding: 13px 0 0 !important;
+
+  background: transparent !important;
+  border: none !important;
+  border-top: 1px solid
+    rgba(255, 255, 255, 0.17) !important;
+}
+
+/* EXPLORE ROUTE LINK */
+
+.dk-news-area .dk-news-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  width: 100%;
+
+  color: #ffbf00 !important;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+
+  text-decoration: none !important;
+}
+
+/* ARROW BUTTON */
+
+.dk-news-area .dk-news-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 35px;
+  height: 35px;
+
+  background: linear-gradient(
+    135deg,
+    #ffda65,
+    #ffb300
+  );
+
+  border: 1px solid #ffd15a;
+  border-radius: 50%;
+
+  color: #102b50;
+  font-size: 18px;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+/* =========================================
+   GOLDEN YELLOW ALTERNATE CARDS
+========================================= */
+
+.dk-news-area
+.dk-news-grid > div:nth-child(even)
+.news-card-two {
+  background: linear-gradient(
+    145deg,
+    #ffda78,
+    #fff2ca
+  ) !important;
+
+  border: 1px solid #e5c16d !important;
+}
+
+/* GOLDEN CARD BRAND LABEL */
+
+.dk-news-area
+.dk-news-grid > div:nth-child(even)
+.heading-pera {
+  color: #785000 !important;
+}
+
+/* GOLDEN CARD TITLE */
+
+.dk-news-area
+.dk-news-grid > div:nth-child(even)
+.news-content .title {
+  color: #102b50 !important;
+}
+
+.dk-news-area
+.dk-news-grid > div:nth-child(even)
+.news-content .title a:hover {
+  color: #805500 !important;
+}
+
+/* GOLDEN CARD UNDERLINE */
+
+.dk-news-area
+.dk-news-grid > div:nth-child(even)
+.dk-news-line {
+  background: linear-gradient(
+    90deg,
+    #102b50,
+    #204a78
+  );
+}
+
+/* GOLDEN CARD DESCRIPTION */
+
+.dk-news-area
+.dk-news-grid > div:nth-child(even)
+.dk-news-description {
+  color: #514329 !important;
+}
+
+/* GOLDEN CARD FOOTER */
+
+.dk-news-area
+.dk-news-grid > div:nth-child(even)
+.news-info {
+  border-top-color: rgba(16, 43, 80, 0.17)
+    !important;
+}
+
+/* GOLDEN CARD LINK */
+
+.dk-news-area
+.dk-news-grid > div:nth-child(even)
+.dk-news-link {
+  color: #102b50 !important;
+}
+
+/* GOLDEN CARD ARROW */
+
+.dk-news-area
+.dk-news-grid > div:nth-child(even)
+.dk-news-arrow {
+  background: linear-gradient(
+    135deg,
+    #102b50,
+    #204a78
+  );
+
+  border-color: #31577e;
+  color: #ffbf00;
+}
+
+/* GOLDEN CARD CATEGORY */
+
+.dk-news-area
+.dk-news-grid > div:nth-child(even)
+.dk-news-category {
+  background: #102b50;
+  border-color: #31577e;
+  color: #ffbf00;
+}
+
+/* =========================================
+   CARD HOVER EFFECTS
+========================================= */
+
+.dk-news-area .news-card-two:hover {
+  transform: translateY(-6px);
+
+  border-color: #f59e0b !important;
+
+  box-shadow: 0 12px 25px
+    rgba(16, 43, 80, 0.17);
+}
+
+.dk-news-area
+.news-card-two:hover .news-banner-two img {
+  transform: scale(1.08);
+}
+
+.dk-news-area
+.news-card-two:hover .dk-news-line {
+  width: 70px;
+}
+
+.dk-news-area
+.dk-news-link:hover .dk-news-arrow {
+  transform: rotate(10deg) scale(1.08);
+}
+
+/* =========================================
+   BOTTOM BOOKING BUTTON
+========================================= */
+
+.dk-news-area .section-button {
+  margin-top: 35px !important;
+}
+
+.dk-news-area .dk-news-booking {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+
+  min-height: 52px;
+  padding: 14px 24px;
+
+  background: linear-gradient(
+    120deg,
+    #102b50,
+    #204a78
+  );
+
+  border: 1px solid #31577e;
+  border-radius: 7px;
+
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+
+  text-decoration: none !important;
+
+  box-shadow: 0 4px 12px
+    rgba(16, 43, 80, 0.12);
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.dk-news-area .dk-news-booking i {
+  color: #ffbf00;
+  font-size: 17px;
+}
+
+.dk-news-area .dk-news-booking:hover {
+  background: #081d38;
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
+
+.dk-news-area a:focus-visible {
+  outline: 2px solid #f59e0b;
+  outline-offset: -3px;
+}
+
+/* =========================================
+   LARGE TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1199px) {
+  .dk-news-area .news-banner-two {
+    height: 185px;
+  }
+
+  .dk-news-area .news-content {
+    padding: 16px 14px !important;
+  }
+
+  .dk-news-area .news-content .title {
+    font-size: 17px;
+  }
+
+  .dk-news-area .dk-news-description {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   TABLET RESPONSIVE - TWO CARDS
+========================================= */
+
+@media (max-width: 991px) {
+  .dk-news-area {
+    padding: 45px 0 !important;
+  }
+
+  .dk-news-area .dk-news-heading {
+    margin-bottom: 30px !important;
+  }
+
+  .dk-news-area .news-banner-two {
+    height: 220px;
+  }
+
+  .dk-news-area .news-content {
+    padding: 20px !important;
+  }
+
+  .dk-news-area .news-content .title {
+    font-size: 19px;
+  }
+
+  .dk-news-area .dk-news-description {
+    font-size: 14px;
+  }
+
+  /* CHECKERBOARD COLOR COMBINATION */
+
+  .dk-news-area
+  .dk-news-grid > div:nth-child(3)
+  .news-card-two {
+    background: linear-gradient(
+      145deg,
+      #102b50,
+      #204a78
+    ) !important;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+  .dk-news-area {
+    padding: 35px 0 !important;
+  }
+
+  .dk-news-area .dk-news-heading {
+    margin-bottom: 25px !important;
+    padding: 0 5px;
+  }
+
+  .dk-news-area .dk-news-heading .highlights {
+    padding: 7px 13px;
+    font-size: 10px;
+  }
+
+  .dk-news-area .dk-news-heading .title {
+    font-size: 26px;
+    line-height: 1.4;
+  }
+
+  .dk-news-area .dk-news-subtitle {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .dk-news-area .news-banner-two {
+    height: 190px;
+  }
+
+  .dk-news-area .news-content {
+    padding: 17px !important;
+  }
+
+  .dk-news-area .news-content .title {
+    font-size: 18px;
+    min-height: auto;
+  }
+
+  .dk-news-area .dk-news-description {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .dk-news-area .news-card-two {
+    border-radius: 9px !important;
+  }
+
+  .dk-news-area .section-button {
+    margin-top: 25px !important;
+  }
+
+  .dk-news-area .dk-news-booking {
+    padding: 12px 17px;
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE - ONE CARD PER ROW
+========================================= */
+
+@media (max-width: 575px) {
+  .dk-news-area .dk-news-grid > div {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .dk-news-area .news-banner-two {
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+
+  .dk-news-area .news-content {
+    padding: 19px !important;
+  }
+
+  .dk-news-area .news-content .title {
+    font-size: 20px;
+  }
+
+  .dk-news-area .dk-news-description {
+    font-size: 14px;
+  }
+
+  .dk-news-area .dk-news-heading .title {
+    font-size: 24px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .dk-news-area .news-card-two,
+  .dk-news-area .news-banner-two img,
+  .dk-news-area .dk-news-line,
+  .dk-news-area .dk-news-arrow,
+  .dk-news-area .dk-news-booking {
+    transition: none !important;
+  }
+
+  .dk-news-area .news-card-two:hover,
+  .dk-news-area .news-card-two:hover img,
+  .dk-news-area .dk-news-link:hover .dk-news-arrow,
+  .dk-news-area .dk-news-booking:hover {
+    transform: none;
+  }
+}

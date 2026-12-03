@@ -1,0 +1,627 @@
+
+/* =========================================
+   DK TOURS & TRAVELS - SERVICES SECTION
+========================================= */
+
+.dkservices-section {
+  --dks-primary: #102c50;
+  --dks-dark: #081e39;
+  --dks-blue: #1c426d;
+  --dks-yellow: #ffbf00;
+  --dks-orange: #ff9800;
+  --dks-white: #ffffff;
+  --dks-border: #d5dfeb;
+
+  position: relative;
+  padding: 75px 0;
+  background: linear-gradient(
+    135deg,
+    #e9eff8 0%,
+    #fff5d6 50%,
+    #e9eff8 100%
+  );
+}
+
+.dkservices-section * {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.dkservices-heading {
+  max-width: 900px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.dkservices-subtitle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  color: #a76a00;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.dkservices-subtitle span {
+  display: inline-block;
+  width: 28px;
+  height: 2px;
+  background: var(--dks-orange);
+}
+
+.dkservices-subtitle i {
+  font-size: 15px;
+}
+
+.dkservices-heading h2 {
+  margin: 0 0 16px;
+  color: var(--dks-primary);
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 850;
+  line-height: 1.2;
+}
+
+.dkservices-heading h2 span {
+  color: #b87500;
+}
+
+.dkservices-heading p {
+  max-width: 800px;
+  margin: 0 auto;
+  color: #465c77;
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   SERVICE CARD
+========================================= */
+
+.dkservices-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  text-decoration: none !important;
+  background: var(--dks-primary);
+  border: 1px solid #294b71;
+  border-radius: 12px;
+  box-shadow: 0 7px 22px rgba(16, 44, 80, 0.1);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.dkservices-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--dks-yellow);
+  box-shadow: 0 15px 32px rgba(16, 44, 80, 0.2);
+}
+
+.dkservices-card:focus-visible {
+  outline: 3px solid var(--dks-orange);
+  outline-offset: 4px;
+}
+
+/* =========================================
+   DESTINATION IMAGE
+========================================= */
+
+.dkservices-image-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 5 / 3;
+  overflow: hidden;
+  background: #dce5f1;
+}
+
+.dkservices-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.6s ease;
+}
+
+.dkservices-card:hover .dkservices-image {
+  transform: scale(1.07);
+}
+
+.dkservices-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(8, 30, 57, 0.15) 0%,
+    transparent 35%,
+    rgba(8, 30, 57, 0.85) 100%
+  );
+  pointer-events: none;
+}
+
+/* CATEGORY LABEL */
+
+.dkservices-category {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: calc(100% - 75px);
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 5px;
+  background: linear-gradient(
+    120deg,
+    var(--dks-yellow),
+    var(--dks-orange)
+  );
+  color: var(--dks-dark);
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.dkservices-category i {
+  font-size: 12px;
+}
+
+/* SERVICE NUMBER */
+
+.dkservices-number {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  background: rgba(8, 30, 57, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 6px;
+  color: var(--dks-yellow);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* IMAGE ROUTE TEXT */
+
+.dkservices-image-route {
+  position: absolute;
+  bottom: 16px;
+  left: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--dks-white);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.dkservices-image-route i {
+  color: var(--dks-yellow);
+  font-size: 15px;
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.dkservices-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 23px 20px;
+  background: linear-gradient(
+    145deg,
+    #102c50,
+    #1c426d
+  );
+  border-top: 3px solid var(--dks-yellow);
+}
+
+.dkservices-title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.dkservices-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 43px;
+  height: 43px;
+  background: rgba(255, 191, 0, 0.12);
+  border: 1px solid rgba(255, 191, 0, 0.4);
+  border-radius: 8px;
+  color: var(--dks-yellow);
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.dkservices-card:hover .dkservices-icon {
+  background: var(--dks-yellow);
+  color: var(--dks-primary);
+}
+
+.dkservices-title-row h3 {
+  margin: 0;
+  color: var(--dks-white);
+  font-size: 21px;
+  font-weight: 750;
+  line-height: 1.4;
+  transition: color 0.3s ease;
+}
+
+.dkservices-card:hover .dkservices-title-row h3 {
+  color: var(--dks-yellow);
+}
+
+/* DESCRIPTION */
+
+.dkservices-description {
+  margin: 0 0 20px;
+  color: #dce7f5;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.85;
+  text-align: left;
+  hyphens: none;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+/* =========================================
+   SERVICE FEATURES
+========================================= */
+
+.dkservices-features {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.dkservices-features span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 10px;
+  background: rgba(255, 191, 0, 0.1);
+  border: 1px solid rgba(255, 191, 0, 0.3);
+  border-radius: 5px;
+  color: #ffe19a;
+  font-size: 11px;
+  font-weight: 550;
+  line-height: 1.5;
+}
+
+.dkservices-features i {
+  color: var(--dks-yellow);
+  font-size: 11px;
+}
+
+/* =========================================
+   GOLDEN YELLOW CARD BOTTOM
+========================================= */
+
+.dkservices-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 20px;
+  background: linear-gradient(
+    110deg,
+    #ffbf00,
+    #ffab00
+  );
+  border-top: 1px solid #e4a200;
+}
+
+.dkservices-explore {
+  color: var(--dks-primary);
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.dkservices-explore small {
+  display: block;
+  margin-top: 3px;
+  color: #544317;
+  font-size: 10px;
+  font-weight: 550;
+}
+
+.dkservices-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 39px;
+  height: 39px;
+  border: 1px solid var(--dks-primary);
+  border-radius: 50%;
+  background: var(--dks-primary);
+  color: var(--dks-yellow);
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.dkservices-card:hover .dkservices-arrow {
+  transform: rotate(-35deg);
+  background: var(--dks-dark);
+  color: var(--dks-white);
+}
+
+/* =========================================
+   BOTTOM TRAVEL INFORMATION STRIP
+========================================= */
+
+.dkservices-travel-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 40px;
+  padding: 25px 15px;
+  background: linear-gradient(
+    120deg,
+    #102c50,
+    #081e39
+  );
+  border: 1px solid #294b71;
+  border-radius: 12px;
+  box-shadow: 0 7px 20px rgba(16, 44, 80, 0.12);
+}
+
+.dkservices-strip-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  padding: 10px 18px;
+}
+
+.dkservices-strip-item + .dkservices-strip-item {
+  border-left: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.dkservices-strip-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  background: var(--dks-yellow);
+  border: 1px solid var(--dks-orange);
+  border-radius: 8px;
+  color: var(--dks-primary);
+  font-size: 21px;
+}
+
+.dkservices-strip-item h4 {
+  margin: 0 0 5px;
+  color: var(--dks-white);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.dkservices-strip-item p {
+  margin: 0;
+  color: #cbd9eb;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.dkservices-strip-item a {
+  color: var(--dks-yellow);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.dkservices-strip-item a:hover {
+  color: var(--dks-white);
+}
+
+/* =========================================
+   RESPONSIVE - SMALL DESKTOP
+========================================= */
+
+@media (max-width: 1199px) {
+
+  .dkservices-content {
+    padding: 20px 17px;
+  }
+
+  .dkservices-title-row h3 {
+    font-size: 19px;
+  }
+
+  .dkservices-card-bottom {
+    padding: 14px 17px;
+  }
+
+  .dkservices-strip-item {
+    padding: 10px;
+  }
+
+  .dkservices-strip-item h4 {
+    font-size: 14px;
+  }
+
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+  .dkservices-section {
+    padding: 55px 0;
+  }
+
+  .dkservices-content {
+    padding: 18px 13px;
+  }
+
+  .dkservices-title-row {
+    gap: 8px;
+  }
+
+  .dkservices-title-row h3 {
+    font-size: 17px;
+  }
+
+  .dkservices-icon {
+    width: 33px;
+    height: 33px;
+    font-size: 14px;
+  }
+
+  .dkservices-description {
+    font-size: 13px;
+  }
+
+  .dkservices-category {
+    top: 10px;
+    left: 10px;
+    padding: 6px 8px;
+    font-size: 10px;
+  }
+
+  .dkservices-number {
+    top: 10px;
+    right: 10px;
+    width: 28px;
+    height: 28px;
+    font-size: 11px;
+  }
+
+  .dkservices-card-bottom {
+    padding: 12px 13px;
+  }
+
+  .dkservices-explore {
+    font-size: 13px;
+  }
+
+  .dkservices-explore small {
+    font-size: 9px;
+  }
+
+  .dkservices-arrow {
+    width: 32px;
+    height: 32px;
+  }
+
+  .dkservices-strip-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+  .dkservices-section {
+    padding: 45px 0;
+  }
+
+  .dkservices-heading {
+    margin-bottom: 28px;
+  }
+
+  .dkservices-heading h2 {
+    font-size: 30px;
+  }
+
+  .dkservices-heading p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .dkservices-subtitle {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+
+  .dkservices-subtitle span {
+    width: 17px;
+  }
+
+  .dkservices-card {
+    border-radius: 10px;
+  }
+
+  .dkservices-content {
+    padding: 21px 18px;
+  }
+
+  .dkservices-title-row h3 {
+    font-size: 21px;
+  }
+
+  .dkservices-description {
+    font-size: 14px;
+  }
+
+  .dkservices-card-bottom {
+    padding: 14px 18px;
+  }
+
+  .dkservices-travel-strip {
+    grid-template-columns: 1fr;
+    margin-top: 28px;
+    padding: 10px 18px;
+  }
+
+  .dkservices-strip-item {
+    justify-content: flex-start;
+    padding: 17px 0;
+  }
+
+  .dkservices-strip-item + .dkservices-strip-item {
+    border-left: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .dkservices-card,
+  .dkservices-image,
+  .dkservices-icon,
+  .dkservices-arrow {
+    transition: none;
+  }
+
+  .dkservices-card:hover,
+  .dkservices-card:hover .dkservices-image,
+  .dkservices-card:hover .dkservices-arrow {
+    transform: none;
+  }
+
+}

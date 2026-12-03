@@ -1,38 +1,3408 @@
-.App {
-  text-align: center;
+
+.bgg-darkk{
+  background-color: #192B51;
 }
 
-.App-logo {
-  height: 40vmin;
+
+a{
+  text-decoration: none !important;
+}
+
+
+.nav-link {
+    color: #192B51 !important;
+}
+
+
+@media (max-width: 768px) {
+    .navbar-nav .nav-item {
+        border-bottom: 1px solid #192B51;
+    }
+}
+
+
+
+
+
+.vir-breadcrumb-hero {
+  position: relative;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+
+  background-image:
+    linear-gradient(
+      100deg,
+      rgba(5, 30, 57, 0.88) 0%,
+      rgba(5, 66, 105, 0.65) 50%,
+      rgba(4, 53, 88, 0.25) 100%
+    ),
+    url("../public/images/hero.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.vir-breadcrumb-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 24px;
+  position: relative;
+  z-index: 1;
+}
+
+.vir-breadcrumb-content {
+  color: #fff;
+}
+
+.vir-breadcrumb-label {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+
+
+.vir-breadcrumb-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.vir-breadcrumb-bottom-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: #f5a623;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   DK TOURS & TRAVELS - TOP PLACES
+========================================= */
+
+.topPlaces {
+  --place-navy: #102b50;
+  --place-blue: #204a78;
+  --place-yellow: #ffbf00;
+  --place-orange: #f59e0b;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(
+    135deg,
+    #eaf0f8 0%,
+    #fff3d2 100%
+  );
+  border: 1px solid #d6dfeb;
+  border-radius: 12px;
+}
+
+/* SECTION HEADING */
+
+.topPlaces .sectionLead {
+  position: relative;
+  margin: 0 0 5px;
+  padding: 18px 20px;
+  overflow: hidden;
+  background: linear-gradient(
+    110deg,
+    #081d38,
+    #204a78
+  );
+  border: 1px solid #24466b;
+  border-left: 5px solid #ffbf00;
+  border-radius: 7px;
+  color: #ffca28;
+  font-size: 21px;
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+.topPlaces .sectionLead::after {
+  position: absolute;
+  top: -45px;
+  right: -25px;
+  width: 130px;
+  height: 130px;
+  border: 20px solid rgba(255, 191, 0, 0.09);
+  border-radius: 50%;
+  content: "";
   pointer-events: none;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* =========================================
+   PLACE CARD - NAVY BLUE
+========================================= */
+
+.topPlaces .placeCard {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+  padding: 22px 18px;
+  overflow: hidden;
+  background: linear-gradient(
+    120deg,
+    #102b50 0%,
+    #204a78 100%
+  );
+  border: 1px solid #31577e !important;
+  border-left: 4px solid #ffbf00 !important;
+  border-radius: 9px;
+  box-shadow: 0 4px 12px rgba(16, 43, 80, 0.08);
+  transition: all 0.3s ease;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* DECORATIVE BACKGROUND */
+
+.topPlaces .placeCard::before {
+  position: absolute;
+  top: -35px;
+  right: -35px;
+  width: 110px;
+  height: 110px;
+  border: 15px solid rgba(255, 191, 0, 0.06);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+/* NUMBER BADGE */
+
+.topPlaces .placeBadge {
+  position: relative;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(
+    135deg,
+    #ffdc65,
+    #ffb300
+  );
+  border: 1px solid #ffd15a;
+  border-radius: 9px;
+  color: #102b50;
+  font-size: 20px;
+  font-weight: 800;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
 }
 
-.App-link {
-  color: #61dafb;
+/* PLACE CONTENT */
+
+.topPlaces .placeBody {
+  position: relative;
+  flex: 1;
+  min-width: 0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.topPlaces .placeTitle {
+  margin: 0 0 8px;
+  color: #ffca35;
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.topPlaces .placeDesc {
+  margin: 0;
+  color: #e1eaf5;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.8;
+  overflow-wrap: break-word;
+}
+
+/* ARROW ICON */
+
+.topPlaces .placeArrow {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  padding-bottom: 3px;
+  background: #ffbf00;
+  border: 1px solid #ffd15a;
+  border-radius: 50%;
+  color: #102b50;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1;
+  transition: all 0.3s ease;
+}
+
+/* =========================================
+   ALTERNATE GOLDEN YELLOW CARDS
+========================================= */
+
+.topPlaces .placeCard:nth-of-type(even) {
+  background: linear-gradient(
+    120deg,
+    #ffe09a 0%,
+    #fff2cc 100%
+  );
+  border: 1px solid #e9ca7d !important;
+  border-left: 4px solid #102b50 !important;
+}
+
+.topPlaces .placeCard:nth-of-type(even)::before {
+  border-color: rgba(16, 43, 80, 0.05);
+}
+
+.topPlaces .placeCard:nth-of-type(even) .placeBadge {
+  background: linear-gradient(
+    135deg,
+    #102b50,
+    #204a78
+  );
+  border-color: #31577e;
+  color: #ffbf00;
+}
+
+.topPlaces .placeCard:nth-of-type(even) .placeTitle {
+  color: #102b50;
+}
+
+.topPlaces .placeCard:nth-of-type(even) .placeDesc {
+  color: #554a32;
+}
+
+.topPlaces .placeCard:nth-of-type(even) .placeArrow {
+  background: #102b50;
+  border-color: #204a78;
+  color: #ffbf00;
+}
+
+/* =========================================
+   HOVER EFFECTS
+========================================= */
+
+.topPlaces .placeCard:hover {
+  transform: translateY(-3px);
+  border-color: #f59e0b !important;
+  box-shadow: 0 8px 20px rgba(16, 43, 80, 0.15);
+}
+
+.topPlaces .placeCard:hover .placeBadge {
+  transform: scale(1.06);
+}
+
+.topPlaces .placeCard:hover .placeArrow {
+  transform: translateX(3px);
+  background: #f59e0b;
+  border-color: #f59e0b;
+  color: #102b50;
+}
+
+.topPlaces .placeCard:focus-visible {
+  outline: 2px solid #f59e0b;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .topPlaces {
+    padding: 15px;
+    gap: 13px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .topPlaces .sectionLead {
+    font-size: 19px;
+  }
+
+  .topPlaces .placeCard {
+    padding: 18px 15px;
+    gap: 14px;
+  }
+
+  .topPlaces .placeTitle {
+    font-size: 17px;
+  }
+
+  .topPlaces .placeDesc {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 576px) {
+  .topPlaces {
+    padding: 10px;
+    gap: 12px;
+    border-radius: 8px;
+  }
+
+  .topPlaces .sectionLead {
+    padding: 14px 12px;
+    font-size: 17px;
+    border-left-width: 4px;
+  }
+
+  .topPlaces .placeCard {
+    align-items: flex-start;
+    padding: 15px 12px;
+    gap: 11px;
+    border-radius: 7px;
+  }
+
+  .topPlaces .placeBadge {
+    width: 37px;
+    height: 37px;
+    border-radius: 6px;
+    font-size: 15px;
+  }
+
+  .topPlaces .placeTitle {
+    margin-bottom: 6px;
+    font-size: 16px;
+  }
+
+  .topPlaces .placeDesc {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .topPlaces .placeArrow {
+    align-self: center;
+    width: 23px;
+    height: 23px;
+    font-size: 19px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .topPlaces .placeCard,
+  .topPlaces .placeBadge,
+  .topPlaces .placeArrow {
+    transition: none;
+  }
+
+  .topPlaces .placeCard:hover,
+  .topPlaces .placeCard:hover .placeBadge,
+  .topPlaces .placeCard:hover .placeArrow {
+    transform: none;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   DK TOURS & TRAVELS - SERVICES SECTION
+========================================= */
+
+.services-section {
+  --service-navy: #102b50;
+  --service-blue: #204a78;
+  --service-yellow: #ffbf00;
+  --service-orange: #f59e0b;
+
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  width: 100%;
+  padding: 18px;
+  background: linear-gradient(
+    135deg,
+    #eaf0f8 0%,
+    #fff4d5 100%
+  );
+  border: 1px solid #d8e1ec;
+  border-radius: 12px;
+}
+
+/* =========================================
+   SERVICE CARD
+========================================= */
+
+.services-section .service-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  height: 100%;
+  padding: 25px 22px;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    #102b50 0%,
+    #204a78 100%
+  );
+  border: 1px solid #31577e;
+  border-bottom: 3px solid #ffbf00;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(16, 43, 80, 0.08);
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease,
+              border-color 0.3s ease;
+}
+
+/* DECORATIVE BACKGROUND */
+
+.services-section .service-card::before {
+  position: absolute;
+  top: -55px;
+  right: -45px;
+  width: 160px;
+  height: 160px;
+  border: 22px solid rgba(255, 191, 0, 0.07);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.services-section .service-card::after {
+  position: absolute;
+  bottom: -45px;
+  left: -40px;
+  width: 110px;
+  height: 110px;
+  background: rgba(255, 255, 255, 0.025);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+/* =========================================
+   SERVICE CONTENT
+========================================= */
+
+.services-section .service-content {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-width: 0;
+}
+
+.services-section .service-content h4 {
+  margin: 0 0 12px;
+  color: #ffca28;
+  font-size: 20px;
+  font-weight: 750;
+  line-height: 1.4;
+  overflow-wrap: break-word;
+  transition: color 0.3s ease;
+}
+
+/* HEADING UNDERLINE */
+
+.services-section .service-content .line {
+  display: block;
+  width: 45px;
+  height: 3px;
+  margin: 0 0 14px;
+  background: linear-gradient(
+    90deg,
+    #ffbf00,
+    #f59e0b
+  );
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+/* SERVICE DESCRIPTION */
+
+.services-section .service-content p {
+  margin: 0;
+  color: #e1eaf5;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.85;
+  overflow-wrap: break-word;
+}
+
+/* =========================================
+   SERVICE ARROW ICON
+========================================= */
+
+.services-section .service-icon {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(
+    135deg,
+    #ffda58,
+    #ffb300
+  );
+  border: 1px solid #ffd15a;
+  border-radius: 9px;
+  color: #102b50;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.services-section .service-icon i {
+  color: inherit;
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+/* =========================================
+   ALTERNATE GOLDEN YELLOW CARDS
+========================================= */
+
+.services-section .service-card:nth-child(even) {
+  background: linear-gradient(
+    135deg,
+    #ffd36b 0%,
+    #fff0bf 100%
+  );
+  border: 1px solid #e5c16d;
+  border-bottom: 3px solid #102b50;
+}
+
+.services-section .service-card:nth-child(even)::before {
+  border-color: rgba(16, 43, 80, 0.06);
+}
+
+.services-section .service-card:nth-child(even)::after {
+  background: rgba(16, 43, 80, 0.03);
+}
+
+.services-section .service-card:nth-child(even)
+.service-content h4 {
+  color: #102b50;
+}
+
+.services-section .service-card:nth-child(even)
+.service-content p {
+  color: #514329;
+}
+
+.services-section .service-card:nth-child(even)
+.service-content .line {
+  background: linear-gradient(
+    90deg,
+    #102b50,
+    #204a78
+  );
+}
+
+.services-section .service-card:nth-child(even)
+.service-icon {
+  background: linear-gradient(
+    135deg,
+    #102b50,
+    #204a78
+  );
+  border-color: #31577e;
+  color: #ffbf00;
+}
+
+/* =========================================
+   HOVER EFFECTS
+========================================= */
+
+.services-section .service-card:hover {
+  transform: translateY(-4px);
+  border-color: #f59e0b;
+  box-shadow: 0 10px 25px rgba(16, 43, 80, 0.15);
+}
+
+.services-section .service-card:hover
+.service-content .line {
+  width: 75px;
+}
+
+.services-section .service-card:hover .service-icon {
+  background: #f59e0b;
+  border-color: #f59e0b;
+  color: #102b50;
+  transform: rotate(-5deg);
+}
+
+.services-section .service-card:hover .service-icon i {
+  transform: translateX(3px);
+}
+
+.services-section .service-card:nth-child(even):hover
+.service-icon {
+  background: #102b50;
+  border-color: #102b50;
+  color: #ffca28;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .services-section {
+    gap: 14px;
+    padding: 14px;
+  }
+
+  .services-section .service-card {
+    padding: 20px 16px;
+    gap: 14px;
+  }
+
+  .services-section .service-content h4 {
+    font-size: 18px;
+  }
+
+  .services-section .service-content p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .services-section .service-icon {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+  .services-section {
+    grid-template-columns: 1fr;
+    padding: 12px;
+    gap: 14px;
+  }
+
+  .services-section .service-card {
+    padding: 20px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-section {
+    padding: 9px;
+    gap: 12px;
+    border-radius: 8px;
+  }
+
+  .services-section .service-card {
+    padding: 18px 13px;
+    gap: 12px;
+    border-radius: 8px;
+  }
+
+  .services-section .service-content h4 {
+    font-size: 16px;
+    margin-bottom: 9px;
+  }
+
+  .services-section .service-content .line {
+    width: 35px;
+    margin-bottom: 10px;
+  }
+
+  .services-section .service-content p {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  .services-section .service-icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 7px;
+  }
+
+  .services-section .service-icon i {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .services-section .service-card,
+  .services-section .service-icon,
+  .services-section .service-icon i,
+  .services-section .service-content .line {
+    transition: none;
+  }
+
+  .services-section .service-card:hover,
+  .services-section .service-card:hover .service-icon,
+  .services-section .service-card:hover .service-icon i {
+    transform: none;
+  }
+}
+
+
+.services-section {
+  --service-navy: #102b50;
+  --service-blue: #204a78;
+  --service-yellow: #ffbf00;
+  --service-orange: #f59e0b;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  width: 100%;
+  padding: 18px;
+  background: linear-gradient(
+    135deg,
+    #eaf0f8 0%,
+    #fff4d5 100%
+  );
+  border: 1px solid #d8e1ec;
+  border-radius: 12px;
+}
+
+.services-section .service-card {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   DK TOURS & TRAVELS - KEYWORD GRID
+========================================= */
+
+div.keyword-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+  width: 100%;
+  margin: 20px 0;
+  padding: 15px;
+  background: linear-gradient(
+    135deg,
+    #eaf0f8,
+    #fff4d5
+  );
+  border: 1px solid #d5dfeb;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   INDIVIDUAL KEYWORD CARD
+========================================= */
+
+.keyword-grid > .keyword-item {
+  position: relative;
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px !important;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 58px;
+  height: 100%;
+  margin: 0 !important;
+  padding: 12px 14px !important;
+
+  background: linear-gradient(
+    120deg,
+    #102b50,
+    #204a78
+  ) !important;
+
+  border: 1px solid #31577e !important;
+  border-radius: 7px !important;
+
+  color: #ffffff !important;
+  font-size: 14px !important;
+  font-weight: 600;
+  line-height: 1.6;
+
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  box-sizing: border-box;
+
+  box-shadow: 0 3px 8px rgba(16, 43, 80, 0.08);
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+/* =========================================
+   KEYWORD BULLET
+========================================= */
+
+.keyword-grid > .keyword-item > .keyword-bullet {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  width: 27px;
+  height: 27px;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: linear-gradient(
+    135deg,
+    #ffda65,
+    #ffb300
+  ) !important;
+
+  border: 1px solid #ffd15a;
+  border-radius: 5px;
+
+  color: #102b50 !important;
+  font-size: 0 !important;
+  line-height: 1;
+  box-sizing: border-box;
+}
+
+/* REPLACE DASH WITH CHECKMARK */
+
+.keyword-grid .keyword-bullet::before {
+  content: "\2713" !important;
+  display: block;
+  font-size: 16px !important;
+  font-weight: 800;
+  line-height: 1;
+}
+
+/* =========================================
+   GOLDEN YELLOW ALTERNATE CARDS
+========================================= */
+
+.keyword-grid > .keyword-item:nth-child(4n + 2),
+.keyword-grid > .keyword-item:nth-child(4n + 3) {
+  background: linear-gradient(
+    135deg,
+    #ffdf85,
+    #fff1c5
+  ) !important;
+
+  border: 1px solid #e7c773 !important;
+  color: #102b50 !important;
+}
+
+.keyword-grid > .keyword-item:nth-child(4n + 2)
+.keyword-bullet,
+.keyword-grid > .keyword-item:nth-child(4n + 3)
+.keyword-bullet {
+  background: linear-gradient(
+    135deg,
+    #102b50,
+    #204a78
+  ) !important;
+
+  border-color: #31577e;
+  color: #ffbf00 !important;
+}
+
+/* =========================================
+   HOVER EFFECT
+========================================= */
+
+.keyword-grid > .keyword-item:hover {
+  transform: translateY(-2px);
+  border-color: #f59e0b !important;
+  box-shadow: 0 6px 15px rgba(16, 43, 80, 0.15);
+}
+
+/* =========================================
+   TABLET VIEW - TWO COLUMNS
+========================================= */
+
+@media (max-width: 991px) {
+  div.keyword-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    padding: 12px;
+  }
+
+  .keyword-grid > .keyword-item {
+    padding: 11px 12px !important;
+    font-size: 13px !important;
+    gap: 9px !important;
+  }
+
+  .keyword-grid .keyword-bullet {
+    width: 25px;
+    height: 25px;
+  }
+}
+
+/* =========================================
+   MOBILE VIEW - ONE COLUMN
+========================================= */
+
+@media (max-width: 767px) {
+  div.keyword-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    padding: 10px;
+    gap: 9px !important;
+    margin: 15px 0;
+    border-radius: 8px;
+  }
+
+  .keyword-grid > .keyword-item {
+    min-height: 48px;
+    padding: 11px 12px !important;
+    font-size: 13px !important;
+    border-radius: 6px !important;
+  }
+
+  /* ALTERNATING NAVY AND YELLOW ON MOBILE */
+
+  .keyword-grid > .keyword-item:nth-child(odd) {
+    background: linear-gradient(
+      120deg,
+      #102b50,
+      #204a78
+    ) !important;
+
+    border-color: #31577e !important;
+    color: #ffffff !important;
+  }
+
+  .keyword-grid > .keyword-item:nth-child(even) {
+    background: linear-gradient(
+      135deg,
+      #ffdf85,
+      #fff1c5
+    ) !important;
+
+    border-color: #e7c773 !important;
+    color: #102b50 !important;
+  }
+
+  .keyword-grid > .keyword-item:nth-child(odd)
+  .keyword-bullet {
+    background: #ffbf00 !important;
+    border-color: #ffd15a;
+    color: #102b50 !important;
+  }
+
+  .keyword-grid > .keyword-item:nth-child(even)
+  .keyword-bullet {
+    background: #102b50 !important;
+    border-color: #31577e;
+    color: #ffbf00 !important;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .keyword-grid > .keyword-item {
+    transition: none;
+  }
+
+  .keyword-grid > .keyword-item:hover {
+    transform: none;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   DK TOURS & TRAVELS - WHY CHOOSE SECTION
+========================================= */
+
+#why-choose-section.why-choose-section {
+  --dk-navy: #102b50;
+  --dk-blue: #204a78;
+  --dk-yellow: #ffbf00;
+  --dk-orange: #f59e0b;
+
+  position: relative;
+  width: 100%;
+  margin: 30px 0;
+  padding: 25px 20px;
+  background: linear-gradient(
+    135deg,
+    #eaf0f8 0%,
+    #fff4d5 100%
+  );
+  border: 1px solid #d8e1ec;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION TITLE
+========================================= */
+
+#why-choose-section .section-title {
+  position: relative;
+  margin: 0 0 30px;
+  padding: 22px 15px 25px;
+  background: linear-gradient(
+    120deg,
+    #081d38,
+    #204a78
+  );
+  border: 1px solid #31577e;
+  border-radius: 9px;
+  color: #ffffff !important;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.5;
+  text-align: center;
+}
+
+#why-choose-section .section-title span {
+  color: #ffbf00 !important;
+}
+
+#why-choose-section .section-title::after {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  width: 65px;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    #ffbf00,
+    #f59e0b
+  );
+  border-radius: 10px;
+  transform: translateX(-50%);
+  content: "";
+}
+
+/* =========================================
+   BENTO GRID
+========================================= */
+
+#why-choose-section .bento-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 16px;
+  width: 100%;
+}
+
+/* =========================================
+   BENTO CARD - NAVY BLUE
+========================================= */
+
+#why-choose-section .bento-grid > .bento-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  min-height: 220px;
+  margin: 0;
+  padding: 22px;
+  overflow: hidden;
+
+  background: linear-gradient(
+    145deg,
+    #102b50 0%,
+    #204a78 100%
+  ) !important;
+
+  border: 1px solid #31577e !important;
+  border-radius: 12px;
+
+  box-sizing: border-box;
+  box-shadow: 0 4px 15px rgba(16, 43, 80, 0.09);
+
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease,
+              border-color 0.3s ease;
+}
+
+/* =========================================
+   DECORATIVE CORNER RINGS
+========================================= */
+
+#why-choose-section .bento-card::before {
+  position: absolute;
+  top: -65px;
+  right: -65px;
+  width: 180px;
+  height: 180px;
+  border: 22px solid rgba(255, 191, 0, 0.08);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+#why-choose-section .bento-card::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(
+    135deg,
+    transparent 50%,
+    rgba(255, 191, 0, 0.15) 50%
+  );
+  content: "";
+  pointer-events: none;
+}
+
+/* =========================================
+   NUMBER BADGE
+========================================= */
+
+#why-choose-section .bento-card .bento-number {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  width: 54px;
+  height: 54px;
+  margin: 0 0 18px;
+
+  background: linear-gradient(
+    135deg,
+    #ffdf70,
+    #ffb300
+  );
+
+  border: 1px solid #ffd15a;
+  border-radius: 10px;
+
+  color: #102b50;
+  font-size: 23px;
+  font-weight: 850;
+  line-height: 1;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease;
+}
+
+/* LARGE BACKGROUND NUMBER */
+
+#why-choose-section .bento-card .bento-number::after {
+  position: absolute;
+  top: -10px;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: 1px solid rgba(255, 191, 0, 0.25);
+  border-radius: 10px;
+  transform: rotate(-12deg);
+  content: "";
+  pointer-events: none;
+}
+
+/* =========================================
+   CARD HEADING
+========================================= */
+
+#why-choose-section .bento-card h4 {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  margin: 0 0 14px;
+  padding-bottom: 13px;
+
+  color: #ffca35 !important;
+  font-size: 20px;
+  font-weight: 750;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+#why-choose-section .bento-card h4::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 38px;
+  height: 3px;
+  background: #ffbf00;
+  border-radius: 10px;
+  content: "";
+  transition: width 0.3s ease;
+}
+
+/* =========================================
+   CARD DESCRIPTION
+========================================= */
+
+#why-choose-section .bento-card p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #e1eaf5 !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.85;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   GOLDEN YELLOW CHECKERBOARD CARDS
+========================================= */
+
+#why-choose-section .bento-card:nth-child(4n + 2),
+#why-choose-section .bento-card:nth-child(4n + 3) {
+  background: linear-gradient(
+    145deg,
+    #ffd36b 0%,
+    #fff0bf 100%
+  ) !important;
+
+  border: 1px solid #e5c16d !important;
+}
+
+#why-choose-section .bento-card:nth-child(4n + 2)::before,
+#why-choose-section .bento-card:nth-child(4n + 3)::before {
+  border-color: rgba(16, 43, 80, 0.07);
+}
+
+#why-choose-section .bento-card:nth-child(4n + 2)::after,
+#why-choose-section .bento-card:nth-child(4n + 3)::after {
+  background: linear-gradient(
+    135deg,
+    transparent 50%,
+    rgba(16, 43, 80, 0.1) 50%
+  );
+}
+
+/* GOLDEN CARD NUMBER */
+
+#why-choose-section .bento-card:nth-child(4n + 2) .bento-number,
+#why-choose-section .bento-card:nth-child(4n + 3) .bento-number {
+  background: linear-gradient(
+    135deg,
+    #102b50,
+    #204a78
+  );
+
+  border-color: #31577e;
+  color: #ffbf00;
+}
+
+#why-choose-section .bento-card:nth-child(4n + 2) .bento-number::after,
+#why-choose-section .bento-card:nth-child(4n + 3) .bento-number::after {
+  border-color: rgba(16, 43, 80, 0.25);
+}
+
+/* GOLDEN CARD HEADING */
+
+#why-choose-section .bento-card:nth-child(4n + 2) h4,
+#why-choose-section .bento-card:nth-child(4n + 3) h4 {
+  color: #102b50 !important;
+}
+
+#why-choose-section .bento-card:nth-child(4n + 2) h4::after,
+#why-choose-section .bento-card:nth-child(4n + 3) h4::after {
+  background: #102b50;
+}
+
+/* GOLDEN CARD DESCRIPTION */
+
+#why-choose-section .bento-card:nth-child(4n + 2) p,
+#why-choose-section .bento-card:nth-child(4n + 3) p {
+  color: #514329 !important;
+}
+
+/* =========================================
+   HOVER EFFECTS
+========================================= */
+
+#why-choose-section .bento-grid > .bento-card:hover {
+  transform: translateY(-4px);
+  border-color: #f59e0b !important;
+  box-shadow: 0 10px 25px rgba(16, 43, 80, 0.16);
+}
+
+#why-choose-section .bento-card:hover .bento-number {
+  transform: rotate(-5deg) scale(1.06);
+}
+
+#why-choose-section .bento-card:hover h4::after {
+  width: 70px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  #why-choose-section.why-choose-section {
+    padding: 18px 14px;
+  }
+
+  #why-choose-section .section-title {
+    font-size: 24px;
+    margin-bottom: 22px;
+  }
+
+  #why-choose-section .bento-grid {
+    gap: 13px;
+  }
+
+  #why-choose-section .bento-grid > .bento-card {
+    padding: 18px;
+    min-height: 200px;
+  }
+
+  #why-choose-section .bento-card h4 {
+    font-size: 18px;
+  }
+
+  #why-choose-section .bento-card p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  #why-choose-section .bento-card .bento-number {
+    width: 46px;
+    height: 46px;
+    font-size: 20px;
+  }
+}
+
+/* =========================================
+   MOBILE VIEW - ONE CARD PER ROW
+========================================= */
+
+@media (max-width: 767px) {
+  #why-choose-section.why-choose-section {
+    padding: 12px;
+    margin: 20px 0;
+    border-radius: 9px;
+  }
+
+  #why-choose-section .section-title {
+    font-size: 21px;
+    padding: 17px 12px 23px;
+    margin-bottom: 16px;
+  }
+
+  #why-choose-section .bento-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+  }
+
+  #why-choose-section .bento-grid > .bento-card {
+    padding: 20px 17px;
+    min-height: auto;
+    border-radius: 9px;
+  }
+
+  #why-choose-section .bento-card h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+  }
+
+  #why-choose-section .bento-card p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  #why-choose-section .bento-card .bento-number {
+    width: 43px;
+    height: 43px;
+    font-size: 19px;
+    margin-bottom: 14px;
+    border-radius: 8px;
+  }
+
+  /* ALTERNATE COLORS ON MOBILE */
+
+  #why-choose-section .bento-grid > .bento-card:nth-child(odd) {
+    background: linear-gradient(
+      145deg,
+      #102b50,
+      #204a78
+    ) !important;
+
+    border-color: #31577e !important;
+  }
+
+  #why-choose-section .bento-grid > .bento-card:nth-child(even) {
+    background: linear-gradient(
+      145deg,
+      #ffd36b,
+      #fff0bf
+    ) !important;
+
+    border-color: #e5c16d !important;
+  }
+
+  #why-choose-section .bento-card:nth-child(odd) h4 {
+    color: #ffca35 !important;
+  }
+
+  #why-choose-section .bento-card:nth-child(even) h4 {
+    color: #102b50 !important;
+  }
+
+  #why-choose-section .bento-card:nth-child(odd) p {
+    color: #e1eaf5 !important;
+  }
+
+  #why-choose-section .bento-card:nth-child(even) p {
+    color: #514329 !important;
+  }
+
+  #why-choose-section .bento-card:nth-child(odd) .bento-number {
+    background: #ffbf00;
+    color: #102b50;
+    border-color: #ffd15a;
+  }
+
+  #why-choose-section .bento-card:nth-child(even) .bento-number {
+    background: #102b50;
+    color: #ffbf00;
+    border-color: #31577e;
+  }
+
+  #why-choose-section .bento-card:nth-child(odd) h4::after {
+    background: #ffbf00;
+  }
+
+  #why-choose-section .bento-card:nth-child(even) h4::after {
+    background: #102b50;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE VIEW
+========================================= */
+
+@media (max-width: 380px) {
+  #why-choose-section.why-choose-section {
+    padding: 9px;
+  }
+
+  #why-choose-section .section-title {
+    font-size: 19px;
+  }
+
+  #why-choose-section .bento-grid > .bento-card {
+    padding: 16px 13px;
+  }
+
+  #why-choose-section .bento-card h4 {
+    font-size: 16px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  #why-choose-section .bento-card,
+  #why-choose-section .bento-number,
+  #why-choose-section .bento-card h4::after {
+    transition: none;
+  }
+
+  #why-choose-section .bento-card:hover,
+  #why-choose-section .bento-card:hover .bento-number {
+    transform: none;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   DK TOURS & TRAVELS - FAQ SECTION
+========================================= */
+
+.twm-faq-section-1 {
+  --faq-navy: #102b50;
+  --faq-blue: #204a78;
+  --faq-yellow: #ffbf00;
+  --faq-orange: #f59e0b;
+
+  margin-top: 25px;
+  margin-bottom: 30px;
+}
+
+/* =========================================
+   FAQ MAIN WRAPPER
+========================================= */
+
+.twm-faq-section-1 .twm-faq-info-wrap {
+  position: relative;
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(
+    135deg,
+    #eaf0f8 0%,
+    #fff4d5 100%
+  );
+  border: 1px solid #d8e1ec;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   FAQ SECTION HEADING
+========================================= */
+
+.twm-faq-section-1 .section-head {
+  position: relative;
+  margin: 0 0 24px;
+  padding: 25px 20px 30px;
+  overflow: hidden;
+  background: linear-gradient(
+    120deg,
+    #081d38,
+    #204a78
+  );
+  border: 1px solid #31577e;
+  border-radius: 9px;
+  text-align: center;
+}
+
+.twm-faq-section-1 .section-head::before {
+  position: relative;
+  display: block;
+  margin-bottom: 10px;
+  content: "YOUR TRAVEL QUESTIONS ANSWERED";
+  color: #ffbf00;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.6;
+}
+
+.twm-faq-section-1 .section-head::after {
+  position: absolute;
+  bottom: 13px;
+  left: 50%;
+  width: 65px;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    #ffbf00,
+    #f59e0b
+  );
+  border-radius: 10px;
+  transform: translateX(-50%);
+  content: "";
+}
+
+.twm-faq-section-1 .section-head .twm-large-title {
+  position: relative;
+  margin: 0 !important;
+  color: #ffffff !important;
+  font-size: clamp(21px, 2.2vw, 30px);
+  font-weight: 800;
+  line-height: 1.45;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.twm-faq-section-1 .twm-large-title span {
+  color: #ffbf00 !important;
+}
+
+/* =========================================
+   FAQ CONTENT AREA
+========================================= */
+
+.twm-faq-section-1 .twm-faq-info {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+}
+
+.twm-faq-section-1 #sf-faq-accordion {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  counter-reset: faq-counter;
+}
+
+/* =========================================
+   INDIVIDUAL ACCORDION ITEM
+========================================= */
+
+#sf-faq-accordion .accordion-item {
+  position: relative;
+  margin: 0 0 12px !important;
+  padding: 0 !important;
+  overflow: hidden;
+
+  background: #fff5d9;
+  border: 1px solid #31577e !important;
+  border-radius: 8px !important;
+
+  box-shadow: 0 3px 10px rgba(16, 43, 80, 0.07);
+  counter-increment: faq-counter;
+
+  transition: border-color 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+#sf-faq-accordion .accordion-item:last-child {
+  margin-bottom: 0 !important;
+}
+
+#sf-faq-accordion .accordion-header {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent;
+}
+
+/* =========================================
+   FAQ QUESTION BUTTON
+========================================= */
+
+#sf-faq-accordion .accordion-button {
+  position: relative;
+  display: flex !important;
+  align-items: center;
+  gap: 13px;
+
+  width: 100%;
+  min-height: 65px;
+  margin: 0 !important;
+  padding: 15px 17px !important;
+
+  background: linear-gradient(
+    110deg,
+    #102b50,
+    #204a78
+  ) !important;
+
+  border: none !important;
+  border-radius: 0 !important;
+  color: #ffffff !important;
+
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.6;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+
+  box-shadow: none !important;
+  cursor: pointer;
+
+  transition: background 0.3s ease,
+              color 0.3s ease;
+}
+
+/* =========================================
+   AUTOMATIC FAQ NUMBER
+========================================= */
+
+#sf-faq-accordion .accordion-button::before {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  width: 35px;
+  height: 35px;
+
+  content: counter(faq-counter, decimal-leading-zero);
+
+  background: linear-gradient(
+    135deg,
+    #ffda65,
+    #ffb300
+  );
+
+  border: 1px solid #ffd15a;
+  border-radius: 6px;
+
+  color: #102b50;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+/* =========================================
+   PLUS ICON - CLOSED QUESTION
+========================================= */
+
+#sf-faq-accordion .accordion-button::after {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  width: 29px;
+  height: 29px;
+  margin-left: auto;
+
+  background: rgba(255, 191, 0, 0.12) !important;
+  background-image: none !important;
+
+  border: 1px solid rgba(255, 191, 0, 0.35);
+  border-radius: 5px;
+
+  content: "+";
+  color: #ffbf00;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1;
+
+  transform: none !important;
+  transition: background 0.3s ease;
+}
+
+/* =========================================
+   ACTIVE QUESTION - GOLDEN YELLOW
+========================================= */
+
+#sf-faq-accordion .accordion-button:not(.collapsed) {
+  background: linear-gradient(
+    110deg,
+    #ffbf00 0%,
+    #ffdf85 100%
+  ) !important;
+
+  color: #102b50 !important;
+  box-shadow: none !important;
+}
+
+/* ACTIVE NUMBER */
+
+#sf-faq-accordion
+.accordion-button:not(.collapsed)::before {
+  background: linear-gradient(
+    135deg,
+    #102b50,
+    #204a78
+  );
+
+  border-color: #31577e;
+  color: #ffbf00;
+}
+
+/* MINUS ICON - OPEN QUESTION */
+
+#sf-faq-accordion
+.accordion-button:not(.collapsed)::after {
+  content: "\2212";
+
+  background: #102b50 !important;
+  border-color: #102b50;
+  color: #ffbf00;
+
+  transform: none !important;
+}
+
+/* =========================================
+   FAQ ANSWER SECTION
+========================================= */
+
+#sf-faq-accordion .accordion-body {
+  position: relative;
+  padding: 19px 22px 20px !important;
+
+  background: linear-gradient(
+    135deg,
+    #fff9e9,
+    #fff0c5
+  ) !important;
+
+  border: none;
+  border-top: 1px solid #e8c76d;
+  border-left: 3px solid #ffbf00;
+
+  color: #35465c !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+#sf-faq-accordion .accordion-body p {
+  margin: 0 0 10px;
+  padding: 0;
+
+  color: #35465c !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.9;
+}
+
+#sf-faq-accordion .accordion-body p:last-child {
+  margin-bottom: 0;
+}
+
+#sf-faq-accordion .accordion-body strong {
+  color: #102b50;
+  font-weight: 700;
+}
+
+#sf-faq-accordion .accordion-body a {
+  color: #102b50;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* =========================================
+   HOVER AND FOCUS EFFECTS
+========================================= */
+
+#sf-faq-accordion .accordion-item:hover {
+  border-color: #f59e0b !important;
+  box-shadow: 0 5px 16px rgba(16, 43, 80, 0.13);
+}
+
+#sf-faq-accordion .accordion-button.collapsed:hover {
+  background: linear-gradient(
+    110deg,
+    #173b65,
+    #28598b
+  ) !important;
+}
+
+#sf-faq-accordion .accordion-button:hover::after {
+  background: #ffbf00 !important;
+  border-color: #ffbf00;
+  color: #102b50;
+}
+
+#sf-faq-accordion
+.accordion-button:not(.collapsed):hover::after {
+  background: #102b50 !important;
+  border-color: #102b50;
+  color: #ffbf00;
+}
+
+#sf-faq-accordion .accordion-button:focus {
+  box-shadow: none !important;
+}
+
+#sf-faq-accordion .accordion-button:focus-visible {
+  outline: 2px solid #f59e0b;
+  outline-offset: -4px;
+}
+
+/* =========================================
+   ACTIVE ACCORDION BORDER
+========================================= */
+
+#sf-faq-accordion
+.accordion-item:has(.accordion-button:not(.collapsed)) {
+  border-color: #e4b548 !important;
+  box-shadow: 0 4px 14px rgba(181, 128, 0, 0.1);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .twm-faq-section-1 .twm-faq-info-wrap {
+    padding: 15px;
+  }
+
+  .twm-faq-section-1 .section-head {
+    padding: 22px 15px 28px;
+    margin-bottom: 20px;
+  }
+
+  #sf-faq-accordion .accordion-button {
+    padding: 13px 14px !important;
+    font-size: 14px;
+    gap: 10px;
+  }
+
+  #sf-faq-accordion .accordion-body {
+    padding: 16px 18px !important;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+  .twm-faq-section-1 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  .twm-faq-section-1 .twm-faq-info-wrap {
+    padding: 10px;
+    border-radius: 9px;
+  }
+
+  .twm-faq-section-1 .section-head {
+    padding: 20px 12px 26px;
+    margin-bottom: 15px;
+    border-radius: 7px;
+  }
+
+  .twm-faq-section-1 .section-head::before {
+    font-size: 9px;
+    letter-spacing: 1.3px;
+  }
+
+  .twm-faq-section-1 .section-head .twm-large-title {
+    font-size: 21px;
+    line-height: 1.5;
+  }
+
+  #sf-faq-accordion .accordion-item {
+    margin-bottom: 10px !important;
+    border-radius: 6px !important;
+  }
+
+  #sf-faq-accordion .accordion-button {
+    min-height: 58px;
+    padding: 12px 10px !important;
+    gap: 9px;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  #sf-faq-accordion .accordion-button::before {
+    width: 28px;
+    height: 28px;
+    font-size: 12px;
+    border-radius: 5px;
+  }
+
+  #sf-faq-accordion .accordion-button::after {
+    width: 24px;
+    height: 24px;
+    font-size: 19px;
+    border-radius: 4px;
+  }
+
+  #sf-faq-accordion .accordion-body {
+    padding: 14px 13px !important;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  #sf-faq-accordion .accordion-body p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 380px) {
+  .twm-faq-section-1 .twm-faq-info-wrap {
+    padding: 8px;
+  }
+
+  .twm-faq-section-1 .section-head .twm-large-title {
+    font-size: 18px;
+  }
+
+  #sf-faq-accordion .accordion-button {
+    font-size: 12px;
+    gap: 7px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  #sf-faq-accordion .accordion-item,
+  #sf-faq-accordion .accordion-button,
+  #sf-faq-accordion .accordion-button::after,
+  #sf-faq-accordion .collapsing {
+    transition: none !important;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   DK TOURS & TRAVELS - ROUTE LIST
+========================================= */
+
+.routeList {
+  --route-navy: #102b50;
+  --route-blue: #204a78;
+  --route-yellow: #ffbf00;
+  --route-orange: #f59e0b;
+
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 12px;
+
+  width: 100%;
+  margin: 20px 0;
+  padding: 12px;
+
+  background: linear-gradient(
+    145deg,
+    #eaf0f8,
+    #fff4d5
+  );
+
+  border: 1px solid #d8e1ec;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   ROUTE ITEM CARD
+========================================= */
+
+.routeList > .routeItem {
+  position: relative;
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 100px;
+  margin: 0 !important;
+  padding: 10px 12px !important;
+
+  background: linear-gradient(
+    115deg,
+    #102b50 0%,
+    #204a78 100%
+  ) !important;
+
+  border: 1px solid #31577e !important;
+  border-radius: 9px;
+
+  text-decoration: none !important;
+  color: #ffffff !important;
+
+  overflow: hidden;
+  box-sizing: border-box;
+
+  box-shadow: 0 3px 10px rgba(16, 43, 80, 0.08);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* =========================================
+   DECORATIVE BACKGROUND RING
+========================================= */
+
+.routeList .routeItem::before {
+  position: absolute;
+  top: -55px;
+  right: -45px;
+
+  width: 140px;
+  height: 140px;
+
+  border: 18px solid rgba(255, 191, 0, 0.07);
+  border-radius: 50%;
+
+  content: "";
+  pointer-events: none;
+}
+
+/* =========================================
+   DESTINATION IMAGE
+========================================= */
+
+.routeList .routeThumb {
+  position: relative;
+  flex-shrink: 0;
+
+  width: 85px;
+  height: 80px;
+  margin: 0;
+  padding: 0;
+
+  background: #ffffff;
+  border: 1px solid rgba(255, 191, 0, 0.6);
+  border-radius: 7px;
+
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.routeList .routeThumb img {
+  display: block;
+
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 0;
+  transition: transform 0.5s ease;
+}
+
+/* =========================================
+   ROUTE CONTENT
+========================================= */
+
+.routeList .routeMeta {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+
+  flex: 1;
+  min-width: 0;
+  gap: 6px;
+
+  margin: 0;
+  padding: 0;
+}
+
+/* SMALL ROUTE LABEL */
+
+.routeList .routeMeta::before {
+  display: block;
+
+  content: "EXPLORE DESTINATION";
+
+  color: #ffda65;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  line-height: 1.4;
+}
+
+/* =========================================
+   ROUTE TITLE
+========================================= */
+
+.routeList .routeTitle {
+  display: block;
+
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  color: #ffffff !important;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+
+  text-align: left;
+  text-transform: none;
+  white-space: normal;
+  overflow-wrap: anywhere;
+
+  transition: color 0.3s ease;
+}
+
+/* =========================================
+   ANIMATED UNDERLINE
+========================================= */
+
+.routeList .routeUnderline {
+  display: block;
+
+  width: 35px;
+  height: 3px;
+  margin-top: 2px;
+
+  background: linear-gradient(
+    90deg,
+    #ffbf00,
+    #f59e0b
+  );
+
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+/* =========================================
+   ROUTE ARROW
+========================================= */
+
+.routeList .routeArrow {
+  position: relative;
+  z-index: 1;
+
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 35px;
+  height: 35px;
+  margin: 0;
+  padding: 0;
+
+  background: linear-gradient(
+    135deg,
+    #ffdc70,
+    #ffb300
+  );
+
+  border: 1px solid #ffd15a;
+  border-radius: 50%;
+
+  color: #102b50 !important;
+  font-size: 0 !important;
+  line-height: 1;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+/* REPLACE EXISTING ARROW */
+
+.routeList .routeArrow::before {
+  display: block;
+
+  content: "\2192";
+
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* =========================================
+   GOLDEN YELLOW ALTERNATE CARDS
+========================================= */
+
+.routeList > .routeItem:nth-child(even) {
+  background: linear-gradient(
+    115deg,
+    #ffd36b 0%,
+    #fff0bf 100%
+  ) !important;
+
+  border: 1px solid #e5c16d !important;
+  color: #102b50 !important;
+}
+
+.routeList > .routeItem:nth-child(even)::before {
+  border-color: rgba(16, 43, 80, 0.06);
+}
+
+.routeList > .routeItem:nth-child(even) .routeThumb {
+  border-color: #d5b35e;
+}
+
+.routeList > .routeItem:nth-child(even) .routeMeta::before {
+  color: #785000;
+}
+
+.routeList > .routeItem:nth-child(even) .routeTitle {
+  color: #102b50 !important;
+}
+
+.routeList > .routeItem:nth-child(even) .routeUnderline {
+  background: linear-gradient(
+    90deg,
+    #102b50,
+    #204a78
+  );
+}
+
+.routeList > .routeItem:nth-child(even) .routeArrow {
+  background: linear-gradient(
+    135deg,
+    #102b50,
+    #204a78
+  );
+
+  border-color: #31577e;
+  color: #ffbf00 !important;
+}
+
+/* =========================================
+   HOVER EFFECTS
+========================================= */
+
+.routeList > .routeItem:hover {
+  transform: translateY(-3px);
+
+  border-color: #f59e0b !important;
+
+  box-shadow: 0 7px 18px rgba(16, 43, 80, 0.17);
+
+  text-decoration: none !important;
+}
+
+.routeList .routeItem:hover .routeThumb img {
+  transform: scale(1.12);
+}
+
+.routeList .routeItem:hover .routeUnderline {
+  width: 65px;
+}
+
+.routeList .routeItem:hover .routeArrow {
+  transform: translateX(3px);
+}
+
+.routeList > .routeItem:nth-child(odd):hover .routeTitle {
+  color: #ffda65 !important;
+}
+
+.routeList > .routeItem:nth-child(even):hover .routeTitle {
+  color: #081d38 !important;
+}
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
+
+.routeList > .routeItem:focus-visible {
+  outline: 2px solid #f59e0b;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .routeList {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .routeList > .routeItem {
+    min-height: 90px;
+    padding: 9px 10px !important;
+    gap: 11px;
+  }
+
+  .routeList .routeThumb {
+    width: 75px;
+    height: 70px;
+  }
+
+  .routeList .routeTitle {
+    font-size: 15px;
+  }
+
+  .routeList .routeArrow {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+/* =========================================
+   MOBILE VIEW - ONE ROUTE PER ROW
+========================================= */
+
+@media (max-width: 767px) {
+  .routeList {
+    grid-template-columns: minmax(0, 1fr) !important;
+
+    gap: 10px;
+    padding: 8px;
+    margin: 15px 0;
+
+    border-radius: 9px;
+  }
+
+  .routeList > .routeItem {
+    min-height: 84px;
+    padding: 9px !important;
+    gap: 10px;
+
+    border-radius: 7px;
+  }
+
+  .routeList .routeThumb {
+    width: 68px;
+    height: 65px;
+
+    border-radius: 6px;
+  }
+
+  .routeList .routeMeta {
+    gap: 5px;
+  }
+
+  .routeList .routeMeta::before {
+    font-size: 8px;
+    letter-spacing: 0.7px;
+  }
+
+  .routeList .routeTitle {
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+  }
+
+  .routeList .routeUnderline {
+    width: 28px;
+    height: 2px;
+  }
+
+  .routeList .routeArrow {
+    width: 29px;
+    height: 29px;
+  }
+
+  .routeList .routeArrow::before {
+    font-size: 16px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE VIEW
+========================================= */
+
+@media (max-width: 380px) {
+  .routeList {
+    padding: 6px;
+    gap: 8px;
+  }
+
+  .routeList > .routeItem {
+    padding: 8px !important;
+    gap: 8px;
+  }
+
+  .routeList .routeThumb {
+    width: 57px;
+    height: 60px;
+  }
+
+  .routeList .routeTitle {
+    font-size: 12px;
+  }
+
+  .routeList .routeArrow {
+    width: 25px;
+    height: 25px;
+  }
+
+  .routeList .routeArrow::before {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .routeList .routeItem,
+  .routeList .routeThumb img,
+  .routeList .routeTitle,
+  .routeList .routeUnderline,
+  .routeList .routeArrow {
+    transition: none !important;
+  }
+
+  .routeList .routeItem:hover,
+  .routeList .routeItem:hover .routeThumb img,
+  .routeList .routeItem:hover .routeArrow {
+    transform: none;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   DK TOURS & TRAVELS - CONTACT INFORMATION
+========================================= */
+
+.pc-contact {
+  --pc-navy: #102b50;
+  --pc-blue: #204a78;
+  --pc-yellow: #ffbf00;
+  --pc-orange: #f59e0b;
+
+  position: relative;
+  width: 100%;
+  margin: 25px 0;
+  padding: 12px;
+
+  background: linear-gradient(
+    145deg,
+    #eaf0f8,
+    #fff4d5
+  );
+
+  border: 1px solid #d8e1ec;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   CONTACT MAIN TITLE
+========================================= */
+
+.pc-contact .pc-title {
+  position: relative;
+  margin: 0 0 16px !important;
+  padding: 22px 12px 25px;
+
+  background: linear-gradient(
+    120deg,
+    #081d38,
+    #204a78
+  );
+
+  border: 1px solid #31577e;
+  border-radius: 9px;
+
+  color: #ffffff !important;
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* COMPANY NAME */
+
+.pc-contact .pc-title::before {
+  display: block;
+  margin-bottom: 8px;
+
+  content: "DK TOURS & TRAVELS";
+
+  color: #ffbf00;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+/* TITLE UNDERLINE */
+
+.pc-contact .pc-title::after {
+  position: absolute;
+  bottom: 11px;
+  left: 50%;
+
+  width: 55px;
+  height: 3px;
+
+  background: linear-gradient(
+    90deg,
+    #ffbf00,
+    #f59e0b
+  );
+
+  border-radius: 10px;
+  transform: translateX(-50%);
+  content: "";
+}
+
+/* =========================================
+   SINGLE COLUMN CONTACT GRID
+========================================= */
+
+.pc-contact .pc-grid {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  align-items: stretch;
+  gap: 14px;
+
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* =========================================
+   CONTACT TILE COMMON DESIGN
+========================================= */
+
+.pc-contact .pc-grid > .pc-tile {
+  position: relative;
+
+  display: flex !important;
+  flex-direction: column;
+  align-items: stretch;
+
+  width: 100%;
+  min-width: 0;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 18px !important;
+
+  background: linear-gradient(
+    135deg,
+    #102b50,
+    #204a78
+  ) !important;
+
+  border: 1px solid #31577e !important;
+  border-radius: 9px;
+
+  color: #ffffff;
+
+  overflow: hidden;
+  box-sizing: border-box;
+
+  box-shadow: 0 4px 12px rgba(16, 43, 80, 0.08);
+
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* DECORATIVE BACKGROUND */
+
+.pc-contact .pc-tile::before {
+  position: absolute;
+  top: -65px;
+  right: -60px;
+
+  width: 170px;
+  height: 170px;
+
+  border: 22px solid rgba(255, 191, 0, 0.07);
+  border-radius: 50%;
+
+  content: "";
+  pointer-events: none;
+}
+
+/* =========================================
+   CONTACT TILE HEADER
+========================================= */
+
+.pc-contact .pc-tile-head {
+  position: relative;
+  z-index: 1;
+
+  display: flex !important;
+  align-items: center;
+  gap: 12px;
+
+  width: 100%;
+  margin: 0 0 16px !important;
+  padding: 0 0 14px !important;
+
+  background: transparent !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+
+  color: #ffffff !important;
+}
+
+/* HEADER ICON */
+
+.pc-contact .pc-tile-head > i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 44px;
+  height: 44px;
+
+  background: linear-gradient(
+    135deg,
+    #ffda65,
+    #ffb300
+  );
+
+  border: 1px solid #ffd15a;
+  border-radius: 8px;
+
+  color: #102b50 !important;
+  font-size: 18px;
+}
+
+/* HEADER TEXT */
+
+.pc-contact .pc-tile-head > span {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  color: #ffffff !important;
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+/* SMALL HEADER LABELS */
+
+.pc-contact .pc-tile-head > span::before {
+  color: #ffda65;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.pc-contact .pc-tile:nth-child(1)
+.pc-tile-head > span::before {
+  content: "CAB BOOKING HELPLINE";
+}
+
+.pc-contact .pc-tile:nth-child(2)
+.pc-tile-head > span::before {
+  content: "SEND YOUR ENQUIRY";
+}
+
+.pc-contact .pc-tile:nth-child(3)
+.pc-tile-head > span::before {
+  content: "VISIT OUR OFFICE";
+}
+
+/* =========================================
+   PHONE NUMBERS LIST
+========================================= */
+
+.pc-contact .pc-list {
+  position: relative;
+  z-index: 1;
+
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 9px;
+
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* INDIVIDUAL PHONE NUMBER */
+
+.pc-contact .pc-list > .pc-call {
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 45px;
+
+  margin: 0 !important;
+  padding: 10px 12px !important;
+
+  background: rgba(255, 255, 255, 0.08) !important;
+
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 6px;
+
+  color: #ffffff !important;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none !important;
+
+  box-sizing: border-box;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* PHONE ICON */
+
+.pc-contact .pc-call::before {
+  content: "\f095";
+
+  font-family: "Font Awesome 5 Free", "Font Awesome 6 Free";
+  font-weight: 900;
+  font-size: 12px;
+
+  color: #ffbf00;
+}
+
+/* PHONE ARROW */
+
+.pc-contact .pc-call::after {
+  content: "\203A";
+
+  margin-left: auto;
+
+  color: #ffbf00;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+/* PHONE HOVER */
+
+.pc-contact .pc-list > .pc-call:hover {
+  background: #ffbf00 !important;
+  border-color: #ffbf00;
+
+  color: #102b50 !important;
+}
+
+.pc-contact .pc-call:hover::before,
+.pc-contact .pc-call:hover::after {
+  color: #102b50;
+}
+
+/* =========================================
+   WHATSAPP AND CALL NOW BUTTONS
+========================================= */
+
+.pc-contact .pc-cta {
+  position: relative;
+  z-index: 1;
+
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+
+  width: 100%;
+  margin: 16px 0 0 !important;
+  padding: 0;
+}
+
+.pc-contact .pc-cta > a {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+
+  margin: 0 !important;
+  padding: 11px 8px !important;
+
+  border-radius: 6px;
+
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none !important;
+
+  box-sizing: border-box;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* WHATSAPP BUTTON */
+
+.pc-contact .pc-cta > .pc-whats {
+  background: linear-gradient(
+    135deg,
+    #168449,
+    #20a65a
+  ) !important;
+
+  border: 1px solid #249d5c;
+  color: #ffffff !important;
+}
+
+.pc-contact .pc-whats i {
+  font-size: 17px;
+}
+
+.pc-contact .pc-cta > .pc-whats:hover {
+  background: #11743e !important;
+  transform: translateY(-2px);
+}
+
+/* CALL NOW BUTTON */
+
+.pc-contact .pc-cta > .pc-primary {
+  background: linear-gradient(
+    135deg,
+    #ffda65,
+    #ffb300
+  ) !important;
+
+  border: 1px solid #ffd15a;
+  color: #102b50 !important;
+}
+
+.pc-contact .pc-primary::before {
+  content: "\f095";
+
+  font-family: "Font Awesome 5 Free", "Font Awesome 6 Free";
+  font-weight: 900;
+  font-size: 12px;
+}
+
+.pc-contact .pc-cta > .pc-primary:hover {
+  background: #f59e0b !important;
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   EMAIL TILE - GOLDEN YELLOW DESIGN
+========================================= */
+
+.pc-contact .pc-grid > .pc-tile:nth-child(2) {
+  background: linear-gradient(
+    135deg,
+    #ffd36b,
+    #fff0bf
+  ) !important;
+
+  border: 1px solid #e5c16d !important;
+  color: #102b50;
+}
+
+.pc-contact .pc-tile:nth-child(2)::before {
+  border-color: rgba(16, 43, 80, 0.06);
+}
+
+.pc-contact .pc-tile:nth-child(2) .pc-tile-head {
+  border-bottom-color: rgba(16, 43, 80, 0.15);
+}
+
+.pc-contact .pc-tile:nth-child(2)
+.pc-tile-head > i {
+  background: linear-gradient(
+    135deg,
+    #102b50,
+    #204a78
+  );
+
+  border-color: #31577e;
+  color: #ffbf00 !important;
+}
+
+.pc-contact .pc-tile:nth-child(2)
+.pc-tile-head > span {
+  color: #102b50 !important;
+}
+
+.pc-contact .pc-tile:nth-child(2)
+.pc-tile-head > span::before {
+  color: #785000;
+}
+
+/* =========================================
+   EMAIL ADDRESS
+========================================= */
+
+.pc-contact .pc-email {
+  position: relative;
+  z-index: 1;
+
+  display: flex !important;
+  align-items: center;
+  gap: 9px;
+
+  width: 100%;
+  min-width: 0;
+
+  margin: 0 !important;
+  padding: 13px 12px !important;
+
+  background: rgba(255, 255, 255, 0.55) !important;
+
+  border: 1px solid #e5c16d;
+  border-radius: 6px;
+
+  color: #102b50 !important;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.7;
+
+  text-decoration: none !important;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+
+  box-sizing: border-box;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.pc-contact .pc-email::before {
+  content: "\f0e0";
+
+  font-family: "Font Awesome 5 Free", "Font Awesome 6 Free";
+  font-weight: 900;
+  font-size: 13px;
+
+  flex-shrink: 0;
+  color: #102b50;
+}
+
+.pc-contact .pc-email:hover {
+  background: #102b50 !important;
+  color: #ffbf00 !important;
+}
+
+.pc-contact .pc-email:hover::before {
+  color: #ffbf00;
+}
+
+/* =========================================
+   OFFICE ADDRESS
+========================================= */
+
+.pc-contact .pc-address {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  margin: 0 !important;
+  padding: 15px !important;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-left: 3px solid #ffbf00;
+  border-radius: 6px;
+
+  color: #e5edf7 !important;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.9;
+
+  text-align: left;
+  overflow-wrap: anywhere;
+  box-sizing: border-box;
+}
+
+.pc-contact .pc-address strong {
+  display: inline-block;
+  margin-bottom: 5px;
+
+  color: #ffda65 !important;
+  font-size: 16px;
+  font-weight: 750;
+}
+
+/* =========================================
+   CONTACT TILE HOVER
+========================================= */
+
+.pc-contact .pc-grid > .pc-tile:hover {
+  border-color: #f59e0b !important;
+
+  box-shadow: 0 6px 18px rgba(16, 43, 80, 0.13);
+}
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
+
+.pc-contact a:focus-visible {
+  outline: 2px solid #f59e0b;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .pc-contact {
+    padding: 10px;
+  }
+
+  .pc-contact .pc-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 12px;
+  }
+
+  .pc-contact .pc-grid > .pc-tile {
+    padding: 15px !important;
+  }
+
+  .pc-contact .pc-title {
+    font-size: 21px;
+  }
+
+  .pc-contact .pc-tile-head > span {
+    font-size: 17px;
+  }
+
+  .pc-contact .pc-list > .pc-call {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+  .pc-contact {
+    margin: 18px 0;
+    padding: 8px;
+    border-radius: 9px;
+  }
+
+  .pc-contact .pc-title {
+    margin-bottom: 12px !important;
+    padding: 18px 10px 23px;
+    font-size: 20px;
+    border-radius: 7px;
+  }
+
+  .pc-contact .pc-title::before {
+    font-size: 10px;
+    letter-spacing: 1.3px;
+  }
+
+  .pc-contact .pc-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 11px;
+  }
+
+  .pc-contact .pc-grid > .pc-tile {
+    padding: 14px !important;
+    border-radius: 7px;
+  }
+
+  .pc-contact .pc-tile-head {
+    gap: 10px;
+    margin-bottom: 13px !important;
+    padding-bottom: 12px !important;
+  }
+
+  .pc-contact .pc-tile-head > i {
+    width: 39px;
+    height: 39px;
+    font-size: 16px;
+    border-radius: 6px;
+  }
+
+  .pc-contact .pc-tile-head > span {
+    font-size: 17px;
+  }
+
+  .pc-contact .pc-tile-head > span::before {
+    font-size: 8px;
+  }
+
+  .pc-contact .pc-list {
+    gap: 8px;
+  }
+
+  .pc-contact .pc-list > .pc-call {
+    min-height: 43px;
+    padding: 10px !important;
+    font-size: 14px;
+  }
+
+  .pc-contact .pc-cta {
+    gap: 8px;
+    margin-top: 12px !important;
+  }
+
+  .pc-contact .pc-cta > a {
+    font-size: 12px;
+    padding: 10px 6px !important;
+  }
+
+  .pc-contact .pc-email {
+    padding: 11px 10px !important;
+    font-size: 13px;
+  }
+
+  .pc-contact .pc-address {
+    padding: 12px !important;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .pc-contact .pc-address strong {
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE VIEW
+========================================= */
+
+@media (max-width: 380px) {
+  .pc-contact {
+    padding: 6px;
+  }
+
+  .pc-contact .pc-grid > .pc-tile {
+    padding: 11px !important;
+  }
+
+  .pc-contact .pc-title {
+    font-size: 18px;
+  }
+
+  .pc-contact .pc-email {
+    font-size: 12px;
+  }
+
+  .pc-contact .pc-cta > a {
+    gap: 5px;
+    font-size: 11px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .pc-contact .pc-tile,
+  .pc-contact .pc-call,
+  .pc-contact .pc-email,
+  .pc-contact .pc-cta > a {
+    transition: none !important;
+  }
+
+  .pc-contact .pc-cta > a:hover {
+    transform: none;
   }
 }

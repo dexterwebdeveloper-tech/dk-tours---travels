@@ -1,0 +1,1134 @@
+
+/* =========================================
+   DK TOURS & TRAVELS - CAB BOOKING SECTION
+========================================= */
+
+.dk-booking-area {
+  --dk-navy: #102b50;
+  --dk-blue: #204a78;
+  --dk-yellow: #ffbf00;
+  --dk-orange: #f59e0b;
+
+  position: relative;
+  padding: 55px 0 !important;
+
+  background: linear-gradient(
+    135deg,
+    #edf2f9 0%,
+    #ffffff 50%,
+    #fff3d5 100%
+  ) !important;
+
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.dk-booking-area *,
+.dk-booking-area *::before,
+.dk-booking-area *::after {
+  box-sizing: border-box;
+}
+
+.dk-booking-area .container {
+  position: relative;
+  z-index: 2;
+}
+
+.dk-booking-area .container > .row {
+  align-items: stretch !important;
+}
+
+.dk-booking-area .container > .row > div {
+  display: flex;
+  flex-direction: column;
+}
+
+/* REMOVE OLD BACKGROUND SHAPE */
+
+.dk-booking-area .shape-about-two {
+  display: none !important;
+}
+
+/* =========================================
+   LEFT SIDE BOOKING INFORMATION
+========================================= */
+
+.dk-booking-area .dk-booking-info {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  width: 100%;
+  max-width: 100% !important;
+  height: 100%;
+
+  margin: 0 !important;
+  padding: 32px !important;
+
+  background: linear-gradient(
+    145deg,
+    #102b50 0%,
+    #17385f 55%,
+    #204a78 100%
+  );
+
+  border: 1px solid #31577e;
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  box-shadow: 0 5px 20px
+    rgba(16, 43, 80, 0.09);
+}
+
+/* DECORATIVE BACKGROUND CIRCLES */
+
+.dk-booking-area .dk-booking-info::before {
+  position: absolute;
+  top: -100px;
+  right: -100px;
+
+  width: 260px;
+  height: 260px;
+
+  border: 35px solid
+    rgba(255, 191, 0, 0.07);
+
+  border-radius: 50%;
+
+  content: "";
+  pointer-events: none;
+}
+
+.dk-booking-area .dk-booking-info::after {
+  position: absolute;
+  bottom: -100px;
+  left: -100px;
+
+  width: 250px;
+  height: 250px;
+
+  border: 30px solid
+    rgba(255, 255, 255, 0.04);
+
+  border-radius: 50%;
+
+  content: "";
+  pointer-events: none;
+}
+
+.dk-booking-area .dk-booking-info > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================
+   LEFT SIDE HEADING
+========================================= */
+
+.dk-booking-area .dk-booking-info .highlights {
+  display: inline-flex !important;
+  align-items: center;
+  align-self: flex-start;
+  gap: 8px;
+
+  margin: 0 0 17px !important;
+  padding: 8px 13px !important;
+
+  background: rgba(255, 191, 0, 0.1);
+
+  border: 1px solid
+    rgba(255, 191, 0, 0.35);
+
+  border-radius: 5px;
+
+  color: #ffda65 !important;
+
+  font-family: inherit !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+
+  letter-spacing: 0.5px;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.dk-booking-area .dk-booking-info .highlights i {
+  color: #ffbf00;
+  font-size: 17px;
+}
+
+.dk-booking-area .dk-booking-info > .title {
+  margin: 0 0 15px !important;
+
+  color: #ffffff !important;
+
+  font-size: clamp(26px, 2.5vw, 38px);
+  font-weight: 800;
+  line-height: 1.35;
+
+  text-transform: none !important;
+}
+
+.dk-booking-area .dk-booking-info > .title span {
+  display: block;
+  color: #ffbf00 !important;
+}
+
+/* HEADING UNDERLINE */
+
+.dk-booking-area .dk-booking-line {
+  display: block;
+
+  width: 65px;
+  height: 3px;
+
+  margin: 0 0 17px;
+
+  background: linear-gradient(
+    90deg,
+    #ffbf00,
+    #f59e0b
+  );
+
+  border-radius: 10px;
+}
+
+/* LEFT SIDE DESCRIPTION */
+
+.dk-booking-area .dk-booking-info > .pera {
+  margin: 0 0 22px !important;
+
+  color: #e0e9f5 !important;
+
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.8;
+
+  text-align: left !important;
+  hyphens: none !important;
+  word-break: normal !important;
+  overflow-wrap: break-word;
+}
+
+/* =========================================
+   BOOKING BENEFITS
+========================================= */
+
+.dk-booking-area .dk-booking-benefits {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 11px;
+
+  margin: 0 0 23px;
+  padding: 0 0 22px;
+
+  border-bottom: 1px solid
+    rgba(255, 255, 255, 0.15);
+}
+
+.dk-booking-area .dk-booking-benefit {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dk-booking-area .dk-booking-benefit i {
+  flex-shrink: 0;
+
+  color: #ffbf00;
+  font-size: 18px;
+}
+
+.dk-booking-area .dk-booking-benefit span {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* =========================================
+   PHONE & WHATSAPP CONTACT CARDS
+========================================= */
+
+.dk-booking-area .about-imp-link {
+  display: flex !important;
+  align-items: center !important;
+  gap: 13px !important;
+
+  width: 100%;
+  margin: 0 0 12px !important;
+  padding: 13px !important;
+
+  background: rgba(255, 255, 255, 0.07);
+
+  border: 1px solid
+    rgba(255, 255, 255, 0.15);
+
+  border-radius: 8px;
+}
+
+.dk-booking-area .about-imp-link:last-child {
+  margin-bottom: 0 !important;
+}
+
+.dk-booking-area .about-imp-link .icon {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 46px !important;
+  height: 46px !important;
+  min-width: 46px;
+
+  margin: 0 !important;
+
+  background: linear-gradient(
+    135deg,
+    #ffda65,
+    #ffb300
+  ) !important;
+
+  border: 1px solid #e9b52e;
+  border-radius: 7px !important;
+}
+
+.dk-booking-area .about-imp-link .icon i {
+  color: #102b50 !important;
+  font-size: 21px !important;
+}
+
+.dk-booking-area .about-imp-link .content {
+  flex: 1;
+  min-width: 0;
+}
+
+.dk-booking-area .about-imp-link .content .pera {
+  margin: 0 0 5px !important;
+
+  color: #ffda65 !important;
+
+  font-size: 12px !important;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.dk-booking-area .about-imp-link .content .title {
+  margin: 0 !important;
+
+  color: #ffffff !important;
+
+  font-size: 19px !important;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.dk-booking-area .about-imp-link .content a {
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+.dk-booking-area .about-imp-link .content a:hover {
+  color: #ffbf00 !important;
+}
+
+/* GOLDEN WHATSAPP CARD */
+
+.dk-booking-area .dk-whatsapp-contact {
+  background: linear-gradient(
+    135deg,
+    #ffda78,
+    #fff0bd
+  ) !important;
+
+  border: 1px solid #e5c16d !important;
+}
+
+.dk-booking-area .dk-whatsapp-contact .icon {
+  background: #102b50 !important;
+  border-color: #102b50 !important;
+}
+
+.dk-booking-area .dk-whatsapp-contact .icon i {
+  color: #ffbf00 !important;
+}
+
+.dk-booking-area
+.dk-whatsapp-contact .content .pera {
+  color: #785000 !important;
+}
+
+.dk-booking-area
+.dk-whatsapp-contact .content .title,
+.dk-booking-area
+.dk-whatsapp-contact .content a {
+  color: #102b50 !important;
+}
+
+/* =========================================
+   RIGHT SIDE BOOKING FORM CARD
+========================================= */
+
+.dk-booking-area .available-card {
+  position: relative;
+
+  display: flex !important;
+  flex-direction: column;
+
+  width: 100%;
+  height: 100%;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: #ffffff !important;
+
+  border: 1px solid #d6dfeb !important;
+  border-radius: 12px !important;
+
+  overflow: hidden;
+
+  box-shadow: 0 5px 20px
+    rgba(16, 43, 80, 0.07);
+}
+
+/* REMOVE OLD GRADIENT OVERLAYS */
+
+.dk-booking-area .available-card::before,
+.dk-booking-area .available-card::after {
+  display: none !important;
+}
+
+/* =========================================
+   BOOKING FORM HEADER
+========================================= */
+
+.dk-booking-area .dk-booking-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 20px 24px;
+
+  background: linear-gradient(
+    110deg,
+    #ffbf00,
+    #ffda78
+  );
+
+  border-bottom: 1px solid #e5b94c;
+}
+
+.dk-booking-area .dk-booking-header-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 48px;
+  height: 48px;
+
+  background: #102b50;
+
+  border: 1px solid #102b50;
+  border-radius: 8px;
+}
+
+.dk-booking-area .dk-booking-header-icon i {
+  color: #ffbf00;
+  font-size: 25px;
+}
+
+.dk-booking-area .dk-booking-header-content h4 {
+  margin: 0 0 4px !important;
+
+  color: #102b50 !important;
+
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.dk-booking-area .dk-booking-header-content p {
+  margin: 0 !important;
+
+  color: #59431a;
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   FORM SPACING
+========================================= */
+
+.dk-booking-area .available-card > form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+
+  width: 100%;
+  margin: 0 !important;
+  padding: 24px !important;
+}
+
+.dk-booking-area .available-card form > .row {
+  --bs-gutter-x: 16px;
+  --bs-gutter-y: 15px;
+
+  margin-bottom: 18px !important;
+}
+
+/* =========================================
+   FORM LABELS
+========================================= */
+
+.dk-booking-area .available-card label {
+  display: block;
+
+  margin: 0 0 7px !important;
+
+  color: #102b50 !important;
+
+  font-size: 13px !important;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+/* =========================================
+   FORM INPUTS & SELECT FIELDS
+========================================= */
+
+.dk-booking-area .available-card .custom-form {
+  display: block;
+
+  width: 100% !important;
+  min-width: 0;
+
+  height: 45px !important;
+  min-height: 45px !important;
+
+  margin: 0 !important;
+  padding: 10px 13px !important;
+
+  background: #f7f9fc !important;
+
+  border: 1px solid #d4deea !important;
+  border-radius: 6px !important;
+
+  color: #102b50 !important;
+
+  font-family: inherit;
+  font-size: 13px !important;
+  font-weight: 500;
+  line-height: 1.5;
+
+  outline: none !important;
+  box-shadow: none !important;
+
+  transition:
+    border-color 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.dk-booking-area
+.available-card .custom-form::placeholder {
+  color: #7b8797 !important;
+  font-size: 13px;
+  font-weight: 400;
+  opacity: 1;
+}
+
+.dk-booking-area
+.available-card .custom-form:hover {
+  border-color: #aabbd0 !important;
+}
+
+.dk-booking-area
+.available-card .custom-form:focus {
+  background: #ffffff !important;
+
+  border-color: #e9ad19 !important;
+
+  box-shadow: 0 0 0 3px
+    rgba(255, 191, 0, 0.13) !important;
+}
+
+.dk-booking-area .available-card select {
+  cursor: pointer;
+}
+
+.dk-booking-area .available-card select option {
+  background: #ffffff;
+  color: #102b50;
+  font-size: 14px;
+}
+
+.dk-booking-area .available-card select optgroup {
+  color: #102b50;
+  font-weight: 700;
+}
+
+.dk-booking-area
+.available-card input[type="date"] {
+  color-scheme: light;
+}
+
+.dk-booking-area
+.available-card input[type="date"]
+::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}
+
+/* =========================================
+   PASSENGER QUANTITY CARD
+========================================= */
+
+.dk-booking-area .user-qty-card {
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+
+  margin: auto 0 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  border: none !important;
+  border-radius: 0 !important;
+
+  box-shadow: none !important;
+}
+
+.dk-booking-area .user-quantity {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 12px !important;
+
+  width: 100%;
+
+  margin: 0 0 15px !important;
+  padding: 0 !important;
+
+  border: none !important;
+}
+
+/* ADULTS & CHILDREN BOX */
+
+.dk-booking-area .user-category {
+  display: flex !important;
+  flex-direction: column;
+  align-items: flex-start !important;
+  justify-content: center;
+  gap: 10px;
+
+  width: 100%;
+  min-width: 0;
+
+  margin: 0 !important;
+  padding: 13px !important;
+
+  background: linear-gradient(
+    135deg,
+    #fff1c8,
+    #fff9e8
+  );
+
+  border: 1px solid #e8d39a !important;
+  border-radius: 7px;
+}
+
+.dk-booking-area .user-category .category-name {
+  width: 100%;
+  margin: 0 !important;
+}
+
+.dk-booking-area .category-name .title {
+  margin: 0 0 3px !important;
+
+  color: #102b50 !important;
+
+  font-size: 15px !important;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.dk-booking-area .category-name .pera {
+  margin: 0 !important;
+
+  color: #75643c !important;
+
+  font-size: 12px !important;
+  line-height: 1.4;
+}
+
+/* =========================================
+   QUANTITY PLUS & MINUS BUTTONS
+========================================= */
+
+.dk-booking-area .qty-container {
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 7px !important;
+
+  width: 100%;
+
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.dk-booking-area .qty-btn-minus-two,
+.dk-booking-area .qty-btn-plus-two {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 34px !important;
+  height: 34px !important;
+  min-width: 34px;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: #102b50 !important;
+
+  border: 1px solid #102b50 !important;
+  border-radius: 5px !important;
+
+  color: #ffffff !important;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.dk-booking-area .qty-btn-minus-two i,
+.dk-booking-area .qty-btn-plus-two i {
+  color: inherit !important;
+  font-size: 17px !important;
+}
+
+.dk-booking-area .qty-btn-minus-two:hover,
+.dk-booking-area .qty-btn-plus-two:hover {
+  background: #ffbf00 !important;
+
+  border-color: #e9ad19 !important;
+
+  color: #102b50 !important;
+}
+
+.dk-booking-area .qty-container button:disabled {
+  background: #e4e8ee !important;
+
+  border-color: #d4dae2 !important;
+
+  color: #8c98a8 !important;
+
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+/* PASSENGER NUMBER INPUT */
+
+.dk-booking-area .qty-container .input-qty-two {
+  flex: 0 0 42px;
+
+  width: 42px !important;
+  min-width: 0;
+  height: 34px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: #ffffff !important;
+
+  border: 1px solid #e4d4a6 !important;
+  border-radius: 5px !important;
+
+  color: #102b50 !important;
+
+  font-size: 15px !important;
+  font-weight: 700;
+
+  text-align: center;
+
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* =========================================
+   TOTAL PASSENGERS
+========================================= */
+
+.dk-booking-area .count-guest {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+
+  margin: 0 !important;
+  padding: 11px 14px !important;
+
+  background: #edf2f9 !important;
+
+  border: 1px solid #d5deeb !important;
+  border-radius: 6px;
+}
+
+.dk-booking-area .count-guest .title {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  width: 100%;
+
+  margin: 0 !important;
+
+  color: #102b50 !important;
+
+  font-size: 14px !important;
+  font-weight: 700;
+}
+
+.dk-booking-area .count-guest .calc-user {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 33px;
+  height: 30px;
+
+  padding: 3px 8px;
+
+  background: #ffbf00 !important;
+
+  border: 1px solid #e5b52e;
+  border-radius: 5px;
+
+  color: #102b50 !important;
+
+  font-size: 16px !important;
+  font-weight: 800;
+}
+
+/* =========================================
+   WHATSAPP SUBMIT BUTTON
+========================================= */
+
+.dk-booking-area .user-qty-card .mt-30 {
+  margin-top: 15px !important;
+}
+
+.dk-booking-area .btn-primary-fill {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  width: 100% !important;
+  min-height: 48px;
+
+  margin: 0 !important;
+  padding: 12px 15px !important;
+
+  background: linear-gradient(
+    135deg,
+    #102b50,
+    #204a78
+  ) !important;
+
+  border: 1px solid #31577e !important;
+  border-radius: 6px !important;
+
+  color: #ffffff !important;
+
+  font-size: 14px !important;
+  font-weight: 700;
+  line-height: 1.5;
+
+  text-align: center;
+  text-transform: none !important;
+
+  cursor: pointer;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.dk-booking-area .btn-primary-fill i {
+  margin: 0 !important;
+
+  color: #ffbf00 !important;
+  font-size: 20px !important;
+}
+
+.dk-booking-area .btn-primary-fill:hover {
+  background: linear-gradient(
+    135deg,
+    #ffbf00,
+    #ffda65
+  ) !important;
+
+  border-color: #e5b52e !important;
+
+  color: #102b50 !important;
+
+  transform: translateY(-2px);
+}
+
+.dk-booking-area .btn-primary-fill:hover i {
+  color: #102b50 !important;
+}
+
+.dk-booking-area .btn-primary-fill::before,
+.dk-booking-area .btn-primary-fill::after {
+  display: none !important;
+}
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
+
+.dk-booking-area button:focus-visible,
+.dk-booking-area a:focus-visible {
+  outline: 2px solid #f59e0b !important;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   LAPTOP RESPONSIVE
+========================================= */
+
+@media (max-width: 1199px) {
+
+  .dk-booking-area .dk-booking-info {
+    padding: 25px !important;
+  }
+
+  .dk-booking-area .dk-booking-info > .title {
+    font-size: 30px;
+  }
+
+  .dk-booking-area .available-card > form {
+    padding: 20px !important;
+  }
+
+  .dk-booking-area .dk-booking-header {
+    padding: 17px 20px;
+  }
+
+  .dk-booking-area .dk-booking-header-content h4 {
+    font-size: 21px;
+  }
+
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+  .dk-booking-area {
+    padding: 40px 0 !important;
+  }
+
+  .dk-booking-area .dk-booking-info {
+    padding: 27px !important;
+  }
+
+  .dk-booking-area .dk-booking-info > .title {
+    font-size: 32px;
+  }
+
+  .dk-booking-area .dk-booking-benefits {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dk-booking-area .available-card > form {
+    padding: 22px !important;
+  }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+  .dk-booking-area {
+    padding: 30px 0 !important;
+  }
+
+  .dk-booking-area .dk-booking-info {
+    padding: 21px !important;
+    border-radius: 9px;
+  }
+
+  .dk-booking-area .dk-booking-info .highlights {
+    font-size: 10px !important;
+    padding: 7px 10px !important;
+  }
+
+  .dk-booking-area .dk-booking-info > .title {
+    font-size: 27px;
+    line-height: 1.4;
+  }
+
+  .dk-booking-area .dk-booking-info > .pera {
+    font-size: 13px;
+  }
+
+  .dk-booking-area .dk-booking-benefits {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .dk-booking-area .dk-booking-benefit span {
+    font-size: 13px;
+  }
+
+  .dk-booking-area .about-imp-link {
+    padding: 11px !important;
+  }
+
+  .dk-booking-area .about-imp-link .content .title {
+    font-size: 17px !important;
+  }
+
+  .dk-booking-area .available-card {
+    border-radius: 9px !important;
+  }
+
+  .dk-booking-area .dk-booking-header {
+    padding: 15px !important;
+    gap: 11px;
+  }
+
+  .dk-booking-area .dk-booking-header-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .dk-booking-area .dk-booking-header-content h4 {
+    font-size: 19px;
+  }
+
+  .dk-booking-area .dk-booking-header-content p {
+    font-size: 11px;
+  }
+
+  .dk-booking-area .available-card > form {
+    padding: 16px !important;
+  }
+
+  .dk-booking-area .available-card form > .row {
+    --bs-gutter-y: 12px;
+    --bs-gutter-x: 12px;
+  }
+
+  .dk-booking-area .available-card .custom-form {
+    height: 44px !important;
+    min-height: 44px !important;
+    font-size: 16px !important;
+  }
+
+  .dk-booking-area .user-quantity {
+    gap: 9px !important;
+  }
+
+  .dk-booking-area .user-category {
+    padding: 11px !important;
+  }
+
+  .dk-booking-area .qty-container {
+    gap: 5px !important;
+  }
+
+  .dk-booking-area .qty-btn-minus-two,
+  .dk-booking-area .qty-btn-plus-two {
+    width: 30px !important;
+    min-width: 30px;
+    height: 32px !important;
+  }
+
+  .dk-booking-area .qty-container .input-qty-two {
+    flex-basis: 34px;
+    width: 34px !important;
+    height: 32px !important;
+  }
+
+  .dk-booking-area .btn-primary-fill {
+    font-size: 12px !important;
+    min-height: 46px;
+  }
+
+}
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 360px) {
+
+  .dk-booking-area .dk-booking-info {
+    padding: 17px !important;
+  }
+
+  .dk-booking-area .dk-booking-info > .title {
+    font-size: 24px;
+  }
+
+  .dk-booking-area .user-quantity {
+    grid-template-columns: 1fr;
+  }
+
+  .dk-booking-area .user-category {
+    flex-direction: row;
+    align-items: center !important;
+    justify-content: space-between;
+  }
+
+  .dk-booking-area .user-category .category-name {
+    flex: 1;
+  }
+
+  .dk-booking-area .qty-container {
+    width: auto;
+  }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .dk-booking-area *,
+  .dk-booking-area *::before,
+  .dk-booking-area *::after {
+    transition: none !important;
+  }
+
+  .dk-booking-area .btn-primary-fill:hover {
+    transform: none;
+  }
+
+}

@@ -1,0 +1,832 @@
+
+/* =========================================
+   DK TOURS & TRAVELS - DESTINATION SECTION
+========================================= */
+
+.destination-section-two {
+  --dk-navy: #102b50;
+  --dk-blue: #204a78;
+  --dk-yellow: #ffbf00;
+  --dk-orange: #f59e0b;
+
+  position: relative;
+  width: 100%;
+
+  margin: 0 !important;
+  padding: 55px 0 !important;
+
+  background: linear-gradient(
+    135deg,
+    #081d38 0%,
+    #102b50 50%,
+    #204a78 100%
+  ) !important;
+
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.destination-section-two *,
+.destination-section-two *::before,
+.destination-section-two *::after {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   REMOVE OLD TEMPLATE BACKGROUND
+========================================= */
+
+.destination-section-two .destination-area-two {
+  position: relative;
+
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+  background-image: none !important;
+}
+
+.destination-section-two::before,
+.destination-section-two::after,
+.destination-section-two .destination-area-two::before,
+.destination-section-two .destination-area-two::after {
+  display: none !important;
+  content: none !important;
+}
+
+.destination-section-two .container {
+  position: relative;
+  z-index: 2;
+
+  background: transparent !important;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.destination-section-two .section-title {
+  width: 100%;
+  max-width: 850px !important;
+
+  margin: 0 auto 35px !important;
+  padding: 0 10px !important;
+
+  text-align: center !important;
+}
+
+.destination-section-two .section-title .highlights {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 0 14px !important;
+  padding: 8px 18px !important;
+
+  background: rgba(255, 191, 0, 0.12) !important;
+
+  border: 1px solid rgba(255, 191, 0, 0.5);
+  border-radius: 5px !important;
+
+  color: #ffda65 !important;
+
+  font-family: inherit !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px;
+  line-height: 1.5;
+
+  text-transform: uppercase;
+}
+
+.destination-section-two .section-title .title {
+  position: relative;
+
+  margin: 0 !important;
+  padding: 0 0 20px !important;
+
+  color: #ffffff !important;
+
+  font-size: clamp(25px, 3vw, 38px) !important;
+  font-weight: 800;
+  line-height: 1.4;
+
+  text-transform: none !important;
+}
+
+.destination-section-two .section-title .title::after {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+
+  width: 75px;
+  height: 4px;
+
+  background: linear-gradient(
+    90deg,
+    #ffda65,
+    #ffbf00,
+    #f59e0b
+  );
+
+  border-radius: 10px;
+
+  transform: translateX(-50%);
+  content: "";
+}
+
+/* =========================================
+   DESTINATION GRID
+========================================= */
+
+.destination-section-two .row.g-4 {
+  --bs-gutter-x: 20px;
+  --bs-gutter-y: 20px;
+
+  align-items: stretch !important;
+}
+
+.destination-section-two .row.g-4 > div {
+  display: flex !important;
+  align-items: stretch;
+  min-width: 0;
+}
+
+/* =========================================
+   DESTINATION CARD
+========================================= */
+
+.destination-section-two .destination-banner-two {
+  position: relative !important;
+
+  display: flex !important;
+  flex-direction: column !important;
+
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: #ffcf55 !important;
+
+  border: 1px solid #e5b52e !important;
+  border-radius: 10px !important;
+
+  overflow: hidden !important;
+
+  text-decoration: none !important;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.14);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* REMOVE PREVIOUS OVERLAYS AND LABELS */
+
+.destination-section-two .destination-banner-two::before,
+.destination-section-two .destination-banner-two::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* =========================================
+   DESTINATION IMAGE
+========================================= */
+
+.destination-section-two .destination-banner-two > img {
+  position: relative !important;
+
+  inset: auto !important;
+
+  display: block !important;
+  flex-shrink: 0;
+
+  width: 100% !important;
+  height: 245px !important;
+
+  min-height: 0 !important;
+  max-height: none !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  object-fit: cover !important;
+  object-position: center !important;
+
+  border: none !important;
+  border-radius: 0 !important;
+
+  opacity: 1 !important;
+  filter: none !important;
+  transform: none !important;
+
+  transition: filter 0.35s ease;
+}
+
+/* =========================================
+   DESTINATION CONTENT PANEL
+   NO ABSOLUTE POSITIONING
+========================================= */
+
+.destination-section-two .destination-content-two {
+  position: relative !important;
+
+  inset: auto !important;
+
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+
+  flex: 1;
+
+  width: 100% !important;
+  height: auto !important;
+  min-height: 100px !important;
+  max-height: none !important;
+
+  margin: 0 !important;
+  padding: 17px 15px !important;
+
+  background: linear-gradient(
+    135deg,
+    #ffbf00,
+    #ffe39a
+  ) !important;
+
+  border: none !important;
+  border-top: 3px solid #f59e0b !important;
+  border-radius: 0 !important;
+
+  opacity: 1 !important;
+  visibility: visible !important;
+
+  transform: none !important;
+  overflow: visible !important;
+
+  box-shadow: none !important;
+}
+
+.destination-section-two .destination-content-two::before,
+.destination-section-two .destination-content-two::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* =========================================
+   DESTINATION INFO ALIGNMENT
+========================================= */
+
+.destination-section-two .destination-info-two {
+  position: static !important;
+
+  inset: auto !important;
+
+  display: flex !important;
+  flex-direction: row !important;
+
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+  border: none !important;
+
+  opacity: 1 !important;
+  visibility: visible !important;
+
+  transform: none !important;
+}
+
+/* =========================================
+   DESTINATION NAME
+========================================= */
+
+.destination-section-two .destination-name {
+  position: static !important;
+
+  inset: auto !important;
+
+  display: flex !important;
+  flex-direction: column !important;
+
+  flex: 1;
+  min-width: 0;
+
+  width: auto !important;
+  height: auto !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+}
+
+/* SMALL DESTINATION LABEL */
+
+.destination-section-two .destination-name::before {
+  position: static !important;
+
+  display: block !important;
+
+  width: auto !important;
+  height: auto !important;
+
+  margin: 0 0 5px !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  color: #785000 !important;
+
+  font-size: 10px !important;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  line-height: 1.5;
+
+  transform: none !important;
+
+  content: "EXPLORE WITH DK";
+}
+
+/* DESTINATION TITLE */
+
+.destination-section-two .destination-name .pera {
+  position: static !important;
+
+  inset: auto !important;
+
+  display: block !important;
+
+  width: 100% !important;
+  height: auto !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  color: #102b50 !important;
+
+  font-size: 23px !important;
+  font-weight: 800 !important;
+  line-height: 1.4 !important;
+
+  text-align: left !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+
+  opacity: 1 !important;
+  visibility: visible !important;
+
+  transform: none !important;
+}
+
+/* DESTINATION UNDERLINE */
+
+.destination-section-two .destination-name::after {
+  position: static !important;
+
+  display: block !important;
+
+  width: 30px !important;
+  height: 3px !important;
+
+  margin: 8px 0 0 !important;
+
+  background: #102b50 !important;
+  border-radius: 10px;
+
+  transform: none !important;
+
+  content: "";
+
+  transition: width 0.3s ease;
+}
+
+/* =========================================
+   ARROW BUTTON WRAPPER
+========================================= */
+
+.destination-section-two .button-section {
+  position: static !important;
+
+  inset: auto !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  flex: 0 0 42px;
+
+  width: 42px !important;
+  height: 42px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+
+  opacity: 1 !important;
+  visibility: visible !important;
+
+  transform: none !important;
+}
+
+/* =========================================
+   ARROW BUTTON
+========================================= */
+
+.destination-section-two .button-section .arrow {
+  position: static !important;
+
+  inset: auto !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  width: 42px !important;
+  min-width: 42px !important;
+  height: 42px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: linear-gradient(
+    135deg,
+    #102b50,
+    #204a78
+  ) !important;
+
+  border: 1px solid #102b50 !important;
+  border-radius: 7px !important;
+
+  color: #ffbf00 !important;
+
+  opacity: 1 !important;
+  visibility: visible !important;
+
+  transform: none !important;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.destination-section-two .button-section .arrow i {
+  position: static !important;
+
+  display: block !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  color: inherit !important;
+
+  font-size: 21px !important;
+  line-height: 1 !important;
+
+  transform: none !important;
+
+  transition: transform 0.3s ease;
+}
+
+/* =========================================
+   ALTERNATE NAVY BLUE CARDS
+========================================= */
+
+.destination-section-two
+.row.g-4 > div:nth-child(4n + 2)
+.destination-banner-two,
+
+.destination-section-two
+.row.g-4 > div:nth-child(4n + 3)
+.destination-banner-two {
+  background: #204a78 !important;
+  border-color: #52739a !important;
+}
+
+.destination-section-two
+.row.g-4 > div:nth-child(4n + 2)
+.destination-content-two,
+
+.destination-section-two
+.row.g-4 > div:nth-child(4n + 3)
+.destination-content-two {
+  background: linear-gradient(
+    135deg,
+    #17385f,
+    #204a78
+  ) !important;
+
+  border-top-color: #ffbf00 !important;
+}
+
+.destination-section-two
+.row.g-4 > div:nth-child(4n + 2)
+.destination-name::before,
+
+.destination-section-two
+.row.g-4 > div:nth-child(4n + 3)
+.destination-name::before {
+  color: #ffda65 !important;
+}
+
+.destination-section-two
+.row.g-4 > div:nth-child(4n + 2)
+.destination-name .pera,
+
+.destination-section-two
+.row.g-4 > div:nth-child(4n + 3)
+.destination-name .pera {
+  color: #ffffff !important;
+}
+
+.destination-section-two
+.row.g-4 > div:nth-child(4n + 2)
+.destination-name::after,
+
+.destination-section-two
+.row.g-4 > div:nth-child(4n + 3)
+.destination-name::after {
+  background: #ffbf00 !important;
+}
+
+.destination-section-two
+.row.g-4 > div:nth-child(4n + 2)
+.button-section .arrow,
+
+.destination-section-two
+.row.g-4 > div:nth-child(4n + 3)
+.button-section .arrow {
+  background: linear-gradient(
+    135deg,
+    #ffda65,
+    #ffbf00
+  ) !important;
+
+  border-color: #e5b52e !important;
+  color: #102b50 !important;
+}
+
+/* =========================================
+   CARD HOVER EFFECTS
+========================================= */
+
+.destination-section-two .destination-banner-two:hover {
+  transform: translateY(-5px) !important;
+
+  border-color: #ffbf00 !important;
+
+  box-shadow: 0 10px 25px
+    rgba(0, 0, 0, 0.25);
+}
+
+.destination-section-two
+.destination-banner-two:hover > img {
+  filter: brightness(1.07) !important;
+  transform: none !important;
+}
+
+.destination-section-two
+.destination-banner-two:hover
+.destination-name::after {
+  width: 55px !important;
+}
+
+.destination-section-two
+.destination-banner-two:hover
+.button-section .arrow i {
+  transform: translateX(3px) !important;
+}
+
+.destination-section-two
+.destination-banner-two:focus-visible {
+  outline: 2px solid #ffbf00;
+  outline-offset: 4px;
+}
+
+/* =========================================
+   LARGE DESKTOP - FOUR CARDS
+========================================= */
+
+@media (min-width: 1200px) {
+
+  .destination-section-two .row.g-4 > div {
+    flex: 0 0 25% !important;
+    width: 25% !important;
+    max-width: 25% !important;
+  }
+
+  .destination-section-two
+  .destination-banner-two > img {
+    height: 245px !important;
+  }
+
+}
+
+/* =========================================
+   LAPTOP - FOUR CARDS
+========================================= */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+  .destination-section-two {
+    padding: 45px 0 !important;
+  }
+
+  .destination-section-two .row.g-4 > div {
+    flex: 0 0 25% !important;
+    width: 25% !important;
+    max-width: 25% !important;
+  }
+
+  .destination-section-two
+  .destination-banner-two > img {
+    height: 205px !important;
+  }
+
+  .destination-section-two .destination-content-two {
+    padding: 14px 12px !important;
+  }
+
+  .destination-section-two .destination-name .pera {
+    font-size: 20px !important;
+  }
+
+  .destination-section-two .destination-name::before {
+    font-size: 9px !important;
+  }
+
+  .destination-section-two .button-section {
+    flex-basis: 35px;
+    width: 35px !important;
+    height: 35px !important;
+  }
+
+  .destination-section-two .button-section .arrow {
+    width: 35px !important;
+    min-width: 35px !important;
+    height: 35px !important;
+  }
+
+}
+
+/* =========================================
+   TABLET - TWO CARDS
+========================================= */
+
+@media (min-width: 576px) and (max-width: 991px) {
+
+  .destination-section-two {
+    padding: 40px 0 !important;
+  }
+
+  .destination-section-two .row.g-4 > div {
+    flex: 0 0 50% !important;
+    width: 50% !important;
+    max-width: 50% !important;
+  }
+
+  .destination-section-two
+  .destination-banner-two > img {
+    height: 230px !important;
+  }
+
+  .destination-section-two .destination-name .pera {
+    font-size: 22px !important;
+  }
+
+}
+
+/* =========================================
+   MOBILE - ONE CARD PER ROW
+========================================= */
+
+@media (max-width: 575px) {
+
+  .destination-section-two {
+    padding: 30px 0 !important;
+  }
+
+  .destination-section-two .section-title {
+    margin-bottom: 25px !important;
+  }
+
+  .destination-section-two .section-title .highlights {
+    padding: 7px 12px !important;
+    font-size: 10px !important;
+  }
+
+  .destination-section-two .section-title .title {
+    font-size: 25px !important;
+    line-height: 1.4 !important;
+  }
+
+  .destination-section-two .row.g-4 {
+    --bs-gutter-x: 15px;
+    --bs-gutter-y: 16px;
+  }
+
+  .destination-section-two .row.g-4 > div {
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .destination-section-two .destination-banner-two {
+    border-radius: 8px !important;
+  }
+
+  .destination-section-two
+  .destination-banner-two > img {
+    height: 225px !important;
+  }
+
+  .destination-section-two .destination-content-two {
+    min-height: 85px !important;
+    padding: 13px 15px !important;
+  }
+
+  .destination-section-two .destination-name .pera {
+    font-size: 22px !important;
+  }
+
+  .destination-section-two .destination-name::before {
+    font-size: 10px !important;
+  }
+
+  .destination-section-two .button-section {
+    flex-basis: 40px;
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  .destination-section-two .button-section .arrow {
+    width: 40px !important;
+    min-width: 40px !important;
+    height: 40px !important;
+  }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+  .destination-section-two
+  .destination-banner-two > img {
+    height: 195px !important;
+  }
+
+  .destination-section-two .section-title .title {
+    font-size: 23px !important;
+  }
+
+  .destination-section-two .destination-name .pera {
+    font-size: 20px !important;
+  }
+
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .destination-section-two *,
+  .destination-section-two *::before,
+  .destination-section-two *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .destination-section-two
+  .destination-banner-two:hover,
+
+  .destination-section-two
+  .destination-banner-two:hover
+  .button-section .arrow i {
+    transform: none !important;
+  }
+
+}

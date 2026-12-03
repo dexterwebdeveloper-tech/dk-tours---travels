@@ -1,0 +1,1034 @@
+
+/* =========================================
+   DK TOURS & TRAVELS - PREMIUM FLEET
+========================================= */
+
+.dk-fleet-area {
+  --dk-navy: #102b50;
+  --dk-blue: #204a78;
+  --dk-yellow: #ffbf00;
+  --dk-orange: #f59e0b;
+
+  position: relative;
+  padding: 15px 0 !important;
+
+  background: linear-gradient(
+    135deg,
+    #eaf0f8 0%,
+    #ffffff 50%,
+    #fff4d5 100%
+  );
+
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.dk-fleet-area .dk-fleet-heading {
+  max-width: 850px;
+  margin: 0 auto 30px !important;
+  padding: 0 10px;
+  text-align: center;
+}
+
+.dk-fleet-area .dk-fleet-heading .highlights {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  margin: 0 0 15px;
+  padding: 8px 18px;
+
+  background: #fff0bf;
+  border: 1px solid #e5c16d;
+  border-radius: 30px;
+
+  color: #102b50 !important;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.dk-fleet-area .highlights i {
+  color: #b77900;
+  font-size: 15px;
+}
+
+.dk-fleet-area .dk-fleet-heading .title {
+  margin: 0 0 15px !important;
+
+  color: #102b50 !important;
+  font-size: clamp(26px, 3vw, 40px);
+  font-weight: 800;
+  line-height: 1.4;
+  text-transform: none;
+}
+
+.dk-fleet-area .dk-fleet-heading .title span {
+  color: #b77900;
+}
+
+.dk-fleet-area .dk-fleet-subtitle {
+  max-width: 700px;
+  margin: 0 auto;
+
+  color: #52647a;
+  font-size: 15px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.dk-fleet-area .dk-fleet-heading-line {
+  display: block;
+
+  width: 75px;
+  height: 4px;
+  margin: 18px auto 0;
+
+  background: linear-gradient(
+    90deg,
+    #102b50 0%,
+    #102b50 40%,
+    #ffbf00 40%,
+    #f59e0b 100%
+  );
+
+  border-radius: 10px;
+}
+
+/* =========================================
+   FLEET CATEGORY TABS
+========================================= */
+
+.dk-fleet-area .package-pills {
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  width: 100%;
+  margin: 0 0 35px !important;
+  padding: 13px !important;
+
+  background: rgba(255, 255, 255, 0.85);
+
+  border: 1px solid #dce4ed;
+  border-radius: 10px;
+
+  list-style: none;
+  box-sizing: border-box;
+}
+
+.dk-fleet-area .package-item {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.dk-fleet-area .package-nav {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 43px;
+  margin: 0 !important;
+  padding: 10px 20px !important;
+
+  background: linear-gradient(
+    135deg,
+    #ffe19a,
+    #fff2cb
+  ) !important;
+
+  border: 1px solid #e5c16d !important;
+  border-radius: 6px !important;
+
+  color: #102b50 !important;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.5;
+
+  cursor: pointer;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.dk-fleet-area .package-nav i {
+  font-size: 14px;
+}
+
+.dk-fleet-area .package-nav.active {
+  background: linear-gradient(
+    135deg,
+    #102b50,
+    #204a78
+  ) !important;
+
+  border-color: #31577e !important;
+  color: #ffbf00 !important;
+
+  box-shadow: 0 3px 10px
+    rgba(16, 43, 80, 0.15);
+}
+
+.dk-fleet-area .package-nav:hover {
+  background: #102b50 !important;
+  border-color: #102b50 !important;
+  color: #ffbf00 !important;
+
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   FLEET GRID - EQUAL HEIGHT CARDS
+========================================= */
+
+.dk-fleet-area .dk-fleet-grid {
+  align-items: stretch;
+}
+
+.dk-fleet-area .dk-fleet-grid > div {
+  display: flex;
+  align-items: stretch;
+}
+
+/* =========================================
+   FLEET VEHICLE CARD
+========================================= */
+
+.dk-fleet-area .package-card {
+  position: relative;
+
+  display: flex !important;
+  flex-direction: column;
+
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: linear-gradient(
+    145deg,
+    #102b50,
+    #204a78
+  ) !important;
+
+  border: 1px solid #31577e !important;
+  border-radius: 11px !important;
+
+  overflow: hidden;
+  box-sizing: border-box;
+
+  box-shadow: 0 5px 15px
+    rgba(16, 43, 80, 0.09);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* =========================================
+   VEHICLE IMAGE SECTION
+========================================= */
+
+.dk-fleet-area .package-img {
+  position: relative;
+
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 245px;
+  margin: 0 !important;
+  padding: 30px 12px 12px !important;
+
+  background: #ffffff !important;
+
+  border: none;
+  border-bottom: 3px solid #ffbf00;
+  border-radius: 0 !important;
+
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.dk-fleet-area .package-img img {
+  display: block;
+
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100%;
+
+  object-fit: contain !important;
+  object-position: center;
+
+  border-radius: 0 !important;
+
+  transition: transform 0.5s ease;
+}
+
+/* REMOVE OLD IMAGE OVERLAYS */
+
+.dk-fleet-area .package-img::before,
+.dk-fleet-area .package-img::after {
+  display: none !important;
+}
+
+/* =========================================
+   VEHICLE CATEGORY LABEL
+========================================= */
+
+.dk-fleet-area .image-badge {
+  position: absolute !important;
+  top: 12px !important;
+  left: 12px !important;
+  right: auto !important;
+  bottom: auto !important;
+  z-index: 2;
+
+  margin: 0 !important;
+  padding: 6px 13px !important;
+
+  background: linear-gradient(
+    135deg,
+    #102b50,
+    #204a78
+  ) !important;
+
+  border: 1px solid #31577e;
+  border-radius: 5px !important;
+}
+
+.dk-fleet-area .image-badge .pera {
+  margin: 0 !important;
+  padding: 0 !important;
+
+  color: #ffbf00 !important;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* =========================================
+   VEHICLE NUMBER
+========================================= */
+
+.dk-fleet-area .dk-fleet-number {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 35px;
+  height: 35px;
+
+  background: linear-gradient(
+    135deg,
+    #ffda65,
+    #ffb300
+  );
+
+  border: 1px solid #e5b64b;
+  border-radius: 6px;
+
+  color: #102b50;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+/* =========================================
+   VEHICLE CONTENT
+========================================= */
+
+.dk-fleet-area .package-content {
+  position: relative;
+
+  display: flex !important;
+  flex-direction: column;
+  flex: 1;
+
+  width: 100%;
+  min-width: 0;
+
+  margin: 0 !important;
+  padding: 20px !important;
+
+  background: transparent !important;
+
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* DECORATIVE BACKGROUND RING */
+
+.dk-fleet-area .package-content::before {
+  position: absolute;
+  top: -65px;
+  right: -65px;
+
+  width: 160px;
+  height: 160px;
+
+  border: 22px solid
+    rgba(255, 191, 0, 0.06);
+
+  border-radius: 50%;
+
+  content: "";
+  pointer-events: none;
+}
+
+.dk-fleet-area .package-content > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* BRAND LABEL */
+
+.dk-fleet-area .dk-fleet-brand {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  margin-bottom: 10px;
+
+  color: #ffda65;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.dk-fleet-area .dk-fleet-brand i {
+  font-size: 13px;
+}
+
+/* =========================================
+   VEHICLE TITLE
+========================================= */
+
+.dk-fleet-area .area-name {
+  display: block !important;
+
+  min-height: 0;
+  margin: 0 0 10px !important;
+  padding: 0 !important;
+
+  color: #ffffff !important;
+  font-size: 23px;
+  font-weight: 750;
+  line-height: 1.4;
+
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.dk-fleet-area .dk-fleet-line {
+  display: block;
+
+  width: 40px;
+  height: 3px;
+  margin-bottom: 12px;
+
+  background: linear-gradient(
+    90deg,
+    #ffbf00,
+    #f59e0b
+  );
+
+  border-radius: 10px;
+
+  transition: width 0.3s ease;
+}
+
+/* VEHICLE DESCRIPTION */
+
+.dk-fleet-area .dk-fleet-description {
+  min-height: 45px;
+  margin: 0 0 13px !important;
+
+  color: #e0e9f5;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+/* =========================================
+   VEHICLE LOCATION
+========================================= */
+
+.dk-fleet-area .location {
+  display: flex !important;
+  align-items: center;
+  gap: 7px;
+
+  margin: 0 0 14px !important;
+  padding: 0 !important;
+
+  color: #ffda65 !important;
+}
+
+.dk-fleet-area .location i {
+  flex-shrink: 0;
+
+  color: #ffbf00 !important;
+  font-size: 17px;
+}
+
+.dk-fleet-area .location .name {
+  color: #e0e9f5 !important;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* =========================================
+   VEHICLE FEATURES
+========================================= */
+
+.dk-fleet-area .packages-person {
+  display: flex !important;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 9px;
+
+  width: 100%;
+  margin: 0 0 17px !important;
+  padding: 12px !important;
+
+  background: rgba(255, 255, 255, 0.07);
+
+  border: 1px solid
+    rgba(255, 255, 255, 0.14);
+
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.dk-fleet-area .packages-person .count {
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 9px;
+
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  border: none !important;
+}
+
+.dk-fleet-area .packages-person .count i {
+  flex-shrink: 0;
+
+  color: #ffbf00 !important;
+  font-size: 16px;
+}
+
+.dk-fleet-area .packages-person .count .pera {
+  margin: 0 !important;
+
+  color: #ffffff !important;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+/* =========================================
+   VEHICLE BOOKING BUTTONS
+========================================= */
+
+.dk-fleet-area .dk-fleet-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+
+  width: 100%;
+  margin: auto 0 0;
+  padding: 15px 0 0;
+
+  border-top: 1px solid
+    rgba(255, 255, 255, 0.16);
+}
+
+.dk-fleet-area .dk-fleet-actions > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  min-width: 0;
+  min-height: 43px;
+  padding: 10px 8px;
+
+  border-radius: 6px;
+
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none !important;
+
+  box-sizing: border-box;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.dk-fleet-area .dk-fleet-actions i {
+  flex-shrink: 0;
+  font-size: 17px;
+}
+
+/* WHATSAPP BOOKING BUTTON */
+
+.dk-fleet-area .dk-fleet-whatsapp {
+  background: linear-gradient(
+    135deg,
+    #ffda65,
+    #ffb300
+  );
+
+  border: 1px solid #ffd15a;
+
+  color: #102b50 !important;
+}
+
+.dk-fleet-area .dk-fleet-whatsapp:hover {
+  background: #f59e0b;
+  transform: translateY(-2px);
+}
+
+/* CALL NOW BUTTON */
+
+.dk-fleet-area .dk-fleet-call {
+  background: transparent;
+
+  border: 1px solid
+    rgba(255, 191, 0, 0.65);
+
+  color: #ffbf00 !important;
+}
+
+.dk-fleet-area .dk-fleet-call:hover {
+  background: #ffbf00;
+  color: #102b50 !important;
+
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   ALTERNATE GOLDEN YELLOW CARDS
+========================================= */
+
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.package-card {
+  background: linear-gradient(
+    145deg,
+    #ffda78,
+    #fff2ca
+  ) !important;
+
+  border: 1px solid #e5c16d !important;
+}
+
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.package-img {
+  border-bottom-color: #102b50;
+}
+
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.package-content::before {
+  border-color: rgba(16, 43, 80, 0.05);
+}
+
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.dk-fleet-brand {
+  color: #785000;
+}
+
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.area-name {
+  color: #102b50 !important;
+}
+
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.dk-fleet-line {
+  background: linear-gradient(
+    90deg,
+    #102b50,
+    #204a78
+  );
+}
+
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.dk-fleet-description {
+  color: #514329;
+}
+
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.location i {
+  color: #102b50 !important;
+}
+
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.location .name {
+  color: #514329 !important;
+}
+
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.packages-person {
+  background: rgba(255, 255, 255, 0.45);
+
+  border-color: rgba(16, 43, 80, 0.13);
+}
+
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.packages-person .count i,
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.packages-person .count .pera {
+  color: #102b50 !important;
+}
+
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.dk-fleet-actions {
+  border-top-color: rgba(16, 43, 80, 0.17);
+}
+
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.dk-fleet-whatsapp {
+  background: linear-gradient(
+    135deg,
+    #102b50,
+    #204a78
+  );
+
+  border-color: #31577e;
+  color: #ffffff !important;
+}
+
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.dk-fleet-whatsapp:hover {
+  background: #081d38;
+}
+
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.dk-fleet-call {
+  background: transparent;
+  border-color: #102b50;
+  color: #102b50 !important;
+}
+
+.dk-fleet-area
+.dk-fleet-grid > div:nth-child(even)
+.dk-fleet-call:hover {
+  background: #102b50;
+  color: #ffffff !important;
+}
+
+/* =========================================
+   CARD HOVER EFFECTS
+========================================= */
+
+.dk-fleet-area .package-card:hover {
+  transform: translateY(-5px);
+
+  border-color: #f59e0b !important;
+
+  box-shadow: 0 10px 24px
+    rgba(16, 43, 80, 0.16);
+}
+
+.dk-fleet-area
+.package-card:hover .package-img img {
+  transform: scale(1.07);
+}
+
+.dk-fleet-area
+.package-card:hover .dk-fleet-line {
+  width: 75px;
+}
+
+/* =========================================
+   BOTTOM BOOKING BUTTON
+========================================= */
+
+.dk-fleet-area .section-button {
+  margin-top: 35px !important;
+}
+
+.dk-fleet-area .dk-fleet-bottom-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-height: 50px;
+  padding: 13px 23px;
+
+  background: linear-gradient(
+    135deg,
+    #102b50,
+    #204a78
+  );
+
+  border: 1px solid #31577e;
+  border-radius: 7px;
+
+  color: #ffffff !important;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none !important;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.dk-fleet-area .dk-fleet-bottom-btn i {
+  color: #ffbf00;
+  font-size: 18px;
+}
+
+.dk-fleet-area .dk-fleet-bottom-btn:hover {
+  background: #081d38;
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
+
+.dk-fleet-area a:focus-visible,
+.dk-fleet-area button:focus-visible {
+  outline: 2px solid #f59e0b;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   LAPTOP RESPONSIVE
+========================================= */
+
+@media (max-width: 1199px) {
+  .dk-fleet-area .package-img {
+    height: 220px;
+  }
+
+  .dk-fleet-area .package-content {
+    padding: 17px !important;
+  }
+
+  .dk-fleet-area .area-name {
+    font-size: 20px;
+  }
+
+  .dk-fleet-area .package-nav {
+    padding: 10px 15px !important;
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   TABLET - THREE VEHICLES PER ROW
+========================================= */
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .dk-fleet-area {
+    padding: 45px 0 !important;
+  }
+
+  .dk-fleet-area .package-img {
+    height: 185px;
+  }
+
+  .dk-fleet-area .package-content {
+    padding: 13px !important;
+  }
+
+  .dk-fleet-area .area-name {
+    font-size: 18px;
+  }
+
+  .dk-fleet-area .dk-fleet-description {
+    font-size: 12px;
+  }
+
+  .dk-fleet-area .packages-person {
+    padding: 9px !important;
+  }
+
+  .dk-fleet-area .packages-person .count .pera {
+    font-size: 11px;
+  }
+
+  .dk-fleet-area .dk-fleet-actions {
+    gap: 6px;
+  }
+
+  .dk-fleet-area .dk-fleet-actions > a {
+    padding: 9px 4px;
+    font-size: 11px;
+    gap: 4px;
+  }
+
+  .dk-fleet-area .dk-fleet-actions i {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   MOBILE - ONE VEHICLE PER ROW
+========================================= */
+
+@media (max-width: 767px) {
+  .dk-fleet-area {
+    padding: 35px 0 !important;
+  }
+
+  .dk-fleet-area .dk-fleet-heading {
+    margin-bottom: 22px !important;
+    padding: 0 5px;
+  }
+
+  .dk-fleet-area .dk-fleet-heading .title {
+    font-size: 25px;
+    line-height: 1.4;
+  }
+
+  .dk-fleet-area .dk-fleet-heading .highlights {
+    font-size: 10px;
+    padding: 7px 12px;
+  }
+
+  .dk-fleet-area .dk-fleet-subtitle {
+    font-size: 13px;
+  }
+
+  .dk-fleet-area .package-pills {
+    gap: 7px;
+    margin-bottom: 25px !important;
+    padding: 9px !important;
+  }
+
+  .dk-fleet-area .package-nav {
+    min-height: 38px;
+    padding: 8px 11px !important;
+    font-size: 11px;
+    gap: 6px;
+  }
+
+  .dk-fleet-area .package-nav i {
+    font-size: 12px;
+  }
+
+  .dk-fleet-area .package-card {
+    border-radius: 9px !important;
+  }
+
+  .dk-fleet-area .package-img {
+    height: 245px;
+  }
+
+  .dk-fleet-area .package-content {
+    padding: 18px !important;
+  }
+
+  .dk-fleet-area .area-name {
+    font-size: 22px;
+  }
+
+  .dk-fleet-area .dk-fleet-description {
+    min-height: auto;
+    font-size: 14px;
+  }
+
+  .dk-fleet-area .dk-fleet-actions > a {
+    font-size: 13px;
+  }
+
+  .dk-fleet-area .section-button {
+    margin-top: 25px !important;
+  }
+
+  .dk-fleet-area .dk-fleet-bottom-btn {
+    padding: 12px 15px;
+    font-size: 12px;
+    gap: 8px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 380px) {
+  .dk-fleet-area .package-img {
+    height: 215px;
+  }
+
+  .dk-fleet-area .package-content {
+    padding: 15px !important;
+  }
+
+  .dk-fleet-area .area-name {
+    font-size: 20px;
+  }
+
+  .dk-fleet-area .dk-fleet-heading .title {
+    font-size: 23px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .dk-fleet-area .package-card,
+  .dk-fleet-area .package-img img,
+  .dk-fleet-area .package-nav,
+  .dk-fleet-area .dk-fleet-line,
+  .dk-fleet-area .dk-fleet-actions > a,
+  .dk-fleet-area .dk-fleet-bottom-btn {
+    transition: none !important;
+  }
+
+  .dk-fleet-area .package-card:hover,
+  .dk-fleet-area .package-card:hover img,
+  .dk-fleet-area .package-nav:hover,
+  .dk-fleet-area .dk-fleet-actions > a:hover,
+  .dk-fleet-area .dk-fleet-bottom-btn:hover {
+    transform: none;
+  }
+}

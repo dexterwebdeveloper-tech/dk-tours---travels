@@ -1,0 +1,1653 @@
+
+/* =========================================
+   DK TOURS & TRAVELS - OUR FLEETS
+========================================= */
+
+.dkfleet-page {
+  --dkfleet-primary: #102c50;
+  --dkfleet-primary-dark: #091d38;
+  --dkfleet-secondary: #ffb400;
+  --dkfleet-secondary-dark: #d99400;
+  --dkfleet-text: #526174;
+  --dkfleet-border: #e1e6ed;
+  --dkfleet-background: #f7f9fc;
+  --dkfleet-white: #ffffff;
+
+  width: 100%;
+  background: var(--dkfleet-white);
+  color: var(--dkfleet-primary);
+  font-family: inherit;
+}
+
+.dkfleet-page *,
+.dkfleet-page *::before,
+.dkfleet-page *::after {
+  box-sizing: border-box;
+}
+
+.dkfleet-page a {
+  text-decoration: none;
+}
+
+.dkfleet-page button {
+  font-family: inherit;
+}
+
+.dkfleet-page button:focus-visible,
+.dkfleet-page a:focus-visible {
+  outline: 3px solid var(--dkfleet-secondary);
+  outline-offset: 4px;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.dkfleet-hero {
+  position: relative;
+  padding: 75px 0 65px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 90% 15%,
+      rgba(255, 180, 0, 0.14),
+      transparent 32%
+    ),
+    linear-gradient(
+      120deg,
+      #091d38 0%,
+      #102c50 60%,
+      #1b416d 100%
+    );
+}
+
+.dkfleet-hero::before {
+  content: "";
+  position: absolute;
+  right: -100px;
+  bottom: -180px;
+  width: 420px;
+  height: 420px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.dkfleet-hero::after {
+  content: "";
+  position: absolute;
+  right: -40px;
+  bottom: -120px;
+  width: 300px;
+  height: 300px;
+  border: 1px solid rgba(255, 180, 0, 0.18);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.dkfleet-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.dkfleet-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-bottom: 16px;
+  padding: 8px 17px;
+  border: 1px solid rgba(255, 180, 0, 0.3);
+  border-radius: 30px;
+  background: rgba(255, 180, 0, 0.08);
+  color: var(--dkfleet-secondary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.dkfleet-hero h1 {
+  margin: 0 0 18px;
+  color: #ffffff;
+  font-size: clamp(38px, 5vw, 60px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -1px;
+}
+
+.dkfleet-hero h1 span {
+  color: var(--dkfleet-secondary);
+}
+
+.dkfleet-hero p {
+  max-width: 710px;
+  margin: 0 auto;
+  color: #d8e2ef;
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.dkfleet-breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 25px;
+  font-size: 14px;
+}
+
+.dkfleet-breadcrumb a {
+  color: #ffffff;
+  transition: color 0.25s ease;
+}
+
+.dkfleet-breadcrumb a:hover {
+  color: var(--dkfleet-secondary);
+}
+
+.dkfleet-breadcrumb i {
+  color: #a5b6ca;
+  font-size: 10px;
+}
+
+.dkfleet-breadcrumb span {
+  color: var(--dkfleet-secondary);
+  font-weight: 600;
+}
+
+/* =========================================
+   MAIN FLEET SECTION
+========================================= */
+
+.dkfleet-section {
+  padding: 65px 0;
+  background: var(--dkfleet-background);
+}
+
+.dkfleet-section-heading {
+  max-width: 950px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+
+.dkfleet-subtitle {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #986700;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.dkfleet-section-heading h2 {
+  margin: 0 0 16px;
+  color: var(--dkfleet-primary);
+  font-size: clamp(27px, 3.3vw, 40px);
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.6px;
+}
+
+.dkfleet-section-heading h2 span {
+  color: #a87300;
+}
+
+.dkfleet-section-heading p {
+  max-width: 850px;
+  margin: 0 auto;
+  color: var(--dkfleet-text);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   CATEGORY FILTERS
+========================================= */
+
+.dkfleet-filters {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 30px 0;
+}
+
+.dkfleet-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 12px 21px;
+  border: 1px solid var(--dkfleet-border);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--dkfleet-primary);
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.dkfleet-filter-btn i {
+  color: #a87300;
+  font-size: 14px;
+}
+
+.dkfleet-filter-btn:hover {
+  border-color: var(--dkfleet-secondary);
+  background: #fffaf0;
+}
+
+.dkfleet-filter-btn.active {
+  border-color: var(--dkfleet-primary);
+  background: var(--dkfleet-primary);
+  color: #ffffff;
+  box-shadow: 0 5px 14px rgba(16, 44, 80, 0.12);
+}
+
+.dkfleet-filter-btn.active i {
+  color: var(--dkfleet-secondary);
+}
+
+/* =========================================
+   RESULT COUNT
+========================================= */
+
+.dkfleet-results {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--dkfleet-border);
+}
+
+.dkfleet-results > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.dkfleet-result-dot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--dkfleet-secondary);
+}
+
+.dkfleet-results strong {
+  color: var(--dkfleet-primary);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.dkfleet-results p {
+  margin: 0;
+  color: var(--dkfleet-text);
+  font-size: 13px;
+}
+
+/* =========================================
+   VEHICLE CARD
+========================================= */
+
+.dkfleet-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--dkfleet-border);
+  border-radius: 13px;
+  background: #ffffff;
+  box-shadow: 0 4px 16px rgba(16, 44, 80, 0.035);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.dkfleet-card:hover {
+  transform: translateY(-5px);
+  border-color: #d4ad50;
+  box-shadow: 0 12px 30px rgba(16, 44, 80, 0.09);
+}
+
+/* =========================================
+   VEHICLE IMAGE
+========================================= */
+
+.dkfleet-image-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 235px;
+  padding: 35px 15px 12px;
+  overflow: hidden;
+  background: #ffffff;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.dkfleet-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 360px;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 0.4s ease;
+}
+
+.dkfleet-card:hover .dkfleet-image {
+  transform: scale(1.045);
+}
+
+.dkfleet-category-badge {
+  position: absolute;
+  z-index: 2;
+  top: 14px;
+  left: 14px;
+  padding: 6px 12px;
+  border: 1px solid #dce5ef;
+  border-radius: 5px;
+  background: #edf3fa;
+  color: var(--dkfleet-primary);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.dkfleet-ac-badge {
+  position: absolute;
+  z-index: 2;
+  top: 14px;
+  right: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border: 1px solid #e9eef4;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #41658c;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.dkfleet-ac-badge i {
+  color: #4198ce;
+}
+
+/* =========================================
+   VEHICLE CONTENT
+========================================= */
+
+.dkfleet-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 21px;
+}
+
+.dkfleet-card-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.dkfleet-vehicle-type {
+  display: block;
+  margin-bottom: 5px;
+  color: #986700;
+  font-size: 11px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.dkfleet-card-title h3 {
+  margin: 0;
+  color: var(--dkfleet-primary);
+  font-size: 22px;
+  font-weight: 750;
+  line-height: 1.3;
+}
+
+.dkfleet-car-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border: 1px solid #f4e4b8;
+  border-radius: 10px;
+  background: #fff8e5;
+  color: #a87300;
+  font-size: 18px;
+}
+
+/* =========================================
+   VEHICLE SPECIFICATIONS
+========================================= */
+
+.dkfleet-specifications {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 17px;
+  padding: 13px 10px;
+  border: 1px solid #e8edf3;
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+.dkfleet-spec-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.dkfleet-spec-item + .dkfleet-spec-item {
+  padding-left: 10px;
+  border-left: 1px solid #e1e6ed;
+}
+
+.dkfleet-spec-item > i {
+  flex-shrink: 0;
+  color: var(--dkfleet-primary);
+  font-size: 18px;
+}
+
+.dkfleet-spec-item small {
+  display: block;
+  margin-bottom: 3px;
+  color: #68778a;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.dkfleet-spec-item strong {
+  display: block;
+  color: var(--dkfleet-primary);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   DESCRIPTION & FEATURES
+========================================= */
+
+.dkfleet-description {
+  margin: 0 0 18px;
+  color: var(--dkfleet-text);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.dkfleet-feature-area {
+  margin-top: auto;
+}
+
+.dkfleet-feature-label {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--dkfleet-primary);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1px;
+}
+
+.dkfleet-features {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.dkfleet-feature {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 9px;
+  border: 1px solid #f0e5c9;
+  border-radius: 5px;
+  background: #fffbf0;
+  color: #5b4b26;
+  font-size: 11px;
+  font-weight: 550;
+  line-height: 1.4;
+}
+
+.dkfleet-feature i {
+  color: #a87300;
+  font-size: 10px;
+}
+
+/* =========================================
+   CARD BOTTOM
+========================================= */
+
+.dkfleet-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 9px;
+  padding: 14px 21px;
+  border-top: 1px solid var(--dkfleet-border);
+  background: #fcfdff;
+}
+
+.dkfleet-card-bottom span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--dkfleet-primary);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.dkfleet-card-bottom i {
+  color: #a87300;
+  font-size: 13px;
+}
+
+.dkfleet-capacity-note {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  margin: 26px 0 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.dkfleet-capacity-note i {
+  margin-top: 4px;
+  color: var(--dkfleet-primary);
+}
+
+/* =========================================
+   FLEET BENEFITS
+========================================= */
+
+.dkfleet-benefits-section {
+  padding: 60px 0;
+  background: #ffffff;
+}
+
+.dkfleet-benefit-card {
+  height: 100%;
+  padding: 25px 21px;
+  border: 1px solid var(--dkfleet-border);
+  border-radius: 12px;
+  background: #ffffff;
+  transition:
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.dkfleet-benefit-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--dkfleet-secondary);
+}
+
+.dkfleet-benefit-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 18px;
+  border: 1px solid #dce5ef;
+  border-radius: 11px;
+  background: #edf3fa;
+  color: var(--dkfleet-primary);
+  font-size: 22px;
+}
+
+.dkfleet-benefit-card h3 {
+  margin: 0 0 10px;
+  color: var(--dkfleet-primary);
+  font-size: 17px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.dkfleet-benefit-card p {
+  margin: 0;
+  color: var(--dkfleet-text);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   CONTACT SECTION
+========================================= */
+
+.dkfleet-contact-section {
+  padding: 0 0 60px;
+  background: #ffffff;
+}
+
+.dkfleet-contact-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 30px;
+  border: 1px solid #294766;
+  border-radius: 14px;
+  background: linear-gradient(
+    120deg,
+    #091d38,
+    #102c50
+  );
+}
+
+.dkfleet-contact-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.dkfleet-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: var(--dkfleet-secondary);
+  color: var(--dkfleet-primary);
+  font-size: 28px;
+}
+
+.dkfleet-contact-content span {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--dkfleet-secondary);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.4px;
+}
+
+.dkfleet-contact-content h2 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 750;
+  line-height: 1.3;
+}
+
+.dkfleet-contact-content p {
+  max-width: 590px;
+  margin: 0;
+  color: #d0dbea;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.dkfleet-contact-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.dkfleet-call-btn,
+.dkfleet-whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 47px;
+  padding: 13px 19px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: all 0.25s ease;
+}
+
+.dkfleet-call-btn {
+  border-color: var(--dkfleet-secondary);
+  background: var(--dkfleet-secondary);
+  color: var(--dkfleet-primary);
+}
+
+.dkfleet-call-btn:hover {
+  border-color: #ffd05b;
+  background: #ffd05b;
+  color: var(--dkfleet-primary);
+}
+
+.dkfleet-whatsapp-btn {
+  border-color: rgba(255, 255, 255, 0.3);
+  background: transparent;
+  color: #ffffff;
+}
+
+.dkfleet-whatsapp-btn i {
+  color: #43e68c;
+  font-size: 18px;
+}
+
+.dkfleet-whatsapp-btn:hover {
+  border-color: #16864c;
+  background: #16864c;
+  color: #ffffff;
+}
+
+.dkfleet-whatsapp-btn:hover i {
+  color: #ffffff;
+}
+
+/* =========================================
+   RESPONSIVE - LARGE TABLET
+========================================= */
+
+@media (max-width: 1199px) {
+  .dkfleet-card-content {
+    padding: 17px;
+  }
+
+  .dkfleet-card-title h3 {
+    font-size: 20px;
+  }
+
+  .dkfleet-image-box {
+    height: 210px;
+  }
+
+  .dkfleet-contact-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dkfleet-contact-actions {
+    justify-content: flex-start;
+  }
+
+  .dkfleet-card-bottom {
+    padding: 13px 17px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .dkfleet-image-box {
+    height: 180px;
+    padding: 40px 10px 8px;
+  }
+
+  .dkfleet-card-content {
+    padding: 14px;
+  }
+
+  .dkfleet-card-title h3 {
+    font-size: 18px;
+  }
+
+  .dkfleet-car-icon {
+    width: 34px;
+    height: 34px;
+    font-size: 15px;
+  }
+
+  .dkfleet-specifications {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .dkfleet-spec-item + .dkfleet-spec-item {
+    padding: 10px 0 0;
+    border-left: none;
+    border-top: 1px solid var(--dkfleet-border);
+  }
+
+  .dkfleet-card-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 14px;
+  }
+
+  .dkfleet-description {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+  .dkfleet-hero {
+    padding: 48px 0 42px;
+  }
+
+  .dkfleet-hero h1 {
+    font-size: 39px;
+  }
+
+  .dkfleet-hero p {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .dkfleet-eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.3px;
+  }
+
+  .dkfleet-section,
+  .dkfleet-benefits-section {
+    padding: 40px 0;
+  }
+
+  .dkfleet-section-heading {
+    margin-bottom: 24px;
+  }
+
+  .dkfleet-section-heading h2 {
+    font-size: 28px;
+  }
+
+  .dkfleet-section-heading p {
+    font-size: 14px;
+  }
+
+  .dkfleet-filters {
+    gap: 8px;
+    margin: 22px 0;
+  }
+
+  .dkfleet-filter-btn {
+    min-height: 40px;
+    padding: 10px 13px;
+    font-size: 12px;
+  }
+
+  .dkfleet-filter-btn i {
+    font-size: 12px;
+  }
+
+  .dkfleet-results strong {
+    font-size: 13px;
+  }
+
+  .dkfleet-results p {
+    font-size: 11px;
+  }
+
+  .dkfleet-image-box {
+    height: 235px;
+  }
+
+  .dkfleet-card-content {
+    padding: 19px;
+  }
+
+  .dkfleet-card-title h3 {
+    font-size: 22px;
+  }
+
+  .dkfleet-card-bottom {
+    padding: 13px 19px;
+  }
+
+  .dkfleet-contact-section {
+    padding-bottom: 40px;
+  }
+
+  .dkfleet-contact-box {
+    padding: 23px 19px;
+    gap: 20px;
+  }
+
+  .dkfleet-contact-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .dkfleet-contact-icon {
+    width: 52px;
+    height: 52px;
+    font-size: 23px;
+  }
+
+  .dkfleet-contact-content h2 {
+    font-size: 23px;
+  }
+
+  .dkfleet-contact-actions {
+    width: 100%;
+  }
+
+  .dkfleet-call-btn,
+  .dkfleet-whatsapp-btn {
+    flex: 1;
+    padding: 12px 10px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 380px) {
+  .dkfleet-image-box {
+    height: 200px;
+  }
+
+  .dkfleet-card-content {
+    padding: 15px;
+  }
+
+  .dkfleet-card-title h3 {
+    font-size: 19px;
+  }
+
+  .dkfleet-contact-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .dkfleet-spec-item strong {
+    font-size: 11px;
+  }
+
+  .dkfleet-card-bottom {
+    padding: 12px 15px;
+  }
+
+  .dkfleet-card-bottom span {
+    font-size: 11px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .dkfleet-page *,
+  .dkfleet-page *::before,
+  .dkfleet-page *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .dkfleet-card:hover,
+  .dkfleet-benefit-card:hover,
+  .dkfleet-card:hover .dkfleet-image {
+    transform: none;
+  }
+}
+
+
+
+/* =========================================
+   DK TOURS & TRAVELS
+   COLORFUL LOGO BASED FLEET DESIGN
+========================================= */
+
+.dkfleet-page {
+  --dkfleet-primary: #102c50;
+  --dkfleet-primary-dark: #091d38;
+  --dkfleet-secondary: #ffb400;
+  --dkfleet-secondary-dark: #efa000;
+  --dkfleet-text: #dce6f4;
+  --dkfleet-border: #315176;
+  --dkfleet-background: #eaf0f7;
+  --dkfleet-white: #ffffff;
+}
+
+/* MAIN SECTION */
+
+.dkfleet-section {
+  background: linear-gradient(
+    135deg,
+    #e6edf7 0%,
+    #fff4d8 50%,
+    #e9eff7 100%
+  );
+  padding: 65px 0;
+}
+
+.dkfleet-section-heading h2 {
+  color: #102c50;
+}
+
+.dkfleet-section-heading h2 span {
+  color: #b77a00;
+}
+
+.dkfleet-section-heading p {
+  color: #465b75;
+}
+
+.dkfleet-subtitle {
+  color: #a66c00;
+}
+
+/* CATEGORY FILTER BUTTONS */
+
+.dkfleet-filter-btn {
+  background: #102c50;
+  border: 1px solid #25496f;
+  color: #ffffff;
+  border-radius: 7px;
+  padding: 12px 22px;
+  font-weight: 650;
+  transition: all 0.3s ease;
+}
+
+.dkfleet-filter-btn i {
+  color: #ffb400;
+}
+
+.dkfleet-filter-btn:hover,
+.dkfleet-filter-btn.active {
+  background: #ffb400;
+  border-color: #ffb400;
+  color: #102c50;
+  box-shadow: 0 5px 15px rgba(255, 180, 0, 0.2);
+}
+
+.dkfleet-filter-btn:hover i,
+.dkfleet-filter-btn.active i {
+  color: #102c50;
+}
+
+/* RESULT COUNT */
+
+.dkfleet-results {
+  border-bottom: 1px solid #cbd7e6;
+}
+
+.dkfleet-results strong {
+  color: #102c50;
+}
+
+.dkfleet-results p {
+  color: #526783;
+}
+
+/* =========================================
+   COLORFUL VEHICLE CARD
+========================================= */
+
+.dkfleet-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid #28496d;
+  border-radius: 14px;
+  background: #102c50;
+  box-shadow: 0 6px 20px rgba(16, 44, 80, 0.12);
+  transition: all 0.3s ease;
+}
+
+.dkfleet-card:hover {
+  transform: translateY(-6px);
+  border-color: #ffb400;
+  box-shadow: 0 14px 30px rgba(16, 44, 80, 0.2);
+}
+
+/* VEHICLE IMAGE SECTION */
+
+.dkfleet-image-box {
+  position: relative;
+  height: 235px;
+  padding: 40px 15px 12px;
+  background: linear-gradient(
+    135deg,
+    #fff8df,
+    #ffe7a0
+  );
+  border-bottom: 3px solid #ffb400;
+  overflow: hidden;
+}
+
+.dkfleet-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  mix-blend-mode: multiply;
+  transition: transform 0.4s ease;
+}
+
+.dkfleet-card:hover .dkfleet-image {
+  transform: scale(1.045);
+}
+
+/* CATEGORY BADGE */
+
+.dkfleet-category-badge {
+  background: #102c50;
+  border: 1px solid #102c50;
+  color: #ffffff;
+  padding: 7px 12px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* AC BADGE */
+
+.dkfleet-ac-badge {
+  background: #ffb400;
+  border: 1px solid #e9a200;
+  color: #102c50;
+  border-radius: 5px;
+  padding: 7px 11px;
+}
+
+.dkfleet-ac-badge i {
+  color: #102c50;
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.dkfleet-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 0 20px 22px;
+  background: linear-gradient(
+    145deg,
+    #102c50 0%,
+    #17395f 100%
+  );
+}
+
+/* GOLDEN YELLOW VEHICLE TITLE */
+
+.dkfleet-card-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 -20px 20px;
+  padding: 17px 20px;
+  background: linear-gradient(
+    120deg,
+    #ffb400,
+    #ffc83d
+  );
+  border-bottom: 1px solid #e4a000;
+}
+
+.dkfleet-vehicle-type {
+  display: block;
+  margin-bottom: 5px;
+  color: #3b310d;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.dkfleet-card-title h3 {
+  margin: 0;
+  color: #102c50;
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.dkfleet-car-icon {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border: 1px solid #29486b;
+  border-radius: 9px;
+  background: #102c50;
+  color: #ffb400;
+  font-size: 18px;
+}
+
+/* =========================================
+   SEATING AND LUGGAGE
+========================================= */
+
+.dkfleet-specifications {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  padding: 15px 12px;
+  margin-bottom: 17px;
+  border: 1px solid #3b5a7e;
+  border-radius: 8px;
+  background: #24456b;
+}
+
+.dkfleet-spec-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.dkfleet-spec-item + .dkfleet-spec-item {
+  border-left: 1px solid #49688a;
+  padding-left: 12px;
+}
+
+.dkfleet-spec-item > i {
+  color: #ffb400;
+  font-size: 19px;
+}
+
+.dkfleet-spec-item small {
+  color: #ffcf60;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.dkfleet-spec-item strong {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.dkfleet-description {
+  margin: 0 0 20px;
+  color: #e1e9f5;
+  font-size: 14px;
+  line-height: 1.8;
+  text-align: left;
+  hyphens: none;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+/* =========================================
+   IDEAL FOR FEATURES
+========================================= */
+
+.dkfleet-feature-area {
+  margin-top: auto;
+}
+
+.dkfleet-feature-label {
+  display: block;
+  margin-bottom: 11px;
+  color: #ffb400;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+}
+
+.dkfleet-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.dkfleet-feature {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 10px;
+  border: 1px solid #e6a200;
+  border-radius: 5px;
+  background: #ffb400;
+  color: #102c50;
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+.dkfleet-feature i {
+  color: #102c50;
+  font-size: 10px;
+}
+
+/* =========================================
+   CARD BOTTOM
+========================================= */
+
+.dkfleet-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px 20px;
+  background: #091d38;
+  border-top: 1px solid #345273;
+}
+
+.dkfleet-card-bottom span {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.dkfleet-card-bottom i {
+  color: #ffb400;
+  font-size: 14px;
+}
+
+.dkfleet-capacity-note {
+  color: #526783;
+}
+
+.dkfleet-capacity-note i {
+  color: #102c50;
+}
+
+/* =========================================
+   WHY CHOOSE OUR FLEET
+========================================= */
+
+.dkfleet-benefits-section {
+  padding: 60px 0;
+  background: linear-gradient(
+    135deg,
+    #102c50,
+    #091d38
+  );
+}
+
+.dkfleet-benefits-section
+.dkfleet-section-heading h2 {
+  color: #ffffff;
+}
+
+.dkfleet-benefits-section
+.dkfleet-section-heading h2 span {
+  color: #ffb400;
+}
+
+.dkfleet-benefits-section .dkfleet-subtitle {
+  color: #ffb400;
+}
+
+.dkfleet-benefits-section
+.dkfleet-section-heading p {
+  color: #d5e1ef;
+}
+
+.dkfleet-benefit-card {
+  height: 100%;
+  padding: 25px 22px;
+  background: #1c3c61;
+  border: 1px solid #3a587b;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.dkfleet-benefit-card:hover {
+  background: #25496f;
+  border-color: #ffb400;
+  transform: translateY(-5px);
+}
+
+.dkfleet-benefit-icon {
+  width: 55px;
+  height: 55px;
+  background: #ffb400;
+  border: 1px solid #e8a400;
+  color: #102c50;
+  border-radius: 10px;
+  font-size: 23px;
+}
+
+.dkfleet-benefit-card h3 {
+  color: #ffca43;
+  font-size: 18px;
+  font-weight: 750;
+}
+
+.dkfleet-benefit-card p {
+  color: #e1e9f5;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   CONTACT ASSISTANCE SECTION
+========================================= */
+
+.dkfleet-contact-section {
+  padding: 40px 0;
+  background: #fff3d2;
+}
+
+.dkfleet-contact-box {
+  background: linear-gradient(
+    120deg,
+    #ffb400,
+    #ffd15a
+  );
+  border: 1px solid #e5a000;
+  border-radius: 13px;
+  box-shadow: 0 7px 20px rgba(16, 44, 80, 0.08);
+}
+
+.dkfleet-contact-icon {
+  background: #102c50;
+  color: #ffb400;
+}
+
+.dkfleet-contact-content span {
+  color: #514016;
+}
+
+.dkfleet-contact-content h2 {
+  color: #102c50;
+}
+
+.dkfleet-contact-content p {
+  color: #3f3b2b;
+}
+
+.dkfleet-call-btn {
+  background: #102c50;
+  border: 1px solid #102c50;
+  color: #ffffff;
+}
+
+.dkfleet-call-btn i {
+  color: #ffb400;
+}
+
+.dkfleet-call-btn:hover {
+  background: #091d38;
+  border-color: #091d38;
+  color: #ffffff;
+}
+
+.dkfleet-whatsapp-btn {
+  background: #16864c;
+  border: 1px solid #16864c;
+  color: #ffffff;
+}
+
+.dkfleet-whatsapp-btn i {
+  color: #ffffff;
+}
+
+.dkfleet-whatsapp-btn:hover {
+  background: #106c3b;
+  border-color: #106c3b;
+  color: #ffffff;
+}
+
+/* =========================================
+   RESPONSIVE - DESKTOP / TABLET
+========================================= */
+
+@media (max-width: 1199px) {
+  .dkfleet-card-content {
+    padding: 0 17px 20px;
+  }
+
+  .dkfleet-card-title {
+    margin: 0 -17px 17px;
+    padding: 15px 17px;
+  }
+
+  .dkfleet-card-title h3 {
+    font-size: 20px;
+  }
+
+  .dkfleet-image-box {
+    height: 210px;
+  }
+
+  .dkfleet-card-bottom {
+    padding: 13px 17px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .dkfleet-image-box {
+    height: 180px;
+  }
+
+  .dkfleet-card-content {
+    padding: 0 14px 17px;
+  }
+
+  .dkfleet-card-title {
+    margin: 0 -14px 15px;
+    padding: 14px;
+  }
+
+  .dkfleet-card-title h3 {
+    font-size: 18px;
+  }
+
+  .dkfleet-specifications {
+    grid-template-columns: 1fr;
+  }
+
+  .dkfleet-spec-item + .dkfleet-spec-item {
+    padding: 10px 0 0;
+    border-left: none;
+    border-top: 1px solid #49688a;
+  }
+
+  .dkfleet-car-icon {
+    width: 34px;
+    height: 34px;
+    font-size: 15px;
+  }
+
+  .dkfleet-card-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+  .dkfleet-section,
+  .dkfleet-benefits-section {
+    padding: 40px 0;
+  }
+
+  .dkfleet-card {
+    border-radius: 12px;
+  }
+
+  .dkfleet-image-box {
+    height: 235px;
+  }
+
+  .dkfleet-card-content {
+    padding: 0 18px 20px;
+  }
+
+  .dkfleet-card-title {
+    margin: 0 -18px 18px;
+    padding: 16px 18px;
+  }
+
+  .dkfleet-card-title h3 {
+    font-size: 22px;
+  }
+
+  .dkfleet-filter-btn {
+    padding: 10px 13px;
+    font-size: 12px;
+  }
+
+  .dkfleet-card-bottom {
+    padding: 14px 18px;
+  }
+
+  .dkfleet-contact-section {
+    padding: 30px 0;
+  }
+
+  .dkfleet-contact-box {
+    padding: 23px 19px;
+  }
+}
+
+@media (max-width: 380px) {
+  .dkfleet-image-box {
+    height: 200px;
+  }
+
+  .dkfleet-card-title h3 {
+    font-size: 19px;
+  }
+
+  .dkfleet-spec-item strong {
+    font-size: 11px;
+  }
+
+  .dkfleet-card-bottom span {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dkfleet-card,
+  .dkfleet-image,
+  .dkfleet-benefit-card {
+    transition: none;
+  }
+
+  .dkfleet-card:hover,
+  .dkfleet-card:hover .dkfleet-image,
+  .dkfleet-benefit-card:hover {
+    transform: none;
+  }
+}
