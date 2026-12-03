@@ -244,7 +244,22 @@ const Gallery = () => {
   return (
     <>
       {/* BREADCRUMB HERO */}
-      <section className="vir-breadcrumb-hero">
+
+   <section className="vir-breadcrumb-hero">
+        <div className="vir-breadcrumb-container">
+          <div className="vir-breadcrumb-content">
+            <span className="vir-breadcrumb-label">
+              DK Tours & Travels
+            </span>
+
+            <h1>Our Gallery</h1>
+          </div>
+        </div>
+
+        <div className="vir-breadcrumb-bottom-line" />
+      </section>
+
+      {/* <section className="vir-breadcrumb-hero">
         <div className="vir-breadcrumb-container">
           <div className="vir-breadcrumb-content">
             <span className="vir-breadcrumb-label">
@@ -256,7 +271,7 @@ const Gallery = () => {
         </div>
 
         <div className="vir-breadcrumb-bottom-line" />
-      </section>
+      </section> */}
 
       {/* GALLERY SECTION */}
       <section className="dk-gallery-section" id="gallery">
