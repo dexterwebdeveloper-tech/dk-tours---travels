@@ -66,7 +66,7 @@ const Header = () => {
 
                   <li className="d-flex gap-3">
                     <a
-                      href="https://www.instagram.com/"
+                      href="https://www.instagram.com/dktoursandtravel2/"
                       target="_blank"
                       rel="noreferrer"
                     >
@@ -74,7 +74,7 @@ const Header = () => {
                     </a>
 
                     <a
-                      href="https://www.facebook.com/"
+                      href="https://www.facebook.com/profile.php?id=61596906883411"
                       target="_blank"
                       rel="noreferrer"
                     >
@@ -82,7 +82,7 @@ const Header = () => {
                     </a>
 
                     <a
-                      href="https://x.com/"
+                      href="https://x.com/dktours_travels/"
                       target="_blank"
                       rel="noreferrer"
                     >
@@ -92,7 +92,7 @@ const Header = () => {
                    
 
 <a
-  href="https://in.pinterest.com"
+  href="https://www.pinterest.com/dktoursand/"
   target="_blank"
   rel="noreferrer"
 >
@@ -100,7 +100,7 @@ const Header = () => {
 </a>
 
                     <a
-  href="https://youtu.be/"
+  href="https://www.youtube.com/@DkToursandTravels-s7"
   target="_blank"
   rel="noreferrer"
 >

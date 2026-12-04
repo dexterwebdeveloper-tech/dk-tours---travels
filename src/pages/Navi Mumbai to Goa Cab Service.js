@@ -800,10 +800,7 @@ const productSchema = {
 
                     <address className="pc-address">
                       <strong>DK Tours & Travels</strong><br />
-                      Ganganagar Chs Sector,
-                      20, Sector 15 Rd, Sector 16,
-                      Kopar Khairane, Navi Mumbai,
-                      Maharashtra-400709
+                     GangaSagar Chs Sector 20 KoparKhairane, Navi Mumbai, Maharashtra 400709
 
 
 

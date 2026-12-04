@@ -1,18 +1,4 @@
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 import React from "react";
 
 const BookingForm = () => {
@@ -342,51 +328,6 @@ const BookingForm = () => {
         </div>
 
 
-        {/* BOTTOM BENEFITS */}
-        {/* <div className="garud-booking-benefits">
-
-          <div className="booking-benefit">
-
-            <div className="benefit-icon">
-              <i className="fa fa-clock-o"></i>
-            </div>
-
-            <div>
-              <strong>24/7 Support</strong>
-              <span>Always available</span>
-            </div>
-
-          </div>
-
-
-          <div className="booking-benefit">
-
-            <div className="benefit-icon">
-              <i className="fa fa-shield"></i>
-            </div>
-
-            <div>
-              <strong>Safe & Reliable</strong>
-              <span>Professional drivers</span>
-            </div>
-
-          </div>
-
-
-          <div className="booking-benefit">
-
-            <div className="benefit-icon">
-              <i className="fa fa-inr"></i>
-            </div>
-
-            <div>
-              <strong>Best Prices</strong>
-              <span>Transparent fares</span>
-            </div>
-
-          </div>
-
-        </div> */}
 
       </div>
     </section>

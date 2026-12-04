@@ -20,7 +20,7 @@ const CONTACT = {
   email: "booking@dktourstravels.com",
   website: "https://www.dktourstravels.com/",
   address:
-    "Ganganagar Chs Sector, 20, Sector 15 Rd, Sector 16, Kopar Khairane, Navi Mumbai, Maharashtra - 400709",
+    "GangaSagar Chs Sector 20 KoparKhairane, Navi Mumbai, Maharashtra 400709",
 };
 
 const footerMenus = [
@@ -705,13 +705,7 @@ const Footer = () => {
                     <h4>Our Office Address</h4>
 
                     <address>
-                      Ganganagar Chs Sector, 20,
-                      <br />
-                      Sector 15 Rd, Sector 16,
-                      <br />
-                      Kopar Khairane, Navi Mumbai,
-                      <br />
-                      Maharashtra - 400709
+                      GangaSagar Chs Sector 20 KoparKhairane, <br/> Navi Mumbai, Maharashtra 400709
                     </address>
 
                   </div>

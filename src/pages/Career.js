@@ -392,10 +392,7 @@ const Career = () => {
                   <i className="fas fa-map-marker-alt"></i>
 
                   <p>
-                    Ganganagar CHS Sector, 20,
-                    Sector 15 Rd, Sector 16,
-                    Kopar Khairane, Navi Mumbai,
-                    Maharashtra - 400709, India.
+                    GangaSagar Chs Sector 20 KoparKhairane, Navi Mumbai, Maharashtra 400709
                   </p>
 
                 </div>

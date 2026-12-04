@@ -3,79 +3,80 @@ import React from "react";
 import "./CabRatesTable.css";
 
 const CabRatesTable = () => {
-  const ratesData = [
-    {
-      vehicle: "Dzire",
-      capacity: "4+1",
-      rate: 12,
-      type: "Sedan",
-      icon: "fa-car-side",
-    },
-    {
-      vehicle: "Ertiga / Rumion",
-      capacity: "6+1",
-      rate: 15,
-      type: "SUV",
-      icon: "fa-car-side",
-    },
-    {
-      vehicle: "Kia Carens",
-      capacity: "6+1",
-      rate: 18,
-      type: "Premium SUV",
-      icon: "fa-car-side",
-    },
-    {
-      vehicle: "Innova Crysta",
-      capacity: "7+1",
-      rate: 20,
-      type: "Premium SUV",
-      icon: "fa-car-side",
-    },
-    {
-      vehicle: "Innova Hycross",
-      capacity: "7+1",
-      rate: 26,
-      type: "Luxury SUV",
-      icon: "fa-car-side",
-    },
-    {
-      vehicle: "Winger",
-      capacity: "9+1 Seater",
-      rate: 25,
-      type: "Group Travel",
-      icon: "fa-shuttle-van",
-    },
-    {
-      vehicle: "Winger",
-      capacity: "12 Seater",
-      rate: 26,
-      type: "Group Travel",
-      icon: "fa-shuttle-van",
-    },
-    {
-      vehicle: "Tempo Traveller",
-      capacity: "17 Seater",
-      rate: 28,
-      type: "Tempo Traveller",
-      icon: "fa-shuttle-van",
-    },
-    {
-      vehicle: "Tempo Traveller",
-      capacity: "20 Seater",
-      rate: 32,
-      type: "Tempo Traveller",
-      icon: "fa-shuttle-van",
-    },
-    {
-      vehicle: "Urbania",
-      capacity: "—",
-      rate: 38,
-      type: "Luxury Traveller",
-      icon: "fa-shuttle-van",
-    },
-  ];
+ const ratesData = [
+  {
+    vehicle: "Dzire",
+    capacity: "4+1",
+    rate: 13,
+    type: "Sedan",
+    icon: "fa-car-side",
+  },
+  {
+    vehicle: "Ertiga / Rumion",
+    capacity: "6+1",
+    rate: 16,
+    type: "SUV",
+    icon: "fa-car-side",
+  },
+  {
+    vehicle: "Kia Carens",
+    capacity: "6+1",
+    rate: 19,
+    type: "Premium SUV",
+    icon: "fa-car-side",
+  },
+  {
+    vehicle: "Innova Crysta",
+    capacity: "7+1",
+    rate: 22,
+    type: "Premium SUV",
+    icon: "fa-car-side",
+  },
+  {
+    vehicle: "Innova Hycross",
+    capacity: "7+1",
+    rate: 26,
+    type: "Luxury SUV",
+    icon: "fa-car-side",
+  },
+  {
+    vehicle: "Winger",
+    capacity: "9+1 Seater",
+    rate: 25,
+    type: "Group Travel",
+    icon: "fa-shuttle-van",
+  },
+  {
+    vehicle: "Winger",
+    capacity: "12 Seater",
+    rate: 26,
+    type: "Group Travel",
+    icon: "fa-shuttle-van",
+  },
+  {
+    vehicle: "Tempo Traveller",
+    capacity: "17 Seater",
+    rate: 28,
+    type: "Tempo Traveller",
+    icon: "fa-shuttle-van",
+  },
+  {
+    vehicle: "Tempo Traveller",
+    capacity: "20 Seater",
+    rate: 32,
+    type: "Tempo Traveller",
+    icon: "fa-shuttle-van",
+  },
+  {
+    vehicle: "Urbania",
+    capacity: "—",
+    rate: 38,
+    type: "Luxury Traveller",
+    icon: "fa-shuttle-van",
+  },
+];
 
+const driverAllowance = 500;
   const WHATSAPP_NUMBER = "917498222026";
   const CONTACT_NUMBER = "+91 7498222026";
   const COMPANY_NAME = "DK Tours & Travels";

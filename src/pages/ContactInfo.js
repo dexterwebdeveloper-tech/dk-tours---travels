@@ -16,9 +16,8 @@ const ContactInfo = () => {
   const website = "https://www.dktourstravels.com/";
 
   const address =
-    "Ganganagar CHS Sector, 20, Sector 15 Rd, " +
-    "Sector 16, Kopar Khairane, Navi Mumbai, " +
-    "Maharashtra 400709, India.";
+    "GangaSagar Chs Sector 20 KoparKhairane,  " +
+    "Sector 16, Kopar Khairane, Navi Mumbai, ";
 
   const whatsappMessage = encodeURIComponent(
     "Hello DK Tours & Travels Team, I want to book a cab for my upcoming trip. Please share the vehicle details and travel quotation. Thank you!"
@@ -223,16 +222,14 @@ const ContactInfo = () => {
                   <strong>DK TOURS & TRAVELS</strong>
 
                   <span>
-                    Ganganagar CHS Sector, 20,
+                    GangaSagar Chs Sector 20 KoparKhairane,
                   </span>
 
                   <span>
-                    Sector 15 Rd, Sector 16, Kopar Khairane,
+                     Navi Mumbai, Maharashtra 400709
                   </span>
 
-                  <span>
-                    Navi Mumbai, Maharashtra - 400709, India.
-                  </span>
+                
 
                 </p>
 
