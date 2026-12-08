@@ -68,20 +68,28 @@ const galleryImages = [
     category: "SUV / MUV",
     description: "Premium Family & Corporate Travel",
   },
+  // {
+  //   id: 5,
+  //   image: "/images/fleet/innova.jpg",
+  //   title: "Toyota Innova",
+  //   category: "SUV / MUV",
+  //   description: "Comfortable Family & Outstation Travel",
+  // },
+
   {
     id: 5,
-    image: "/images/fleet/innova.jpg",
-    title: "Toyota Innova",
-    category: "SUV / MUV",
-    description: "Comfortable Family & Outstation Travel",
-  },
-  {
-    id: 6,
     image: "/images/fleet/Innova-Crysta.jpg",
     title: "Toyota Innova Crysta",
     category: "Premium",
     description: "Premium Executive & Family Travel",
   },
+    {
+  id: 6,
+  image: "/images/fleet/hycross.jpeg",
+  title: "Toyota Innova Hycross",
+  category: "Premium SUV / MUV",
+  description: "Premium Comfort & Luxury Family Travel",
+},
   {
     id: 7,
     image: "/images/fleet/Tempo-Traveller.jpg",

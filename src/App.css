@@ -24,6 +24,106 @@ a{
 
 
 
+
+
+
+
+.discover-circle {
+  width: 380px;
+  height: 380px;
+  max-width: 100%;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: #192d54;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.discover-img {
+  width: 88%;
+  height: 62%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+  transition: transform 0.4s ease;
+}
+
+.discover-circle:hover .discover-img {
+  transform: scale(1.04);
+}
+
+.discover-btn {
+  position: absolute;
+  right: -65px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #fff;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.discover-btn i {
+  font-size: 27px;
+}
+
+.discover-btn:hover {
+  color: #ffb000;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .discover-circle {
+    width: 340px;
+    height: 340px;
+    margin: 40px auto;
+  }
+
+  .discover-btn {
+    right: -35px;
+    font-size: 21px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .discover-circle {
+    width: 290px;
+    height: 290px;
+    margin: 30px auto;
+  }
+
+  .discover-img {
+    width: 88%;
+    height: 60%;
+  }
+
+  .discover-btn {
+    right: -15px;
+    font-size: 17px;
+    gap: 8px;
+  }
+
+  .discover-btn i {
+    font-size: 21px;
+  }
+}
+
+
+
+
+
 .vir-breadcrumb-hero {
   position: relative;
   min-height: 300px;

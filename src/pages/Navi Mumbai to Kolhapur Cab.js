@@ -812,7 +812,7 @@ const productSchema = {
 
                     <address className="pc-address">
                       <strong>DK Tours & Travels</strong><br />
-                     GangaSagar Chs Sector 20 KoparKhairane, Navi Mumbai, Maharashtra 400709
+                     Room 402 04 Floor Wing G Ganga Sagar CHS Plot No 44/45/46 Near Vrujratan Sector 20 KoparKhairane, Navi Mumbai, Maharashtra - 400709.
 
 
 

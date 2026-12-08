@@ -20,7 +20,7 @@ const CONTACT = {
   email: "booking@dktourstravels.com",
   website: "https://www.dktourstravels.com/",
   address:
-    "GangaSagar Chs Sector 20 KoparKhairane, Navi Mumbai, Maharashtra 400709",
+    "Room 402 04 Floor Wing G Ganga Sagar CHS Plot No 44/45/46 Near Vrujratan Sector 20 KoparKhairane, Navi Mumbai, Maharashtra - 400709.",
 };
 
 const footerMenus = [
@@ -705,7 +705,7 @@ const Footer = () => {
                     <h4>Our Office Address</h4>
 
                     <address>
-                      GangaSagar Chs Sector 20 KoparKhairane, <br/> Navi Mumbai, Maharashtra 400709
+                      Room 402 04 Floor Wing G Ganga Sagar CHS Plot No 44/45/46 Near Vrujratan Sector 20 KoparKhairane, Navi Mumbai, Maharashtra - 400709.
                     </address>
 
                   </div>
@@ -815,8 +815,11 @@ const Footer = () => {
                 <div className="dk-map-frame">
 
 
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2871.6565091525117!2d73.0004467!3d19.1089908!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c0ce176fffff%3A0xc0131c454f32129e!2sGanga%20Sagar%20Chs!5e1!3m2!1sen!2sin!4v1796310655265!5m2!1sen!2sin" width="100%" height="100%"  allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
+
+
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.9684539700684!2d73.0004755!3d19.109039799999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa751cb60a2c63309%3A0x29911a9da8170483!2sDk%20Tours%20%26%20Travels!5e0!3m2!1sen!2sin!4v1796727421827!5m2!1sen!2sin" width="100%" height="100%"  allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
                 </div>
 

@@ -1,0 +1,768 @@
+/* ==========================================
+   DK TOURS & TRAVELS - TESTIMONIAL SECTION
+========================================== */
+
+.dk-testimonial-section {
+  --dk-navy: #192b50;
+  --dk-dark: #101e38;
+  --dk-yellow: #ffcf45;
+  --dk-light-yellow: #fff4d2;
+  --dk-border: #e3e7ed;
+
+  position: relative;
+  width: 100%;
+  padding: 65px 0;
+  background: #f8faff;
+  box-sizing: border-box;
+}
+
+.dk-testimonial-section * {
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.dk-testimonial-heading {
+  max-width: 850px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.dk-testimonial-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 20px;
+  margin-bottom: 15px;
+  background: #fff0bd;
+  border: 1px solid #eac66a;
+  border-radius: 30px;
+  color: #192b50;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.dk-testimonial-tag i {
+  color: #a87300;
+  font-size: 15px;
+}
+
+.dk-testimonial-heading h2 {
+  margin: 0 0 15px;
+  color: #192b50;
+  font-size: 35px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.dk-testimonial-heading h2 span {
+  color: #a87300;
+}
+
+.dk-testimonial-heading p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #606b7b;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.dk-testimonial-heading-line {
+  width: 100px;
+  height: 4px;
+  margin: 20px auto 0;
+  background: linear-gradient(
+    90deg,
+    #192b50 50%,
+    #ffcf45 50%
+  );
+  border-radius: 5px;
+}
+
+/* ==========================================
+   MAIN TWO COLUMN LAYOUT
+========================================== */
+
+.dk-testimonial-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #dce2eb;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(25, 43, 80, 0.06);
+}
+
+/* ==========================================
+   LEFT TESTIMONIAL SECTION
+========================================== */
+
+.dk-testimonial-left {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: 30px;
+  background: linear-gradient(
+    135deg,
+    #fff4d2,
+    #ffffff 80%
+  );
+  border-right: 1px solid #e3e7ed;
+}
+
+.dk-testimonial-swiper {
+  width: 100%;
+  min-width: 0;
+}
+
+.dk-testimonial-swiper .swiper-wrapper {
+  align-items: stretch;
+}
+
+.dk-testimonial-swiper .swiper-slide {
+  display: flex;
+  height: auto !important;
+}
+
+/* ==========================================
+   TESTIMONIAL REVIEW CARD
+========================================== */
+
+.dk-review-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 340px;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #e5dfce;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.dk-review-card::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 75px;
+  height: 4px;
+  background: #ffcf45;
+  content: "";
+}
+
+/* ==========================================
+   REVIEW TOP HEADER
+========================================== */
+
+.dk-review-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.dk-review-quote {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  background: #192b50;
+  border: 1px solid #192b50;
+  border-radius: 50%;
+  color: #ffcf45;
+  font-size: 23px;
+}
+
+.dk-review-label {
+  color: #657084;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: right;
+}
+
+/* ==========================================
+   REVIEW DESCRIPTION
+========================================== */
+
+.dk-review-body {
+  position: relative;
+  flex: 1;
+  margin-bottom: 25px;
+}
+
+.dk-review-body p {
+  margin: 0 !important;
+  padding: 0;
+  color: #344054;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.95;
+  text-align: left;
+  hyphens: none;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+/* ==========================================
+   CUSTOMER PROFILE FOOTER
+========================================== */
+
+.dk-review-footer {
+  width: 100%;
+  padding-top: 20px;
+  margin-top: auto;
+  border-top: 1px solid #e6eaf0;
+}
+
+.dk-review-profile {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+  width: 100%;
+}
+
+/* ==========================================
+   CIRCULAR NAME-WISE PROFILE AVATAR
+========================================== */
+
+.dk-review-avatar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 65px;
+  width: 65px;
+  height: 65px;
+  background: var(--avatar-color, #192b50);
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  outline: 1px solid #dce2eb;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  line-height: 1;
+  box-shadow: 0 3px 8px rgba(25, 43, 80, 0.10);
+}
+
+/* ==========================================
+   CUSTOMER NAME AND DESIGNATION
+========================================== */
+
+.dk-review-user-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.dk-review-user-info h4 {
+  margin: 0 !important;
+  padding: 0;
+  color: #192b50;
+  font-size: 18px;
+  font-weight: 750;
+  line-height: 1.5;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.dk-review-user-info p {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin: 0 !important;
+  padding: 0;
+  color: #657084;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.dk-review-user-info p i {
+  flex-shrink: 0;
+  color: #b98200;
+  font-size: 12px;
+}
+
+/* ==========================================
+   SLIDER NAVIGATION CONTROLS
+========================================== */
+
+.dk-testimonial-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.dk-testimonial-prev,
+.dk-testimonial-next {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  background: #192b50;
+  border: 1px solid #192b50;
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.dk-testimonial-prev:hover,
+.dk-testimonial-next:hover {
+  background: #ffcf45;
+  border-color: #e8b72e;
+  color: #192b50;
+}
+
+.dk-testimonial-prev:focus-visible,
+.dk-testimonial-next:focus-visible {
+  outline: 2px solid #192b50;
+  outline-offset: 3px;
+}
+
+/* ==========================================
+   SLIDER PAGINATION
+========================================== */
+
+.dk-testimonial-pagination {
+  position: static !important;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  width: auto !important;
+}
+
+.dk-testimonial-pagination .swiper-pagination-bullet {
+  width: 9px;
+  height: 9px;
+  margin: 0 !important;
+  background: #192b50;
+  border-radius: 10px;
+  opacity: 0.25;
+  transition: width 0.3s ease,
+              opacity 0.3s ease;
+}
+
+.dk-testimonial-pagination
+.swiper-pagination-bullet-active {
+  width: 25px;
+  background: #192b50;
+  opacity: 1;
+}
+
+/* ==========================================
+   RIGHT SIDE CAB IMAGE
+========================================== */
+
+.dk-testimonial-right {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  min-height: 460px;
+}
+
+.dk-testimonial-banner {
+  position: relative;
+  width: 100%;
+  min-height: 100%;
+  overflow: hidden;
+  background: #192b50;
+}
+
+.dk-testimonial-banner img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.6s ease;
+}
+
+.dk-testimonial-banner:hover img {
+  transform: scale(1.04);
+}
+
+/* ==========================================
+   IMAGE GRADIENT OVERLAY
+========================================== */
+
+.dk-testimonial-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(16, 30, 56, 0) 30%,
+    rgba(16, 30, 56, 0.35) 55%,
+    rgba(16, 30, 56, 0.96) 100%
+  );
+  pointer-events: none;
+}
+
+/* ==========================================
+   IMAGE BOTTOM CONTENT
+========================================== */
+
+.dk-banner-content {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  padding: 30px;
+}
+
+.dk-banner-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 13px;
+  margin-bottom: 12px;
+  background: #ffcf45;
+  border: 1px solid #ffcf45;
+  border-radius: 4px;
+  color: #192b50;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.dk-banner-content h3 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.dk-banner-content p {
+  margin: 0 0 18px;
+  color: #f2f4f8;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   IMAGE FEATURES
+========================================== */
+
+.dk-banner-features {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dk-banner-features span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.30);
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.dk-banner-features span i {
+  color: #ffcf45;
+}
+
+/* ==========================================
+   LAPTOP RESPONSIVE
+========================================== */
+
+@media (max-width: 1199px) {
+
+  .dk-testimonial-section {
+    padding: 50px 0;
+  }
+
+  .dk-testimonial-left {
+    padding: 22px;
+  }
+
+  .dk-review-card {
+    padding: 20px;
+  }
+
+  .dk-review-body p {
+    font-size: 15px;
+  }
+
+  .dk-banner-content {
+    padding: 25px;
+  }
+
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 991px) {
+
+  .dk-testimonial-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dk-testimonial-heading h2 {
+    font-size: 29px;
+  }
+
+  .dk-testimonial-left {
+    padding: 25px;
+    border-right: none;
+  }
+
+  .dk-review-card {
+    min-height: 300px;
+  }
+
+  .dk-testimonial-right {
+    min-height: 380px;
+    border-top: 1px solid #e3e7ed;
+  }
+
+  .dk-banner-content h3 {
+    font-size: 25px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 767px) {
+
+  .dk-testimonial-section {
+    padding: 35px 0;
+  }
+
+  .dk-testimonial-heading {
+    margin-bottom: 22px;
+    padding: 0 5px;
+  }
+
+  .dk-testimonial-tag {
+    padding: 7px 14px;
+    margin-bottom: 12px;
+    font-size: 11px;
+  }
+
+  .dk-testimonial-heading h2 {
+    margin-bottom: 10px;
+    font-size: 23px;
+    line-height: 1.5;
+  }
+
+  .dk-testimonial-heading p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .dk-testimonial-heading-line {
+    width: 75px;
+    height: 3px;
+    margin-top: 15px;
+  }
+
+  .dk-testimonial-layout {
+    border-radius: 8px;
+  }
+
+  .dk-testimonial-left {
+    padding: 12px;
+  }
+
+  .dk-review-card {
+    min-height: 300px;
+    padding: 17px;
+    border-radius: 7px;
+  }
+
+  .dk-review-top {
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+
+  .dk-review-quote {
+    flex-basis: 42px;
+    width: 42px;
+    height: 42px;
+    font-size: 18px;
+  }
+
+  .dk-review-label {
+    font-size: 11px;
+  }
+
+  .dk-review-body {
+    margin-bottom: 18px;
+  }
+
+  .dk-review-body p {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .dk-review-footer {
+    padding-top: 15px;
+  }
+
+  .dk-review-profile {
+    gap: 12px;
+  }
+
+  .dk-review-avatar {
+    flex-basis: 52px;
+    width: 52px;
+    height: 52px;
+    font-size: 19px;
+  }
+
+  .dk-review-user-info {
+    gap: 4px;
+  }
+
+  .dk-review-user-info h4 {
+    font-size: 15px;
+  }
+
+  .dk-review-user-info p {
+    font-size: 11px;
+    line-height: 1.6;
+  }
+
+  .dk-testimonial-controls {
+    margin-top: 14px;
+  }
+
+  .dk-testimonial-prev,
+  .dk-testimonial-next {
+    flex-basis: 36px;
+    width: 36px;
+    height: 36px;
+    font-size: 12px;
+  }
+
+  .dk-testimonial-right {
+    min-height: 290px;
+  }
+
+  .dk-banner-content {
+    padding: 18px;
+  }
+
+  .dk-banner-tag {
+    padding: 5px 9px;
+    margin-bottom: 8px;
+    font-size: 10px;
+  }
+
+  .dk-banner-content h3 {
+    font-size: 21px;
+  }
+
+  .dk-banner-content p {
+    margin-bottom: 12px;
+    font-size: 12px;
+  }
+
+  .dk-banner-features {
+    gap: 5px;
+  }
+
+  .dk-banner-features span {
+    padding: 5px 7px;
+    font-size: 10px;
+  }
+
+}
+
+/* ==========================================
+   SMALL MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 375px) {
+
+  .dk-review-card {
+    padding: 13px;
+  }
+
+  .dk-review-avatar {
+    flex-basis: 45px;
+    width: 45px;
+    height: 45px;
+    font-size: 17px;
+  }
+
+  .dk-review-user-info h4 {
+    font-size: 14px;
+  }
+
+  .dk-review-user-info p {
+    font-size: 11px;
+  }
+
+  .dk-review-body p {
+    font-size: 13px;
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .dk-testimonial-section *,
+  .dk-testimonial-section *::before,
+  .dk-testimonial-section *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .dk-testimonial-banner:hover img {
+    transform: none;
+  }
+
+}

@@ -1,393 +1,749 @@
+/* ==========================================
+   DK TOURS & TRAVELS - ENQUIRY PAGE
+========================================== */
 
-/* =====================================
-   VIRENDRA CABS - ENQUIRY FORM
-   BLUE + ORANGE PREMIUM THEME
-===================================== */
+.ve-section {
+  --ve-navy: #192b50;
+  --ve-dark: #101e38;
+  --ve-yellow: #ffcf45;
+  --ve-border: #b9c6d8;
+  --ve-light: #edf2f8;
 
-.ve-banner,
-.ve-section,
-.ve-banner *,
+  position: relative;
+  width: 100%;
+  padding: 30px 0;
+  background: linear-gradient(
+    135deg,
+    #e7edf6,
+    #fff3ce
+  );
+  box-sizing: border-box;
+}
+
 .ve-section * {
   box-sizing: border-box;
 }
 
-/* HERO BANNER */
+.ve-section .container {
+  max-width: 1150px;
+}
 
-.ve-banner {
+/* ==========================================
+   MAIN FORM WRAPPER
+========================================== */
+
+.ve-section .ve-form-wrapper {
   position: relative;
   width: 100%;
-  height: 340px;
+  padding: 0;
+  margin: 0 auto;
+  background: #edf2f8;
+  border: 1px solid #9eafc6;
+  border-radius: 8px;
   overflow: hidden;
-  background: #082b4d;
-  border-bottom: 5px solid #f58220;
+  box-shadow: 0 5px 20px rgba(25, 43, 80, 0.08);
 }
 
-.ve-banner > img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
+/* ==========================================
+   FORM HEADER
+========================================== */
 
-.ve-banner-overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    100deg,
-    rgba(5, 30, 57, .94),
-    rgba(5, 66, 105, .8),
-    rgba(4, 53, 88, .48)
-  );
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
+.ve-section .ve-form-header {
+  position: relative;
   padding: 25px;
-  text-align: center;
-  color: white;
-}
-
-.ve-banner-overlay > span {
-  color: #ffb873;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  margin-bottom: 16px;
-}
-
-.ve-banner-overlay h1 {
-  font-size: clamp(32px, 4vw, 52px);
-  font-weight: 800;
-  color: white;
-  margin: 0 0 12px;
-}
-
-.ve-banner-overlay p {
-  font-size: 15px;
-  color: #e5f3ff;
-  margin-bottom: 22px;
-}
-
-.ve-breadcrumb {
-  display: flex;
-  align-items: center;
-  gap: 13px;
-  background: rgba(255,255,255,.14);
-  border: 1px solid rgba(255,255,255,.2);
-  padding: 11px 22px;
-  border-radius: 30px;
-}
-
-.ve-breadcrumb a {
-  color: white;
-  text-decoration: none;
-}
-
-.ve-breadcrumb span,
-.ve-breadcrumb strong {
-  color: #ffb873;
-}
-
-/* SECTION */
-
-.ve-section {
-  padding: 80px 0;
+  margin: 0 !important;
   background: linear-gradient(
-    135deg,
-    #e7f5ff,
-    #f5fbff 48%,
-    #fff0df
+    120deg,
+    #101e38,
+    #192b50,
+    #304b77
   );
-  font-family: "Segoe UI", Arial, sans-serif;
-}
-
-/* FORM WRAPPER */
-
-.ve-form-wrapper {
-  max-width: 1050px;
-  margin: auto;
-  padding: 45px;
-  border-radius: 24px;
-  background: #ffffff;
-  border: 1px solid #c4e3f6;
-  box-shadow: 0 20px 60px rgba(8, 65, 110, .12);
+  border: none;
+  border-bottom: 4px solid #ffcf45;
+  border-radius: 0;
+  text-align: center;
   overflow: hidden;
-  position: relative;
 }
 
-.ve-form-wrapper::before {
-  content: "";
+/* HEADER DECORATION */
+
+.ve-section .ve-form-header::before {
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 6px;
-  background: linear-gradient(
-    90deg,
-    #087bb8,
-    #f58220,
-    #087bb8
-  );
+  top: -90px;
+  right: -70px;
+  width: 230px;
+  height: 230px;
+  border: 30px solid rgba(255, 207, 69, 0.06);
+  border-radius: 50%;
+  pointer-events: none;
+  content: "";
 }
 
-/* FORM HEADER */
+/* ==========================================
+   SMALL HEADER TITLE
+========================================== */
 
-.ve-form-header {
-  text-align: center;
-  padding: 12px 15px 35px;
-  margin-bottom: 32px;
-  border-bottom: 1px solid #e0ebf4;
-}
-
-.ve-small-title {
-  display: inline-block;
-  padding: 9px 18px;
-  border-radius: 30px;
-  background: #ffead5;
-  color: #b9570b;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1.5px;
-  margin-bottom: 18px;
-}
-
-.ve-form-header h2 {
-  color: #082b4d;
-  font-size: clamp(28px, 4vw, 40px);
-  font-weight: 800;
-  margin: 0 0 18px;
-}
-
-.ve-form-header h2 span {
-  color: #f58220;
-}
-
-.ve-form-header p {
-  color: #50677c;
-  font-size: 14px;
-  line-height: 1.9;
-  max-width: 750px;
-  margin: 0 auto 23px;
-}
-
-.ve-header-tags {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.ve-header-tags span {
-  padding: 9px 14px;
-  background: #e7f5ff;
-  color: #075487;
-  border: 1px solid #c5e5f7;
-  border-radius: 30px;
-  font-size: 11px;
-  font-weight: 700;
-}
-
-/* FORM SECTION HEADINGS */
-
-.ve-form-section-title {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-top: 8px;
-  padding-bottom: 14px;
-  border-bottom: 2px solid #e5f1fa;
-  color: #082b4d;
-  font-size: 19px;
-  font-weight: 800;
-}
-
-.ve-form-section-title span {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
-  background: linear-gradient(
-    135deg,
-    #087bb8,
-    #075487
-  );
-  color: white;
-  font-size: 13px;
-  font-weight: 800;
-}
-
-/* LABELS */
-
-.ve-label {
-  display: block;
-  color: #123f62;
-  font-size: 13px;
-  font-weight: 700;
-  margin-bottom: 10px;
-}
-
-.ve-label span {
-  color: #f58220;
-}
-
-/* INPUTS */
-
-.ve-input {
-  width: 100%;
-  min-height: 54px;
-  padding: 14px 16px;
-  background: #f0f8ff;
-  border: 1px solid #c9e2f2;
-  border-radius: 11px;
-  color: #173f5e;
-  font-size: 14px;
-  transition: all .25s ease;
-}
-
-.ve-input::placeholder {
-  color: #7893a7;
-}
-
-.ve-input:focus {
-  background: white;
-  color: #173f5e;
-  border-color: #087bb8;
-  box-shadow: 0 0 0 4px rgba(8, 123, 184, .12);
-  outline: none;
-}
-
-.ve-section select.ve-input {
-  cursor: pointer;
-}
-
-.ve-textarea {
-  min-height: 145px;
-  resize: vertical;
-}
-
-/* SUBMIT AREA */
-
-.ve-submit-area {
-  margin-top: 12px;
-  padding: 30px;
-  background: linear-gradient(
-    110deg,
-    #082b4d,
-    #087bb8
-  );
-  border-radius: 17px;
-  border-bottom: 5px solid #f58220;
-  text-align: center;
-}
-
-.ve-submit-area p {
-  max-width: 550px;
-  margin: 0 auto 22px;
-  color: #dceeff;
-  font-size: 13px;
-  line-height: 1.8;
-}
-
-.ve-submit-btn {
+.ve-section .ve-small-title {
+  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 20px;
-  padding: 16px 32px;
-  border: 0;
-  border-radius: 30px;
-  background: linear-gradient(
-    110deg,
-    #f58220,
-    #db6107
-  );
-  color: white;
-  font-size: 15px;
+  padding: 6px 16px;
+  margin: 0 0 10px;
+  background: #ffcf45;
+  border: 1px solid #e5b52c;
+  border-radius: 4px;
+  color: #192b50 !important;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.8px;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   FORM MAIN HEADING
+========================================== */
+
+.ve-section .ve-form-header h2 {
+  position: relative;
+  margin: 0 0 10px !important;
+  padding: 0;
+  color: #ffffff !important;
+  font-size: 30px;
   font-weight: 800;
-  cursor: pointer;
-  transition: .25s ease;
+  line-height: 1.4;
 }
 
-.ve-submit-btn span {
-  font-size: 22px;
+.ve-section .ve-form-header h2 span {
+  color: #ffcf45 !important;
 }
 
-.ve-submit-btn:hover {
-  background: #e46a0c;
-  transform: translateY(-2px);
-  box-shadow: 0 10px 25px rgba(245,130,32,.3);
+.ve-section .ve-form-header p {
+  position: relative;
+  max-width: 850px;
+  margin: 0 auto 15px !important;
+  color: #e0e8f5 !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.8;
 }
 
-.ve-call-link {
-  display: block;
-  width: fit-content;
-  margin: 20px auto 0;
-  color: #ffffff;
-  font-size: 13px;
+/* ==========================================
+   HEADER VEHICLE TAGS
+========================================== */
+
+.ve-section .ve-header-tags {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+}
+
+.ve-section .ve-header-tags span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 12px;
+  background: rgba(255, 207, 69, 0.12);
+  border: 1px solid rgba(255, 207, 69, 0.45);
+  border-radius: 4px;
+  color: #ffe69a !important;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   FORM BODY - COMPACT SPACING
+========================================== */
+
+.ve-section .ve-form-wrapper form {
+  width: 100%;
+  padding: 20px;
+  margin: 0;
+  background: #edf2f8;
+}
+
+.ve-section .ve-form-wrapper form > .row {
+  --bs-gutter-x: 16px;
+  --bs-gutter-y: 12px;
+
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 0;
+}
+
+.ve-section .ve-form-wrapper form > .row > div {
+  min-width: 0;
+}
+
+/* ==========================================
+   NUMBERED FORM SECTION HEADINGS
+========================================== */
+
+.ve-section .ve-form-section-title {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 48px;
+  padding: 9px 14px;
+  margin: 4px 0 0 !important;
+  background: linear-gradient(
+    90deg,
+    #192b50,
+    #304b77
+  );
+  border: 1px solid #192b50;
+  border-left: 4px solid #ffcf45;
+  border-radius: 5px;
+  color: #ffffff !important;
+  font-size: 17px;
   font-weight: 700;
-  text-decoration: none;
+  line-height: 1.5;
 }
 
-.ve-call-link:hover {
-  color: #ffb873;
+/* NUMBER BADGE */
+
+.ve-section .ve-form-section-title span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  margin: 0;
+  background: #ffcf45;
+  border: 1px solid #e5b52c;
+  border-radius: 4px;
+  color: #192b50 !important;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1;
 }
 
-/* RESPONSIVE */
+/* ==========================================
+   FORM LABELS
+========================================== */
 
-@media (max-width: 767px) {
-  .ve-banner {
-    height: 290px;
-  }
+.ve-section .ve-label {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0 0 6px !important;
+  color: #192b50 !important;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
 
-  .ve-banner-overlay h1 {
-    font-size: 32px;
-  }
+.ve-section .ve-label span {
+  margin-left: 2px;
+  color: #c62828 !important;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+/* ==========================================
+   FORM INPUTS AND SELECT BOXES
+========================================== */
+
+.ve-section .ve-input {
+  display: block;
+  width: 100% !important;
+  min-width: 0;
+  height: 47px;
+  min-height: 47px;
+  padding: 10px 13px !important;
+  margin: 0 !important;
+  background-color: #f5f8fc !important;
+  border: 1px solid #9eafc6 !important;
+  border-radius: 5px !important;
+  color: #192b50 !important;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  outline: none;
+  box-shadow: none !important;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* PLACEHOLDER */
+
+.ve-section .ve-input::placeholder {
+  color: #69798e !important;
+  font-size: 13px;
+  font-weight: 400;
+  opacity: 1;
+}
+
+/* INPUT HOVER */
+
+.ve-section .ve-input:hover {
+  background-color: #fff5d9 !important;
+  border-color: #b58b25 !important;
+}
+
+/* INPUT FOCUS */
+
+.ve-section .ve-input:focus {
+  background-color: #fff8e5 !important;
+  border-color: #b58b25 !important;
+  box-shadow: 0 0 0 3px rgba(255, 207, 69, 0.22) !important;
+}
+
+/* ==========================================
+   SELECT DROPDOWN
+========================================== */
+
+.ve-section select.ve-input {
+  padding-right: 38px !important;
+  cursor: pointer;
+  appearance: none;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23192b50' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M3 6l5 5 5-5'/%3E%3C/svg%3E") !important;
+
+  background-repeat: no-repeat !important;
+  background-position: right 13px center !important;
+  background-size: 14px !important;
+}
+
+.ve-section select.ve-input option {
+  background: #f5f8fc;
+  color: #192b50;
+  font-size: 14px;
+}
+
+.ve-section select.ve-input optgroup {
+  background: #e5edf7;
+  color: #192b50;
+  font-weight: 700;
+}
+
+/* ==========================================
+   DATE AND TIME INPUTS
+========================================== */
+
+.ve-section input[type="date"].ve-input,
+.ve-section input[type="time"].ve-input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  color-scheme: light;
+  cursor: pointer;
+}
+
+.ve-section input[type="date"]::-webkit-calendar-picker-indicator,
+.ve-section input[type="time"]::-webkit-calendar-picker-indicator {
+  padding: 4px;
+  opacity: 0.85;
+  cursor: pointer;
+}
+
+/* ==========================================
+   MESSAGE TEXTAREA
+========================================== */
+
+.ve-section .ve-textarea {
+  width: 100%;
+  height: 100px !important;
+  min-height: 100px;
+  max-height: 300px;
+  padding: 12px 14px !important;
+  background-color: #f5f8fc !important;
+  border: 1px solid #9eafc6 !important;
+  border-radius: 5px !important;
+  line-height: 1.8;
+  resize: vertical;
+}
+
+/* ==========================================
+   VALIDATION MESSAGE
+========================================== */
+
+.ve-section .alert-danger {
+  padding: 12px 15px;
+  margin: 0 !important;
+  background: #ffe4e4;
+  border: 1px solid #d98b8b;
+  border-left: 4px solid #c62828;
+  border-radius: 4px;
+  color: #9e2020;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   SUBMIT SECTION
+========================================== */
+
+.ve-section .ve-submit-area {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  width: 100%;
+  padding: 16px;
+  margin: 4px 0 0 !important;
+  background: linear-gradient(
+    135deg,
+    #fff0b8,
+    #ffe49a
+  );
+  border: 1px solid #d5b25b;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.ve-section .ve-submit-area p {
+  max-width: 850px;
+  margin: 0 auto !important;
+  color: #35435b !important;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   WHATSAPP SUBMIT BUTTON
+========================================== */
+
+.ve-section .ve-submit-btn {
+  position: relative;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100% !important;
+  min-height: 50px;
+  padding: 13px 20px;
+  margin: 0 !important;
+  background: linear-gradient(
+    120deg,
+    #08783b,
+    #128c4a
+  ) !important;
+  border: 1px solid #086a35 !important;
+  border-radius: 5px !important;
+  color: #ffffff !important;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 750;
+  line-height: 1.5;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: none;
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* WHATSAPP ICON */
+
+.ve-section .ve-submit-btn::before {
+  font-family: "Font Awesome 6 Brands",
+               "Font Awesome 5 Brands";
+  font-weight: 400;
+  font-size: 23px;
+  line-height: 1;
+  content: "\f232";
+}
+
+/* SUBMIT ARROW */
+
+.ve-section .ve-submit-btn span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 27px;
+  height: 27px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 17px;
+  line-height: 1;
+  transition: transform 0.3s ease;
+}
+
+.ve-section .ve-submit-btn:hover {
+  background: #192b50 !important;
+  border-color: #192b50 !important;
+  box-shadow: 0 4px 10px rgba(25, 43, 80, 0.12);
+}
+
+.ve-section .ve-submit-btn:hover span {
+  transform: translate(2px, -2px);
+}
+
+.ve-section .ve-submit-btn:focus-visible {
+  outline: 2px solid #192b50;
+  outline-offset: 3px;
+}
+
+/* ==========================================
+   CONTACT NUMBER AREA
+========================================== */
+
+.ve-section .ve-submit-area > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 10px;
+  margin: 0;
+  background: #ffedb0;
+  border: 1px solid #d5b25b;
+  border-radius: 4px;
+  color: #9c7931;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.ve-section .ve-submit-area > div > span {
+  color: #192b50;
+  font-weight: 750;
+}
+
+/* CONTACT NUMBER LINKS */
+
+.ve-section .ve-call-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 9px;
+  background: #192b50;
+  border: 1px solid #192b50;
+  border-radius: 4px;
+  color: #ffffff !important;
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1.5;
+  text-decoration: none !important;
+  white-space: nowrap;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.ve-section .ve-call-link:hover {
+  background: #ffcf45;
+  border-color: #b58b25;
+  color: #192b50 !important;
+}
+
+.ve-section .ve-call-link:focus-visible {
+  outline: 2px solid #192b50;
+  outline-offset: 3px;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 991px) {
 
   .ve-section {
-    padding: 45px 0;
+    padding: 22px 0;
   }
 
-  .ve-form-wrapper {
-    padding: 25px 18px;
-    border-radius: 16px;
+  .ve-section .ve-form-header {
+    padding: 20px;
   }
 
-  .ve-form-header {
-    padding: 10px 0 25px;
+  .ve-section .ve-form-header h2 {
+    font-size: 26px;
   }
 
-  .ve-form-header h2 {
-    font-size: 29px;
+  .ve-section .ve-form-wrapper form {
+    padding: 16px;
   }
 
-  .ve-form-header p {
+  .ve-section .ve-form-wrapper form > .row {
+    --bs-gutter-x: 12px;
+    --bs-gutter-y: 10px;
+  }
+
+  .ve-section .ve-form-section-title {
+    font-size: 16px;
+  }
+
+  .ve-section .ve-input {
+    height: 45px;
+    min-height: 45px;
     font-size: 13px;
   }
 
-  .ve-form-section-title {
-    font-size: 17px;
-  }
-
-  .ve-submit-area {
-    padding: 27px 15px;
-  }
-
-  .ve-submit-btn {
-    width: 100%;
-    padding: 15px 12px;
-    font-size: 13px;
-  }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .ve-input,
-  .ve-submit-btn {
-    transition: none;
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 767px) {
+
+  .ve-section {
+    padding: 15px 0;
   }
 
-  .ve-submit-btn:hover {
-    transform: none;
+  .ve-section .container {
+    padding-right: 10px;
+    padding-left: 10px;
   }
+
+  .ve-section .ve-form-wrapper {
+    border-radius: 5px;
+  }
+
+  .ve-section .ve-form-header {
+    padding: 16px 12px;
+    border-bottom-width: 3px;
+  }
+
+  .ve-section .ve-small-title {
+    padding: 5px 10px;
+    margin-bottom: 8px;
+    font-size: 10px;
+  }
+
+  .ve-section .ve-form-header h2 {
+    margin-bottom: 8px !important;
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  .ve-section .ve-form-header p {
+    margin-bottom: 12px !important;
+    font-size: 12px;
+    line-height: 1.75;
+  }
+
+  .ve-section .ve-header-tags {
+    gap: 5px;
+  }
+
+  .ve-section .ve-header-tags span {
+    padding: 5px 7px;
+    font-size: 10px;
+  }
+
+  .ve-section .ve-form-wrapper form {
+    padding: 12px;
+  }
+
+  .ve-section .ve-form-wrapper form > .row {
+    --bs-gutter-x: 10px;
+    --bs-gutter-y: 10px;
+  }
+
+  .ve-section .ve-form-section-title {
+    min-height: 42px;
+    padding: 7px 10px;
+    margin-top: 3px !important;
+    gap: 9px;
+    font-size: 14px;
+    border-left-width: 3px;
+  }
+
+  .ve-section .ve-form-section-title span {
+    flex-basis: 28px;
+    width: 28px;
+    height: 28px;
+    font-size: 12px;
+  }
+
+  .ve-section .ve-label {
+    margin-bottom: 5px !important;
+    font-size: 13px;
+  }
+
+  .ve-section .ve-input {
+    height: 44px;
+    min-height: 44px;
+    padding: 9px 11px !important;
+    font-size: 16px;
+    border-radius: 4px !important;
+  }
+
+  .ve-section .ve-input::placeholder {
+    font-size: 12px;
+  }
+
+  .ve-section select.ve-input {
+    padding-right: 30px !important;
+    background-position: right 10px center !important;
+  }
+
+  .ve-section .ve-textarea {
+    height: 90px !important;
+    min-height: 90px;
+    padding: 10px !important;
+  }
+
+  .ve-section .ve-submit-area {
+    padding: 10px;
+    gap: 9px;
+  }
+
+  .ve-section .ve-submit-area p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .ve-section .ve-submit-btn {
+    min-height: 46px;
+    padding: 10px;
+    gap: 8px;
+    font-size: 13px;
+  }
+
+  .ve-section .ve-submit-btn::before {
+    font-size: 18px;
+  }
+
+  .ve-section .ve-submit-btn span {
+    width: 23px;
+    height: 23px;
+    font-size: 14px;
+  }
+
+  .ve-section .ve-submit-area > div {
+    padding: 8px;
+    gap: 5px;
+    font-size: 11px;
+  }
+
+  .ve-section .ve-call-link {
+    padding: 5px 7px;
+    font-size: 11px;
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .ve-section *,
+  .ve-section *::before,
+  .ve-section *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
 }

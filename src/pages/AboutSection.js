@@ -38,16 +38,33 @@ const AboutSection = () => {
           </div>
 
           {/* Discover More Button */}
-          <div className="col-lg-4">
+          {/* <div className="col-lg-4">
             <div className="discover-circle">
-
+<img src="/images/fleet/5.jpeg" className="img-fluid"/>
               <a href="/about-us" className="discover-btn">
                 Discover More
                 <i className="ri-arrow-right-up-line"></i>
               </a>
 
             </div>
-          </div>
+          </div> */}
+
+          
+<div className="col-lg-4">
+  <div className="discover-circfle">
+    <img
+      src="/images/fleet/1.jpeg"
+      alt="DK Tours and Travels premium fleet"
+      className="discover-img"
+    />
+
+    {/* <a href="/about-us" className="discover-btn">
+      <span>Discover<br />More</span>
+      <i className="ri-arrow-right-up-line"></i>
+    </a> */}
+  </div>
+</div>
+
         </div>
 
         {/* About Banner */}

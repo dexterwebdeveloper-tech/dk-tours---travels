@@ -67,24 +67,24 @@ const fleetData = [
       "Family Holidays",
     ],
   },
-  {
+  // {
+  //   id: 5,
+  //   name: "Toyota Innova",
+  //   category: "SUV / MUV",
+  //   image: "/images/fleet/innova.jpg",
+  //   seats: "6–7 Passengers",
+  //   luggage: "3–4 Bags",
+  //   type: "AC MUV",
+  //   description:
+  //     "A dependable travel choice for long-distance journeys, pilgrimage tours, family outings and comfortable group transportation from Mumbai.",
+  //   features: [
+  //     "Pilgrimage Tours",
+  //     "Family Outings",
+  //     "Long Distance",
+  //   ],
+  // },
+   {
     id: 5,
-    name: "Toyota Innova",
-    category: "SUV / MUV",
-    image: "/images/fleet/innova.jpg",
-    seats: "6–7 Passengers",
-    luggage: "3–4 Bags",
-    type: "AC MUV",
-    description:
-      "A dependable travel choice for long-distance journeys, pilgrimage tours, family outings and comfortable group transportation from Mumbai.",
-    features: [
-      "Pilgrimage Tours",
-      "Family Outings",
-      "Long Distance",
-    ],
-  },
-  {
-    id: 6,
     name: "Toyota Innova Crysta",
     category: "Premium",
     image: "/images/fleet/Innova-Crysta.jpg",
@@ -99,6 +99,23 @@ const fleetData = [
       "Premium Tours",
     ],
   },
+  {
+  id: 6,
+  name: "Toyota Innova Hycross",
+  category: "Premium",
+  image: "/images/fleet/hycross.jpeg",
+  seats: "6–7 Passengers",
+  luggage: "3–4 Bags",
+  type: "AC Premium MUV",
+  description:
+    "A premium travel choice offering superior comfort, spacious seating and a smooth ride for long-distance journeys, family outings, business trips and outstation travel from Mumbai.",
+  features: [
+    "Premium Family Travel",
+    "Outstation Trips",
+    "Business Travel",
+  ],
+},
+ 
   {
     id: 7,
     name: "Tempo Traveller",

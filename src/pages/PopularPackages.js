@@ -38,14 +38,14 @@ const PopularPackages = () => {
       description: "Premium Family & Corporate Travel",
       travelType: "Business & Family Trips",
     },
-    {
-      id: 5,
-      image: "/images/fleet/innova.jpg",
-      title: "Toyota Innova",
-      category: "SUV / MUV",
-      description: "Comfortable Family & Outstation Travel",
-      travelType: "Long Distance Journeys",
-    },
+    // {
+    //   id: 5,
+    //   image: "/images/fleet/innova.jpg",
+    //   title: "Toyota Innova",
+    //   category: "SUV / MUV",
+    //   description: "Comfortable Family & Outstation Travel",
+    //   travelType: "Long Distance Journeys",
+    // },
     {
       id: 6,
       image: "/images/fleet/Innova-Crysta.jpg",
@@ -54,6 +54,14 @@ const PopularPackages = () => {
       description: "Premium Executive & Family Travel",
       travelType: "Executive & Luxury Travel",
     },
+    {
+  id: 5,
+  image: "/images/fleet/hycross.jpeg",
+  title: "Toyota Innova Hycross",
+  category: "Premium",
+  description: "Premium Comfort & Luxury Family Travel",
+  travelType: "Long Distance & Outstation Journeys",
+},
     {
       id: 7,
       image: "/images/fleet/Tempo-Traveller.jpg",
